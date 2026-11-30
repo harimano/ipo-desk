@@ -1,6 +1,6 @@
 {
  "meta": {
-  "asOf": "2026-11-30T15:08:32+05:30",
+  "asOf": "2026-11-30T15:24:45+05:30",
   "awaitingData": [
    "ILJIN Electronics",
    "SJVN Green Energy",
@@ -18,7 +18,7 @@
    "Bajaj Energy",
    "Gretex Share Broking"
   ],
-  "label": "30 Nov 2026, 15:08 IST",
+  "label": "30 Nov 2026, 15:24 IST",
   "marketNotes": [
    "9 Sep refresh: Trendlyne MCP attached (7 calls — 8 parent prices at the 8 Sep close, SAST logs for RELIANCE, COALINDIA, EDELWEISS, HEROMOTOCO). Collector feed still unconfigured. Superinvestor move prices and the quota pipeline are carried from 8 Sep.",
    "Six mainboard issues opened today (ARCIL, LCC Projects, Karamtara, Rentomojo, Manipal Payment, Steamhouse) plus SME Amtech Esters, Vinod Texworld and Infrax Renewable. Pranav Constructions and Apana Logistics close today; Qualiance International closed 8 Sep and lists 11 Sep.",
@@ -74,10 +74,18 @@
    "sizeCr": 3000,
    "sizeText": null,
    "sources": [
+    "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html",
     "https://www.businesstoday.in/markets/ipo-corner/story/encube-ethicals-filed-drhp-with-sebi-to-launch-ipo-eyes-rs-3000-crore-ofs-issue-546841-2026-08-03"
    ],
-   "stage": "DRHP filed 3 Aug 2026; SEBI approval pending",
-   "window": "Not announced"
+   "stage": "RHP filed 28 Nov 2026",
+   "window": "Not announced",
+   "lastFiling": {
+    "register": "RHP",
+    "kind": "RHP",
+    "date": "2026-11-28",
+    "title": "Encube Ethicals Limited - RHP <br><a href= 'https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Encube%20Ethicals%20Limited-Abridged%20Prospec_p.pdf' style=color:#000000>Encube Ethicals Limited - Abridged Prospectus</a>",
+    "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html"
+   }
   },
   {
    "name": "Garuda Aerospace",
@@ -1865,15 +1873,15 @@
    "issueSizeCr": 360.76,
    "freshCr": 192.0,
    "ofsCr": 168.76,
-   "gmp": 1.75,
-   "gmpPct": 0.92,
+   "gmp": 1.0,
+   "gmpPct": 0.52,
    "gmpTrend": "down",
    "sub": {
-    "qib": 1.74,
-    "nii": 2.07,
-    "retail": 6.35,
-    "total": 2.69,
-    "asOf": "2026-11-30T15:06:00+05:30",
+    "qib": 1.76,
+    "nii": 2.49,
+    "retail": 6.5,
+    "total": 2.84,
+    "asOf": "2026-11-30T15:21:00+05:30",
     "src": "nse"
    },
    "shareholderQuota": {
@@ -1899,14 +1907,14 @@
     "gmpPct": 1.31,
     "agree": true
    },
-   "igFetchedAt": "2026-11-30T15:08:28+05:30",
+   "igFetchedAt": "2026-11-30T15:23:19+05:30",
    "refund": "2026-12-02",
    "sector": "Restaurants",
    "anchorShares": 8499483,
    "logo": "foodlink-fb-india-ltd-logo.jpeg",
-   "gmpAsOf": "2026-11-30T14:37:00+05:30",
-   "gmpEve": 1.75,
-   "gmpEveAsOf": "2026-11-30T14:37:00+05:30",
+   "gmpAsOf": "2026-11-30T15:02:00+05:30",
+   "gmpEve": 1.0,
+   "gmpEveAsOf": "2026-11-30T15:02:00+05:30",
    "facts": {
     "sector": "Restaurants",
     "listingAt": "BSE, NSE",
@@ -1964,35 +1972,35 @@
    "apps": {
     "qib": {
      "reserved": 5666321,
-     "received": 3,
+     "received": 4,
      "reservedSrc": "narada"
     },
     "nii": {
      "reserved": 2594,
-     "received": 2376,
+     "received": 2842,
      "reservedSrc": "narada"
     },
     "bnii": {
      "reserved": 1729,
-     "received": 521,
+     "received": 663,
      "reservedSrc": "rhp=narada"
     },
     "snii": {
      "reserved": 864,
-     "received": 1855,
+     "received": 2179,
      "reservedSrc": "rhp"
     },
     "retail": {
      "reserved": 24215,
-     "received": 124578,
+     "received": 127894,
      "reservedSrc": "rhp=narada"
     },
     "total": {
      "reserved": 5693130,
-     "received": 126957,
+     "received": 130740,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-11-30T15:08:32+05:30"
+    "asOf": "2026-11-30T15:23:29+05:30"
    }
   },
   {
@@ -2288,6 +2296,106 @@
    }
   },
   {
+   "name": "Encube Ethicals",
+   "slug": "encube-ethicals",
+   "type": "Mainboard",
+   "status": "Upcoming",
+   "open": "2026-12-03",
+   "close": "2026-12-07",
+   "allotment": "2026-12-08",
+   "listing": "2026-12-10",
+   "bandLow": 625.0,
+   "bandHigh": 657.0,
+   "lotSize": 22,
+   "issueSizeCr": 2830.79,
+   "freshCr": null,
+   "ofsCr": 2830.79,
+   "gmp": 167.0,
+   "gmpPct": 25.42,
+   "gmpTrend": "flat",
+   "sub": null,
+   "shareholderQuota": {
+    "flag": false,
+    "src": "ig",
+    "at": "2026-11-30"
+   },
+   "listingPrice": null,
+   "listingGainPct": null,
+   "currentPrice": null,
+   "sources": [
+    "InvestorGain IPO list"
+   ],
+   "symbol": null,
+   "series": null,
+   "igId": "2365",
+   "bseIpoNo": null,
+   "bseScripCode": null,
+   "gmpSrc": "investorgain",
+   "gmpWitness": {
+    "src": "ipowatch",
+    "gmp": 157.0,
+    "gmpPct": 23.9,
+    "agree": true
+   },
+   "igFetchedAt": "2026-11-30T15:23:19+05:30",
+   "refund": "2026-12-09",
+   "sector": "Pharmaceuticals",
+   "anchorShares": 0,
+   "logo": "encube-ethicals-logo.png",
+   "apply": {
+    "retail": {
+     "amount": 14454,
+     "shares": 22,
+     "lots": 1
+    },
+    "snii": {
+     "amount": 202356,
+     "shares": 308,
+     "lots": 14
+    },
+    "bnii": {
+     "amount": 1011780,
+     "shares": 1540,
+     "lots": 70
+    }
+   },
+   "gmpAsOf": "2026-11-30T15:02:00+05:30",
+   "gmpEve": 167.0,
+   "gmpEveAsOf": "2026-11-30T15:02:00+05:30",
+   "facts": {
+    "sector": "Pharmaceuticals",
+    "listingAt": "BSE, NSE",
+    "kpis": {
+     "asOf": "2026-09-30",
+     "roe": 13.7,
+     "roce": 17.69,
+     "debtEquity": 0.11,
+     "ronw": 13.42,
+     "patMargin": 26.33,
+     "ebitdaMargin": 38.56,
+     "pb": 8.97,
+     "eps": 14.32,
+     "epsPost": 18.38,
+     "pe": 45.88,
+     "pePost": 35.75,
+     "mcapCr": 20033.65,
+     "promoterPre": 80.63,
+     "promoterPost": 71.49
+    },
+    "registrar": "MUFG Intime India Pvt.Ltd.",
+    "leadManagers": [
+     "Kotak Mahindra Capital Co.Ltd.",
+     "JM Financial Ltd.",
+     "Axis Capital Ltd."
+    ],
+    "docs": {
+     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_02082026155340_EncubeEthicalsLimitedDRHP.pdf",
+     "rhp": "https://www.encubeethicals.com/assets/ipo/Encube%20Ethicals%20Limited%20-%20RHP.pdf"
+    },
+    "asOf": "2026-11-30T09:32:00+05:30"
+   }
+  },
+  {
    "name": "Integris Medtech",
    "slug": "integris-medtech",
    "type": "Mainboard",
@@ -2302,8 +2410,8 @@
    "issueSizeCr": 1112.6,
    "freshCr": 600.0,
    "ofsCr": null,
-   "gmp": 78.0,
-   "gmpPct": 16.49,
+   "gmp": 70.0,
+   "gmpPct": 14.8,
    "gmpTrend": "down",
    "sub": null,
    "shareholderQuota": {
@@ -2359,7 +2467,7 @@
     "src": "ipowatch",
     "gmp": 84.0,
     "gmpPct": 17.76,
-    "agree": true
+    "agree": false
    }
   }
  ],
@@ -2496,6 +2604,19 @@
     "status": "open-holders"
    },
    {
+    "name": "Vellora Impact",
+    "open": "2026-12-01",
+    "close": "2026-12-15",
+    "price": 10.0,
+    "record": null,
+    "deal": null,
+    "detail": null,
+    "note": "BSE public issues list",
+    "url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new.aspx",
+    "bseIpoNo": "8109",
+    "status": "upcoming"
+   },
+   {
     "name": "Zodiac-jrd-mkj",
     "open": "2026-11-19",
     "close": "2026-12-18",
@@ -2507,6 +2628,19 @@
     "url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new.aspx",
     "bseIpoNo": "8094",
     "status": "open-holders"
+   },
+   {
+    "name": "Om Metallogic",
+    "open": "2026-12-01",
+    "close": "2026-12-30",
+    "price": 21.0,
+    "record": null,
+    "deal": null,
+    "detail": null,
+    "note": "BSE public issues list",
+    "url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new.aspx",
+    "bseIpoNo": "8108",
+    "status": "upcoming"
    },
    {
     "close": null,
@@ -2562,6 +2696,20 @@
     "type": "Tender / open offer",
     "bseIpoNo": "8101",
     "status": "live"
+   },
+   {
+    "name": "Zee Entertainment Enterprises",
+    "open": "2026-12-01",
+    "close": "2026-12-07",
+    "price": 91.0,
+    "record": null,
+    "deal": null,
+    "detail": null,
+    "note": "BSE public issues list",
+    "url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new.aspx",
+    "type": "Tender / open offer",
+    "bseIpoNo": "8110",
+    "status": "upcoming"
    },
    {
     "name": "Aci Infocom",
@@ -2979,9 +3127,9 @@
    "gmpTrend": "flat",
    "sub": {
     "other": 0.69,
-    "retail": 1.34,
-    "total": 1.01,
-    "asOf": "2026-11-30T15:08:32+05:30",
+    "retail": 1.35,
+    "total": 1.02,
+    "asOf": "2026-11-30T15:23:29+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -3000,7 +3148,7 @@
    "igId": "2316",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-11-30T15:08:28+05:30",
+   "igFetchedAt": "2026-11-30T15:23:19+05:30",
    "refund": "2026-12-03",
    "sector": "Industrial Products",
    "anchorShares": 0,
@@ -3022,9 +3170,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-11-30T14:37:00+05:30",
+   "gmpAsOf": "2026-11-30T15:02:00+05:30",
    "gmpEve": 3.0,
-   "gmpEveAsOf": "2026-11-30T14:37:00+05:30",
+   "gmpEveAsOf": "2026-11-30T15:02:00+05:30",
    "facts": {
     "sector": "Industrial Products",
     "listingAt": "NSE SME",
@@ -3068,15 +3216,15 @@
     },
     "retail": {
      "reserved": 713,
-     "received": 953,
+     "received": 965,
      "reservedSrc": "narada"
     },
     "total": {
      "reserved": 1188,
-     "received": 1228,
+     "received": 1240,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-11-30T15:08:32+05:30"
+    "asOf": "2026-11-30T15:23:29+05:30"
    }
   },
   {
@@ -17758,7 +17906,7 @@
    ],
    "nsdl": {
     "asOf": "2026-11-27",
-    "checkedAt": "2026-11-30T01:15:35+00:00",
+    "checkedAt": "2026-11-30T09:54:41+00:00",
     "years": [
      [
       "2015-16",
@@ -36542,6 +36690,26 @@
  ],
  "news": [
   {
+   "title": "Encube Ethicals, Swara Baby Products among 7 IPOs to raise Rs 5,122 crore this week. Check details",
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-swara-baby-products-among-7-ipos-to-raise-rs-5122-crore-this-week-check-details/slideshow/136287718.cms",
+   "date": "2026-11-30T13:38:49+05:30"
+  },
+  {
+   "title": "India’s richest state said to file $1 billion utility IPO soon",
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/indias-richest-state-said-to-file-1-billion-utility-ipo-soon/articleshow/136284565.cms",
+   "date": "2026-11-30T11:55:07+05:30"
+  },
+  {
+   "title": "Maharashtra power utility MSEDCL likely to file $1 bn IPO papers this week",
+   "url": "https://www.business-standard.com/markets/ipo/maharashtra-power-utility-msedcl-likely-to-file-1-bn-ipo-papers-this-week-126113000316_1.html",
+   "date": "2026-11-30T11:31:35+05:30"
+  },
+  {
+   "title": "Integris Medtech IPO to open on Dec 4; aims to raise up to ₹1,113 crore",
+   "url": "https://www.business-standard.com/markets/ipo/integris-medtech-ipo-to-open-on-dec-4-aims-to-raise-up-to-1-113-crore-126113000180_1.html",
+   "date": "2026-11-30T10:18:25+05:30"
+  },
+  {
    "title": "Assam, Chhattisgarh, Haryana, Gujarat weigh listing their power utilities",
    "url": "https://www.business-standard.com/markets/ipo/assam-chhattisgarh-haryana-gujarat-weigh-listing-their-power-utilities-126112900600_1.html",
    "date": "2026-11-29T19:02:43+05:30"
@@ -36645,26 +36813,6 @@
    "title": "Shapoor Mistry lobbied Modi twice for Tata Sons IPO as battle over listing intensifies",
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/shapoor-mistry-lobbied-modi-twice-for-tata-sons-ipo-as-battle-over-listing-intensifies/articleshow/136160206.cms",
    "date": "2026-11-25T17:19:18+05:30"
-  },
-  {
-   "title": "PhonePe resumes IPO process; targets February-March listing at $12-15 billion valuation",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/phonepe-resumes-ipo-process-targets-listing-in-feb-mar-at-usd-12-15-bn-valuation/articleshow/136160163.cms",
-   "date": "2026-11-25T17:15:14+05:30"
-  },
-  {
-   "title": "PhonePe warms up for IPO as investor appetite for Indian equities returns",
-   "url": "https://www.business-standard.com/markets/ipo/phonepe-prepares-to-restart-ipo-process-amid-improving-market-conditions-126112500725_1.html",
-   "date": "2026-11-25T16:01:01+05:30"
-  },
-  {
-   "title": "Dr Reddy's Laboratories Share Price Live Updates: Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/dr-reddys-share-price-today-live-25-nov-2026/liveblog/136148268.cms",
-   "date": "2026-11-25T10:02:54+05:30"
-  },
-  {
-   "title": "Axis Bank Share Price Live Updates: Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-stock-price-live-updates-25-nov-2026/liveblog/136148258.cms",
-   "date": "2026-11-25T10:02:42+05:30"
   }
  ],
  "priceHistory": {
@@ -91286,6 +91434,10 @@
    [
     "2026-11-27",
     1953.8
+   ],
+   [
+    "2026-11-30",
+    1884.3
    ]
   ],
   "SFC Environmental Technologies": [
@@ -91360,6 +91512,10 @@
    [
     "2026-11-27",
     425.9
+   ],
+   [
+    "2026-11-30",
+    425.0
    ]
   ],
   "BLS Polymers": [
@@ -91434,6 +91590,10 @@
    [
     "2026-11-27",
     265.51
+   ],
+   [
+    "2026-11-30",
+    263.79
    ]
   ],
   "Bombay Coated and Special Steels": [
@@ -91500,6 +91660,10 @@
    [
     "2026-11-27",
     81.67
+   ],
+   [
+    "2026-11-30",
+    80.91
    ]
   ],
   "Maxwell Engineering Solutions": [
@@ -91734,11 +91898,19 @@
    [
     "2026-11-27",
     263.4
+   ],
+   [
+    "2026-11-30",
+    247.6
    ]
   ],
   "Mahanadi Coalfields": [
    [
     "2026-11-27",
+    132.5
+   ],
+   [
+    "2026-11-30",
     132.5
    ]
   ],
@@ -91750,76 +91922,73 @@
   ]
  },
  "integrity": {
-  "asOf": "2026-11-30T15:08:32+05:30",
+  "asOf": "2026-11-30T15:24:45+05:30",
   "checks": [
+   {
+    "area": "calendar",
+    "method": "investorgain:ok",
+    "status": "ok",
+    "asOf": "2026-11-30T15:23:17+05:30",
+    "elapsed": 3.75,
+    "calls": 5,
+    "note": "investorgain list=10 carried=0 +nse=6 +bse=4 exchange-only=0: 6 mainboard, 4 sme; 2 open, 7 upcoming",
+    "lastOk": "2026-11-30T15:24:45+05:30",
+    "dueBy": "2026-11-30T18:58:00+05:30"
+   },
    {
     "area": "gmp",
     "method": "investorgain:ok, ipowatch:ok",
     "status": "ok",
     "asOf": "9-Nov 9:37",
-    "elapsed": 1.88,
+    "elapsed": 1.98,
     "calls": 2,
-    "note": "gmp: 9 board rows patched via investorgain; 8 active, 8 of them matched; gmp: second site — 8 agree (within 2% of the issue price), 1 differ, 0 quoted by one site only; gmp: 15 GMP-site names not on the board: Ajwa Projects (₹1, investorgain); BLS Polymers (₹69, investorgain); Bombay Coated and Special Steels (₹8, investorgain); Carver Roboweld (₹4, investorgain); Crystal Crop Protection (₹17, investorgain); Encube Ethicals (₹157, ipowatch); Encube Ethicals (₹167, investorgain); HGS (India) (₹27, investorgain) …",
-    "lastOk": "2026-11-30T15:08:32+05:30",
+    "note": "gmp: 10 board rows patched via investorgain; 9 active, 9 of them matched; gmp: second site — 8 agree (within 2% of the issue price), 2 differ, 0 quoted by one site only; gmp: 13 GMP-site names not on the board: Ajwa Projects (₹1, investorgain); BLS Polymers (₹69, investorgain); Bombay Coated and Special Steels (₹8, investorgain); Carver Roboweld (₹4, investorgain); Crystal Crop Protection (₹17, investorgain); HGS (India) (₹27, investorgain); Johnsoncab Electricals (₹8, investorgain); M.K.Sons Fine Jewels (₹11, investorgain) …",
+    "lastOk": "2026-11-30T15:24:45+05:30",
     "dueBy": "2026-11-30T16:22:00+05:30"
    },
    {
     "area": "details",
     "method": "investorgain:ok",
     "status": "ok",
-    "asOf": "2026-11-30T15:08:28+05:30",
-    "elapsed": 1.75,
-    "calls": 2,
-    "note": "2 records fetched for 9 identified listings (0 without an id); 0 anchor books updated, 105 on file",
-    "lastOk": "2026-11-30T15:08:32+05:30",
+    "asOf": "2026-11-30T15:23:19+05:30",
+    "elapsed": 3.04,
+    "calls": 3,
+    "note": "3 records fetched for 10 identified listings (0 without an id); 1 anchor books updated, 106 on file; 1 first records fetched for upcoming issues",
+    "lastOk": "2026-11-30T15:24:45+05:30",
     "dueBy": "2026-11-30T16:22:00+05:30"
    },
    {
     "area": "subscription",
     "method": "narada+nse:ok",
     "status": "ok",
-    "asOf": "2026-11-30T15:08:32+05:30",
-    "elapsed": 1.99,
-    "calls": 4,
+    "asOf": "2026-11-30T15:23:29+05:30",
+    "elapsed": 6.72,
+    "calls": 3,
     "note": "2/2 rows patched via narada, nse",
-    "lastOk": "2026-11-30T15:08:32+05:30",
+    "lastOk": "2026-11-30T15:24:45+05:30",
     "dueBy": "2026-11-30T16:22:00+05:30"
-   },
-   {
-    "area": "calendar",
-    "method": "investorgain:ok",
-    "status": "ok",
-    "asOf": "2026-11-30T06:44:07+05:30",
-    "elapsed": 4.37,
-    "calls": 5,
-    "note": "investorgain list=9 carried=0 +nse=6 +bse=4 exchange-only=0: 5 mainboard, 4 sme; 2 open, 6 upcoming",
-    "lastOk": "2026-11-30T06:45:38+05:30",
-    "dueBy": "2026-11-30T18:58:00+05:30",
-    "carried": true
    },
    {
     "area": "listings",
     "method": "yahoo:ok",
     "status": "ok",
-    "asOf": "2026-11-27",
-    "elapsed": 7.41,
+    "asOf": "2026-11-30",
+    "elapsed": 5.47,
     "calls": 0,
-    "note": "6 names priced, 0 moved to recent, 0 history points",
-    "lastOk": "2026-11-30T06:45:38+05:30",
-    "dueBy": "2026-11-30T18:58:00+05:30",
-    "carried": true
+    "note": "6 names priced, 0 moved to recent, 6 history points",
+    "lastOk": "2026-11-30T15:24:45+05:30",
+    "dueBy": "2026-11-30T18:58:00+05:30"
    },
    {
     "area": "history",
     "method": "investorgain-566:ok, investorgain:ok",
     "status": "ok",
     "asOf": "2026-11-30",
-    "elapsed": 2.63,
+    "elapsed": 3.08,
     "calls": 2,
     "note": "1415 listings since 2022 (1000 SME); fetched 2026: 312; QIB on file for 116 of 415 mainboard issues; shareholder-quota books frozen for 1",
-    "lastOk": "2026-11-30T06:45:38+05:30",
-    "dueBy": "2026-11-30T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-11-30T15:24:45+05:30",
+    "dueBy": "2026-11-30T18:58:00+05:30"
    },
    {
     "area": "tape",
@@ -91829,9 +91998,8 @@
     "elapsed": 0.01,
     "calls": 0,
     "note": "216 listings with an NSE symbol; 0 NSE file(s) read, 0 closes added; 184 trading days on file, 0 still to fill · 96 BSE-only listings; 0 BSE file(s) read, 0 closes added, 184 days on file",
-    "lastOk": "2026-11-30T06:45:38+05:30",
-    "dueBy": "2026-11-30T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-11-30T15:24:45+05:30",
+    "dueBy": "2026-11-30T18:58:00+05:30"
    },
    {
     "area": "anchorbook",
@@ -91841,129 +92009,118 @@
     "elapsed": 0.0,
     "calls": 0,
     "note": "0 anchor books read (0 without an anchor table, 0 failed); 926 on file, 589 partial (feed gave only the first names); 0 of 1415 listings still to fetch",
-    "lastOk": "2026-11-30T06:45:38+05:30",
-    "dueBy": "2026-11-30T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-11-30T15:24:45+05:30",
+    "dueBy": "2026-11-30T18:58:00+05:30"
    },
    {
     "area": "evidence",
     "method": "computed:ok",
     "status": "ok",
     "asOf": "2026-11-30",
-    "elapsed": 0.21,
+    "elapsed": 0.24,
     "calls": 0,
     "note": "track records: 926 of 926 anchor books have an outcome; 916 of 1508 investors with 2+; 1415 listings; windows: mainboard 126, SME 237; 4 warnings",
-    "lastOk": "2026-11-30T06:45:38+05:30",
-    "dueBy": "2026-11-30T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-11-30T15:24:45+05:30",
+    "dueBy": "2026-11-30T18:58:00+05:30"
    },
    {
     "area": "players",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-11-30",
-    "elapsed": 29.35,
+    "elapsed": 35.12,
     "calls": 55,
-    "note": "54 of 2839 anchor investors read (0 failed); names found for 0 of 9 unlisted issues",
-    "lastOk": "2026-11-30T06:45:38+05:30",
-    "dueBy": "2026-11-30T18:58:00+05:30",
-    "carried": true
+    "note": "54 of 2839 anchor investors read (0 failed); names found for 0 of 10 unlisted issues",
+    "lastOk": "2026-11-30T15:24:45+05:30",
+    "dueBy": "2026-11-30T18:58:00+05:30"
    },
    {
     "area": "parents",
     "method": "yahoo:ok",
     "status": "ok",
-    "asOf": "2026-11-27",
-    "elapsed": 11.38,
+    "asOf": "2026-11-30",
+    "elapsed": 8.95,
     "calls": 0,
     "note": "5/5 parent prices; 31/35 investor stocks priced",
-    "lastOk": "2026-11-30T06:45:38+05:30",
-    "dueBy": "2026-11-30T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-11-30T15:24:45+05:30",
+    "dueBy": "2026-11-30T18:58:00+05:30"
    },
    {
     "area": "filings",
     "method": "bse_ann:ok, sebi:ok, nse_ann:ok",
     "status": "ok",
     "asOf": "2026-11-30",
-    "elapsed": 11.83,
+    "elapsed": 6.32,
     "calls": 7,
-    "note": "bse_ann: feed of 739 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (50 rows), 0 stage changes; discover: 1094 announcements scanned, 2 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 1 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 42 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 5 candidates (1 by announcement, 4 by group name); 12 leads held; 19 rows patched, 14 kept previous stage",
-    "lastOk": "2026-11-30T06:45:38+05:30",
-    "dueBy": "2026-11-30T18:58:00+05:30",
-    "carried": true
+    "note": "bse_ann: feed of 8520 announcements today, 1/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (50 rows), 0 stage changes; discover: 1231 announcements scanned, 2 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 1 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 42 names; 0 new from the DRHP register, 1 moved to RHP filed, 0 left for the board; discover: 5 candidates (1 by announcement, 4 by group name); 12 leads held; 19 rows patched, 14 kept previous stage",
+    "lastOk": "2026-11-30T15:24:45+05:30",
+    "dueBy": "2026-11-30T18:58:00+05:30"
    },
    {
     "area": "planner",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-11-30",
-    "elapsed": 2.4,
+    "elapsed": 2.81,
     "calls": 4,
-    "note": "149 events 2026-11-23..2027-01-14, 9 issues with terms, 3 from the report only",
-    "lastOk": "2026-11-30T06:45:38+05:30",
-    "dueBy": "2026-11-30T18:58:00+05:30",
-    "carried": true
+    "note": "155 events 2026-11-23..2027-01-14, 10 issues with terms, 3 from the report only",
+    "lastOk": "2026-11-30T15:24:45+05:30",
+    "dueBy": "2026-11-30T18:58:00+05:30"
    },
    {
     "area": "offers",
     "method": "bse:ok",
     "status": "ok",
     "asOf": "2026-11-30",
-    "elapsed": 4.84,
+    "elapsed": 3.37,
     "calls": 3,
-    "note": "bse rows=19: 14 rights, 14 buybacks, 0 ofs, 0 ncd; 19 refreshed, 0 new, 0 closed windows dropped",
-    "lastOk": "2026-11-30T06:45:38+05:30",
-    "dueBy": "2026-11-30T18:58:00+05:30",
-    "carried": true
+    "note": "bse rows=22: 16 rights, 15 buybacks, 0 ofs, 0 ncd; 19 refreshed, 3 new, 0 closed windows dropped",
+    "lastOk": "2026-11-30T15:24:45+05:30",
+    "dueBy": "2026-11-30T18:58:00+05:30"
    },
    {
     "area": "flows",
     "method": "nse:ok",
     "status": "ok",
     "asOf": "2026-11-27",
-    "elapsed": 6.04,
+    "elapsed": 5.58,
     "calls": 4,
     "note": "2026-11-27 already in history; nsdl to 2026-11-27: 11 months, 12 years; FII +1,634 / DII -556 Cr",
-    "lastOk": "2026-11-30T06:45:38+05:30",
-    "dueBy": "2026-11-30T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-11-30T15:24:45+05:30",
+    "dueBy": "2026-11-30T18:58:00+05:30"
    },
    {
     "area": "deals",
     "method": "nsearchives:ok",
     "status": "ok",
     "asOf": "2026-11-27",
-    "elapsed": 2.15,
+    "elapsed": 2.47,
     "calls": 4,
     "note": "bulk.csv: 115 deals; block.csv: 11 deals; 0 tracked-investor deals of 126; 13 patterns; BSE bulk: 80 deals, 17 in this year's listings; BSE block: 2 deals, 0 in this year's listings; listing deals: 22 of today's 126 deals are in this year's listings (10 stocks); 1734 kept over 60 days; 215 of 312 listings have an NSE symbol; 242 with a BSE code",
-    "lastOk": "2026-11-30T06:45:38+05:30",
-    "dueBy": "2026-11-30T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-11-30T15:24:45+05:30",
+    "dueBy": "2026-11-30T18:58:00+05:30"
    },
    {
     "area": "news",
     "method": "rss:ok",
     "status": "ok",
-    "asOf": "2026-11-29T19:02:43+05:30",
-    "elapsed": 0.52,
+    "asOf": "2026-11-30T13:38:49+05:30",
+    "elapsed": 0.7,
     "calls": 3,
-    "note": "business-standard: 10/35 primary-market items; economic-times: 0/50 primary-market items; moneycontrol-ipo: blocked — HTTP 403; 10 fresh, 25 kept",
-    "lastOk": "2026-11-30T06:45:38+05:30",
-    "dueBy": "2026-11-30T18:58:00+05:30",
-    "carried": true
+    "note": "business-standard: 3/35 primary-market items; economic-times: 2/50 primary-market items; moneycontrol-ipo: changed — no entries parsed: '<!DOCTYPE html> <html>   <head>     <met; 5 fresh, 25 kept",
+    "lastOk": "2026-11-30T15:24:45+05:30",
+    "dueBy": "2026-11-30T18:58:00+05:30"
    },
    {
     "area": "logos",
-    "method": "none:ok",
+    "method": "chittorgarh.net:ok",
     "status": "ok",
     "asOf": "2026-11-30",
-    "elapsed": 0.0,
-    "calls": 0,
-    "note": "81 logos on file; none to fetch",
-    "lastOk": "2026-11-30T06:45:38+05:30",
-    "dueBy": "2026-11-30T18:58:00+05:30",
-    "carried": true
+    "elapsed": 0.21,
+    "calls": 1,
+    "note": "1 logos made, 0 missing, 0 errors; 0 left; 82 on file",
+    "lastOk": "2026-11-30T15:24:45+05:30",
+    "dueBy": "2026-11-30T18:58:00+05:30"
    },
    {
     "area": "research layer",
@@ -91975,7 +92132,7 @@
     "area": "run",
     "method": "collector",
     "status": "ok",
-    "note": "6s, 8 calls, 3/3 modules ok"
+    "note": "92s, 96 calls, 18/18 modules ok"
    }
   ],
   "discrepancies": [
@@ -93507,28 +93664,28 @@
   "prices": {
    "IEX": {
     "symbol": "IEX",
-    "value": 110.9,
-    "asOf": "2026-11-27"
+    "value": 109.07,
+    "asOf": "2026-11-30"
    },
    "NLC India": {
     "symbol": "NLCINDIA",
-    "value": 236.51,
-    "asOf": "2026-11-27"
+    "value": 232.69,
+    "asOf": "2026-11-30"
    },
    "Coal India": {
     "symbol": "COALINDIA",
-    "value": 388.85,
-    "asOf": "2026-11-27"
+    "value": 387.85,
+    "asOf": "2026-11-30"
    },
    "Amber Enterprises": {
     "symbol": "AMBER",
-    "value": 6769.0,
-    "asOf": "2026-11-27"
+    "value": 6777.5,
+    "asOf": "2026-11-30"
    },
    "SJVN": {
     "symbol": "SJVN",
-    "value": 55.05,
-    "asOf": "2026-11-27"
+    "value": 54.35,
+    "asOf": "2026-11-30"
    },
    "Tata Motors": {
     "symbol": "TATAMOTORS",
@@ -93537,53 +93694,53 @@
    },
    "Reliance Industries": {
     "symbol": "RELIANCE",
-    "value": 1382.6,
-    "asOf": "2026-11-27"
+    "value": 1386.1,
+    "asOf": "2026-11-30"
    },
    "LIC": {
     "symbol": "LICI",
-    "value": 405.4,
-    "asOf": "2026-11-27"
+    "value": 409.0,
+    "asOf": "2026-11-30"
    },
    "NHPC": {
     "symbol": "NHPC",
-    "value": 75.65,
-    "asOf": "2026-11-27"
+    "value": 77.42,
+    "asOf": "2026-11-30"
    },
    "ONGC": {
     "symbol": "ONGC",
     "value": 224.31,
-    "asOf": "2026-11-27"
+    "asOf": "2026-11-30"
    },
    "HDFC Bank": {
     "symbol": "HDFCBANK",
-    "value": 857.25,
-    "asOf": "2026-11-27"
+    "value": 870.05,
+    "asOf": "2026-11-30"
    },
    "Kotak Mahindra Bank": {
     "symbol": "KOTAKBANK",
-    "value": 500.0,
-    "asOf": "2026-11-27"
+    "value": 513.1,
+    "asOf": "2026-11-30"
    },
    "Axis Bank": {
     "symbol": "AXISBANK",
-    "value": 1380.1,
-    "asOf": "2026-11-27"
+    "value": 1398.4,
+    "asOf": "2026-11-30"
    },
    "Bajaj Finserv": {
     "symbol": "BAJAJFINSV",
-    "value": 1849.0,
-    "asOf": "2026-11-27"
+    "value": 1876.7,
+    "asOf": "2026-11-30"
    },
    "Info Edge": {
     "symbol": "NAUKRI",
-    "value": 1203.8,
-    "asOf": "2026-11-27"
+    "value": 1208.6,
+    "asOf": "2026-11-30"
    },
    "Bajaj Hindusthan Sugar": {
     "symbol": "BAJAJHIND",
-    "value": 17.43,
-    "asOf": "2026-11-27"
+    "value": 17.28,
+    "asOf": "2026-11-30"
    },
    "Gretex Corporate Services": {
     "symbol": "GRETEX",
@@ -93592,73 +93749,73 @@
    },
    "Gaudium IVF and Women Health": {
     "symbol": "GAUDIUMIVF",
-    "value": 96.5,
-    "asOf": "2026-11-27"
+    "value": 96.25,
+    "asOf": "2026-11-30"
    },
    "Symbiotec Pharmalab": {
     "symbol": "SYMBIOTEC",
-    "value": 1514.0,
-    "asOf": "2026-11-27"
+    "value": 1535.1,
+    "asOf": "2026-11-30"
    },
    "Tempsens Instruments": {
     "symbol": "TEMPSENS",
-    "value": 479.75,
-    "asOf": "2026-11-27"
+    "value": 481.05,
+    "asOf": "2026-11-30"
    },
    "Milky Mist Dairy Food": {
     "symbol": "MILKYMIST",
-    "value": 359.75,
-    "asOf": "2026-11-27"
+    "value": 360.15,
+    "asOf": "2026-11-30"
    },
    "Shiprocket": {
     "symbol": "SHIPROCKET",
-    "value": 109.67,
-    "asOf": "2026-11-27"
+    "value": 110.03,
+    "asOf": "2026-11-30"
    },
    "ESDS Software Solution": {
     "symbol": "ESDS",
-    "value": 1152.1,
-    "asOf": "2026-11-27"
+    "value": 1131.2,
+    "asOf": "2026-11-30"
    },
    "Dhoot Transmission": {
     "symbol": "DHOOTTRANS",
-    "value": 1617.7,
-    "asOf": "2026-11-27"
+    "value": 1677.1,
+    "asOf": "2026-11-30"
    },
    "Molbio Diagnostics": {
     "symbol": "MOLBIO",
-    "value": 1475.7,
-    "asOf": "2026-11-27"
+    "value": 1457.1,
+    "asOf": "2026-11-30"
    },
    "Lumino Industries": {
     "symbol": "LUMINO",
-    "value": 86.99,
-    "asOf": "2026-11-27"
+    "value": 86.13,
+    "asOf": "2026-11-30"
    },
    "SBI Funds Management": {
     "symbol": "SBIFUNDS",
-    "value": 525.15,
-    "asOf": "2026-11-27"
+    "value": 512.85,
+    "asOf": "2026-11-30"
    },
    "Caliber Mining and Logistics": {
     "symbol": "CMLL",
-    "value": 535.9,
-    "asOf": "2026-11-27"
+    "value": 525.65,
+    "asOf": "2026-11-30"
    },
    "Indo-MIM": {
     "symbol": "INDOMIM",
-    "value": 1342.4,
-    "asOf": "2026-11-27"
+    "value": 1400.1,
+    "asOf": "2026-11-30"
    },
    "Behari Lal Engineering": {
     "symbol": "BLEL",
-    "value": 367.9,
-    "asOf": "2026-11-27"
+    "value": 370.95,
+    "asOf": "2026-11-30"
    },
    "Purple Style Labs (upcoming, not yet listed)": {
     "symbol": "PERNIASPOP",
-    "value": 483.15,
-    "asOf": "2026-11-27"
+    "value": 478.85,
+    "asOf": "2026-11-30"
    },
    "Ashutosh Fibre (upcoming)": {
     "symbol": "ASHUTOSH",
@@ -93667,8 +93824,8 @@
    },
    "Sahajanand Medical Technologies (upcoming)": {
     "symbol": "SMT",
-    "value": 532.7,
-    "asOf": "2026-11-27"
+    "value": 523.7,
+    "asOf": "2026-11-30"
    },
    "Indo SMC": {
     "symbol": null,
@@ -124435,6 +124592,22 @@
    "note": "Anchor shares, allocation price, bid date and lock-in dates are fields of InvestorGain's IPO record. Who took the book is published only as the issuer's letter (linked), which a run does not read."
   },
   {
+   "name": "Encube Ethicals",
+   "date": "2026-12-02",
+   "amountCr": null,
+   "issueSizeCr": 2830.79,
+   "count": null,
+   "topTierShare": null,
+   "investors": [],
+   "sources": [],
+   "source": "exchange-json",
+   "auto": true,
+   "lockIn30": "2027-01-07",
+   "lockIn90": "2027-03-08",
+   "anchor": "bid 2 Dec · lock-in ends 7 Jan (half) and 8 Mar",
+   "note": "Anchor shares, allocation price, bid date and lock-in dates are fields of InvestorGain's IPO record. Who took the book is published only as the issuer's letter (linked), which a run does not read."
+  },
+  {
    "name": "Monomark Engineering",
    "date": "2026-12-01",
    "amountCr": null,
@@ -127861,10 +128034,10 @@
    "stageDate": "2026-11-27",
    "ticker": "COALINDIA",
    "needsReview": {
-    "source": "sebi",
-    "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/mahanadi-coalfields-limited-rhp_105777.html",
-    "headline": "Mahanadi Coalfields Limited - RHP<br><a href='https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Mahanadi%20Coalfields%20Limited_DAP_p.pdf' style=color:#000000> Mahanadi Coalfields Limited - Abridged Prospectus</a>",
-    "date": "2026-11-13"
+    "source": "nse_ann",
+    "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_27112026111158_mcl-letter_to_stock_exchage.pdf",
+    "headline": "Initial Public Offering (IPO) of equity shares of face value Rs. 2 each of Mahanadi Coalfields Limited, a subsidiary of Coal India Limited.",
+    "date": "2026-11-27"
    },
    "checkedAt": "2026-11-27",
    "igId": "2401"
@@ -131989,8 +132162,8 @@
    "metrics": [],
    "parent": "Reliance Industries",
    "parentPrice": {
-    "value": 1382.6,
-    "asOf": "2026-11-27"
+    "value": 1386.1,
+    "asOf": "2026-11-30"
    },
    "parentTicker": "RELIANCE",
    "sources": [
@@ -132042,8 +132215,8 @@
    "metrics": [],
    "parent": "Edelweiss Financial Services",
    "parentPrice": {
-    "value": 122.35,
-    "asOf": "2026-11-27"
+    "value": 120.71,
+    "asOf": "2026-11-30"
    },
    "parentTicker": "EDELWEISS",
    "sources": [
@@ -132197,8 +132370,8 @@
    ],
    "parent": "Coal India",
    "parentPrice": {
-    "value": 388.85,
-    "asOf": "2026-11-27"
+    "value": 387.85,
+    "asOf": "2026-11-30"
    },
    "parentTicker": "COALINDIA",
    "sources": [
@@ -132326,8 +132499,8 @@
    "metrics": [],
    "parent": "Hero MotoCorp",
    "parentPrice": {
-    "value": 5701.0,
-    "asOf": "2026-11-27"
+    "value": 5580.0,
+    "asOf": "2026-11-30"
    },
    "parentTicker": "HEROMOTOCO",
    "sources": [
@@ -132441,8 +132614,8 @@
    ],
    "parent": "Coal India",
    "parentPrice": {
-    "value": 388.85,
-    "asOf": "2026-11-27"
+    "value": 387.85,
+    "asOf": "2026-11-30"
    },
    "parentTicker": "COALINDIA",
    "sources": [
@@ -134674,7 +134847,7 @@
   },
   "1810": {
    "name": "Foodlink F&B Holdings",
-   "fetchedAt": "2026-11-30T15:08:28+05:30",
+   "fetchedAt": "2026-11-30T15:23:19+05:30",
    "about": [
     "```html Foodlink F&B Holdings (India) Limited is a prominent player in the catering and hospitality industry, offering a wide range of food and beverage services across domestic and international markets. The company follows an integrated business model built around three major business verticals: Events Catering: Specialised catering services for weddings, corporate gatherings, MICE events, sporting events, and private celebrations. Casual Dining Restaurants and Cloud Kitchens: Operations covering dine-in restaurants and delivery-focused cloud kitchen formats. Banquets and Integrated F&B Services: Premium banquet venues and comprehensive food and beverage solutions offered under the Jade Luxury Banquets brand. As of December 31, 2024, the company had an operational presence in India and the United Arab Emirates (UAE). In addition, it has delivered catering services for events across several international destinations, including Switzerland, Turkey, Italy, Spain, France, Oman, Qatar, Egypt, Jordan, the Maldives, Thailand, and Nigeria. As disclosed in its Draft Red Herring Prospectus (DRHP), Foodlink operated 30 casual dining restaurant and cloud kitchen units. Of these, 18 units were located across 13 locations in two Indian cities, while the remaining 12 units operated across six locations in Dubai. To support its catering and restaurant operations, the company has established five centralised kitchens in key Indian cities: Mumbai (Maharashtra), Ahmedabad (Gujarat), Mohali (Punjab), Hyderabad (Telangana), and New Delhi. These facilities form an important part of its food preparation and distribution network. As of December 31, 2024, Foodlink had a total workforce of 1,235 employees supporting its business operations and service delivery. Competitive Strengths: Leadership in Premium Catering: Ranked as India's largest organised ultra-luxury and luxury catering company by revenue for Fiscal 2024 among its Indian peers, with services covering weddings, MICE events, sports events, personal celebrations, and banquets. Strong Customer Relationships: Focus on delivering distinctive, innovative, and high-quality food and hospitality experiences, supported by a diversified portfolio of reputed customers. Efficient Kitchen and Supply Chain Network: Strategically positioned centralised kitchens, established operating procedures, and streamlined supply chain capabilities that support consistent service delivery. International Market Presence: Geographically diversified operations and catering experience across multiple domestic and overseas markets. Experienced Leadership: Backed by promoters and a professional management team with extensive industry experience and expertise in the catering and hospitality sector. ```"
    ],
@@ -134869,9 +135042,9 @@
    "gmpHistory": [
     {
      "date": "2026-11-30",
-     "gmp": 1.75,
-     "est": 192.75,
-     "pct": 0.92,
+     "gmp": 1.0,
+     "est": 192.0,
+     "pct": 0.52,
      "kostakSauda": "100/1400"
     },
     {
@@ -134941,15 +135114,15 @@
      "retailBidCr": 147.59
     },
     {
-     "asOf": "2026-11-30T14:41:00+05:30",
-     "qib": 1.26,
-     "nii": 1.88,
-     "bnii": 1.78,
-     "snii": 2.07,
-     "retail": 6.33,
-     "total": 2.35,
-     "bidCr": 466.79,
-     "retailBidCr": 228.41
+     "asOf": "2026-11-30T15:11:00+05:30",
+     "qib": 1.73,
+     "nii": 2.34,
+     "bnii": 2.24,
+     "snii": 2.56,
+     "retail": 6.6,
+     "total": 2.78,
+     "bidCr": 551.57,
+     "retailBidCr": 237.99
     }
    ],
    "company": {
@@ -135966,7 +136139,7 @@
   },
   "2316": {
    "name": "Airpro Technology",
-   "fetchedAt": "2026-11-30T15:08:28+05:30",
+   "fetchedAt": "2026-11-30T15:23:19+05:30",
    "about": [
     "Airpro Technology India Limited is engaged in the development, manufacturing, and supply of networking and communication equipment for industrial, enterprise, and infrastructure applications. The company offers a comprehensive range of technology products that support reliable connectivity, efficient network management, and seamless data communication across diverse operating environments. Its product portfolio caters to the growing demand for advanced wireless and wired networking infrastructure. Airpro Technology India Limited focuses on delivering customized technology solutions through product innovation, firmware development, and application-specific configurations. By combining technical expertise with an integrated product and distribution ecosystem, the company aims to address the evolving connectivity requirements of businesses and industrial customers. Products: Wireless Access Points: Designed to provide stable and high-speed wireless connectivity across indoor spaces, outdoor areas, and high-density network environments. WLAN Controllers: Support centralized administration, configuration, and performance monitoring of wireless access point networks. Ethernet Switches: Enable connectivity between multiple network devices while facilitating efficient data transfer across enterprise networks. Gateways: Support secure network communication and manage data traffic between internal systems and external networks. Outdoor Wireless Solutions: Deliver wireless network coverage for industrial facilities, institutional campuses, and geographically remote locations. 4G/5G Customer Premises Equipment (CPE): Provide wireless broadband connectivity through cellular networks, particularly in areas with limited wired internet infrastructure. Industrial PoE Switches: Combine power and data transmission through a single Ethernet connection to support devices such as IP cameras, wireless access points, and industrial IoT equipment in demanding environments. Competitive Strengths: Development of Application-Specific and Customized Networking Solutions In-House Firmware Development and Product Customization Expertise Diversified and Integrated Networking Product Portfolio Established Channel Network and Demand Generation Ecosystem Customer Engagement Driven by Specific Market and Application Requirements"
    ],
@@ -136247,15 +136420,15 @@
      "retailBidCr": 16.89
     },
     {
-     "asOf": "2026-11-30T14:41:00+05:30",
+     "asOf": "2026-11-30T15:11:00+05:30",
      "qib": 0.0,
      "nii": 0.58,
      "bnii": 0.0,
      "snii": 0.0,
-     "retail": 1.3,
-     "total": 0.94,
-     "bidCr": 31.78,
-     "retailBidCr": 22.0
+     "retail": 1.34,
+     "total": 0.96,
+     "bidCr": 32.5,
+     "retailBidCr": 22.69
     }
    ],
    "company": {
@@ -136712,6 +136885,257 @@
    "company": {
     "address": "Plot No. 12 & 13, Survey No. 112/1, Ruda Transportnagar, Anandpar, Navagam, Behind Saat Hanuman Temple, Ahmedabad Highway",
     "website": "https://www.vishwasrefoils.com/",
+    "process": "Book Build Issue"
+   }
+  },
+  "2365": {
+   "name": "Encube Ethicals",
+   "fetchedAt": "2026-11-30T15:23:19+05:30",
+   "about": [
+    "Encube Ethicals Limited is a pharmaceutical formulations company specialising in topical and transdermal products. Its business operates across three segments: Global Generics, Global CDMO and India Branded Formulations. Its products include creams, lotions, gels, sprays, transdermal patches and hormone products, with generic medicines primarily targeting the US market. The Company operates two manufacturing facilities in Goa and Indore, with a combined installed capacity of 21,384 metric tonnes and approvals from 11 regulatory authorities, including USFDA and EU GMP. It also has an advanced research centre in Mumbai. Its CDMO business serves over 160 pharmaceutical companies across 50 countries, while its India business has a distribution network of over 2,500 distributors and 500,000 retailers. It had commercialised 54 ANDAs as of September 30, 2026. Competitive Strengths Integrated R&D and manufacturing capabilities. Strong presence in the US topical generics market. International regulatory approvals and quality standards. Established brands and pan-India distribution network. Long-standing global pharmaceutical customer relationships. Expertise in complex topical and transdermal formulations. Diversified business across Generics, CDMO and branded formulations."
+   ],
+   "desc": [
+    "Incorporated on September 7, 1995 as Encube Ethicals Private Limited, Encube Ethicals Limited is a global pharmaceutical formulations company specialising in technically complex topical and transdermal dosage forms. Global Generics, Global Contract Development and Manufacturing Organisation (“Global CDMO”) and India Branded Formulations. The Company’s product portfolio includes a wide range of non-sterile topical formulations such as creams, lotions, gels, pastes, solutions, non-aerosol sprays, transdermal patches and hormone products. Its Global Generics business develops, manufactures and commercialises generic topical pharmaceutical products, primarily for the US market. Its Global CDMO business provides formulation development and manufacturing services to pharmaceutical companies, while its India Branded Formulations business focuses on branded topical products, including the Soframycin brand. The Company operates an integrated business model supported by research and development, manufacturing, quality management and supply chain capabilities. It has two manufacturing facilities located in Goa and Indore, with an aggregate installed capacity of 21,384 metric tonnes as of September 30, 2026. Its manufacturing facilities have approvals from 11 regulatory authorities, including the USFDA, EU GMP, Japan PMDA, Health Canada, Brazil ANVISA and TGA Australia. The Company also operates the Encube Advanced Research Centre in Palava, Mumbai, which is approved by the USFDA and supports formulation development, analytical research and advanced drug delivery systems. The Company has established a presence in international markets through its Global Generics and Global CDMO businesses, serving over 160 pharmaceutical companies across 50 countries through its CDMO operations. Its India Branded Formulations business is supported by a distribution network comprising over 500,000 retailers and more than 2,500 distributors. The Company has also developed a portfolio of generic topical products for regulated markets, with 54 ANDAs commercialised cumulatively as of September 30, 2026. As of September 30, 2026, the Company had 1,815 permanent employees, including personnel across production and operations, quality control and assurance, research and development, supply chain, human resources, administration and other functions. In addition, it engaged 1,183 factory workers and 164 third-party field force personnel. Competitive Strengths Integrated R&D and Manufacturing Capabilities. Strong Position in the US Topical Generics Market. Strong Quality and Regulatory Compliance Track Record. Established Brand Portfolio and Pan-India Distribution Network. Long-Standing Relationships with Global Pharmaceutical Customers. Large-Scale Manufacturing Infrastructure with Global Regulatory Approvals. Established Global Presence in Complex Topical and Transdermal Formulations. Diversified Business Model Across Global Generics, CDMO and India Branded Formulations."
+   ],
+   "promoters": "Mehul Madhusudan Shah",
+   "financials": {
+    "head": [
+     "Period Ended",
+     "30 Sep 2026",
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "rows": [
+     [
+      "Assets",
+      "3,107.90",
+      "2,792.10",
+      "2,300.10",
+      "1,871.80"
+     ],
+     [
+      "Total Income",
+      "1,091.90",
+      "1,911.80",
+      "1,369.00",
+      "1,098.20"
+     ],
+     [
+      "Profit After Tax",
+      "280.30",
+      "436.70",
+      "249.60",
+      "156.10"
+     ],
+     [
+      "EBITDA",
+      "410.50",
+      "663.30",
+      "452.10",
+      "297.60"
+     ],
+     [
+      "NET Worth",
+      "",
+      "1,953.60",
+      "1,512.80",
+      "1,258.40"
+     ],
+     [
+      "Reserves and Surplus",
+      "2,151.10",
+      "1,915.20",
+      "1,495.20",
+      "1,243.40"
+     ],
+     [
+      "Total Borrowing",
+      "213.20",
+      "221.70",
+      "230.50",
+      "228.10"
+     ],
+     [
+      "Amount in ₹ Crore"
+     ]
+    ],
+    "title": "Company Financials (Restated Consolidated)",
+    "asOf": "2026-09-30"
+   },
+   "peers": {
+    "head": [
+     "Company Name",
+     "EPS (Basic)",
+     "EPS (Diluted)",
+     "NAV (₹ per share)",
+     "P/E (x)",
+     "RoNW (%)",
+     "P/BV Ratio",
+     "Financial statements"
+    ],
+    "rows": [
+     [
+      "Encube Ethicals Ltd.",
+      "14.38",
+      "14.36",
+      "64.29",
+      "",
+      "25.21",
+      "",
+      "Consolidated"
+     ],
+     [
+      "Dr. Reddy's Laboratories",
+      "50.41",
+      "50.35",
+      "453.98",
+      "27.57",
+      "11.75",
+      "3.06",
+      "Consolidated"
+     ],
+     [
+      "Lupin",
+      "116.75",
+      "116.44",
+      "489.98",
+      "17.23",
+      "26.90",
+      "4.10",
+      "Consolidated"
+     ],
+     [
+      "Zydus Lifesciences",
+      "50.09",
+      "50.09",
+      "269.43",
+      "23.81",
+      "19.74",
+      "4.43",
+      "Consolidated"
+     ],
+     [
+      "Aurobindo Pharma",
+      "60.34",
+      "60.34",
+      "652.39",
+      "30.03",
+      "9.94",
+      "2.78",
+      "Consolidated"
+     ],
+     [
+      "Glenmark Pharmaceuticals",
+      "48.26",
+      "48.24",
+      "372.33",
+      "56.86",
+      "14.07",
+      "7.37",
+      "Consolidated"
+     ],
+     [
+      "Alembic Pharmaceuticals",
+      "34.33",
+      "34.33",
+      "288.70",
+      "29.69",
+      "12.42",
+      "3.54",
+      "Consolidated"
+     ],
+     [
+      "Rubicon Research",
+      "15.52",
+      "15.31",
+      "77.10",
+      "120.89",
+      "26.97",
+      "24.03",
+      "Consolidated"
+     ],
+     [
+      "Gland Pharma",
+      "62.35",
+      "62.28",
+      "625.62",
+      "54.09",
+      "10.53",
+      "5.39",
+      "Consolidated"
+     ],
+     [
+      "OneSource Specialty Pharma",
+      "6.44",
+      "6.44",
+      "508.22",
+      "",
+      "1.26",
+      "3.04",
+      "Consolidated"
+     ]
+    ],
+    "asOf": "2026-03-31"
+   },
+   "reservation": {
+    "head": [
+     "Investor Category",
+     "Shares"
+    ],
+    "rows": [
+     [
+      "QIB",
+      "Not more than 50% of the Offer"
+     ],
+     [
+      "Retail",
+      "Not less than 35% of the Offer"
+     ],
+     [
+      "NII",
+      "Not less than 15% of the Offer"
+     ]
+    ]
+   },
+   "kpiPeriods": [
+    {
+     "asOf": "2026-03-31",
+     "roe": 25.65,
+     "roce": 32.3,
+     "ronw": 25.21,
+     "patMargin": 23.62,
+     "ebitdaMargin": 35.88,
+     "debtEquity": 0.13
+    },
+    {
+     "asOf": "2026-09-30",
+     "roe": 13.7,
+     "roce": 17.69,
+     "ronw": 13.42,
+     "patMargin": 26.33,
+     "ebitdaMargin": 38.56,
+     "debtEquity": 0.11
+    }
+   ],
+   "holding": {
+    "promoterPre": 80.63,
+    "promoterPost": 71.49,
+    "sharesPre": 304926240.0,
+    "sharesPost": 304926240.0
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-11-30",
+     "gmp": 167.0,
+     "est": 824.0,
+     "pct": 25.42,
+     "kostakSauda": "2800/39200"
+    }
+   ],
+   "company": {
+    "address": "803, B Wing, HDIL Kaledonia, Sahar Road, Andheri East",
+    "website": "https://www.encubeethicals.com/",
     "process": "Book Build Issue"
    }
   }
@@ -137622,6 +138046,7 @@
    "2316",
    "2340",
    "2349",
+   "2365",
    "2384"
   ],
   "league": [
@@ -137803,7 +138228,7 @@
   ]
  },
  "tape": {
-  "asOf": "2026-11-30T06:44:28+05:30",
+  "asOf": "2026-11-30T15:23:38+05:30",
   "dates": [
    "2026-02-26",
    "2026-02-27",
@@ -302053,6 +302478,10 @@
   "2384": {
    "src": "vishwasrefoils_logo.png",
    "at": "2026-11-27"
+  },
+  "2365": {
+   "src": "encube-ethicals-logo.png",
+   "at": "2026-11-30"
   }
  },
  "calendar": {
@@ -302430,6 +302859,14 @@
    {
     "date": "2026-12-03",
     "kind": "open",
+    "name": "Encube Ethicals",
+    "igId": "2365",
+    "sme": false,
+    "src": "record"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "open",
     "name": "Vishwas Refoils & Consumer",
     "igId": "2384",
     "sme": true,
@@ -302563,6 +303000,14 @@
    {
     "date": "2026-12-07",
     "kind": "close",
+    "name": "Encube Ethicals",
+    "igId": "2365",
+    "sme": false,
+    "src": "record"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "close",
     "name": "Vishwas Refoils & Consumer",
     "igId": "2384",
     "sme": true,
@@ -302611,6 +303056,14 @@
    {
     "date": "2026-12-08",
     "kind": "allotment",
+    "name": "Encube Ethicals",
+    "igId": "2365",
+    "sme": false,
+    "src": "record"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "allotment",
     "name": "Vishwas Refoils & Consumer",
     "igId": "2384",
     "sme": true,
@@ -302653,6 +303106,14 @@
     "kind": "allotment",
     "name": "Integris Medtech",
     "igId": "2029",
+    "sme": false,
+    "src": "record"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "refund",
+    "name": "Encube Ethicals",
+    "igId": "2365",
     "sme": false,
     "src": "record"
    },
@@ -302721,6 +303182,14 @@
     "kind": "refund",
     "name": "Integris Medtech",
     "igId": "2029",
+    "sme": false,
+    "src": "record"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "listing",
+    "name": "Encube Ethicals",
+    "igId": "2365",
     "sme": false,
     "src": "record"
    },
@@ -303301,6 +303770,15 @@
    {
     "date": "2027-01-07",
     "kind": "lockin30",
+    "name": "Encube Ethicals",
+    "igId": "2365",
+    "sme": false,
+    "src": "anchors",
+    "amountCr": null
+   },
+   {
+    "date": "2027-01-07",
+    "kind": "lockin30",
     "name": "Vishwas Refoils & Consumer",
     "igId": "2384",
     "sme": true,
@@ -303475,6 +303953,39 @@
     ],
     "lockIn30": "2026-12-05",
     "lockIn90": "2027-02-03"
+   },
+   "2365": {
+    "name": "Encube Ethicals",
+    "sme": false,
+    "status": "Upcoming",
+    "open": "2026-12-03",
+    "close": "2026-12-07",
+    "allotment": "2026-12-08",
+    "refund": "2026-12-09",
+    "listing": "2026-12-10",
+    "blocks": {
+     "retail": {
+      "amount": 14454,
+      "shares": 22,
+      "lots": 1
+     },
+     "snii": {
+      "amount": 202356,
+      "shares": 308,
+      "lots": 14
+     },
+     "bnii": {
+      "amount": 1011780,
+      "shares": 1540,
+      "lots": 70
+     }
+    },
+    "releaseDate": "2026-12-09",
+    "releaseSrc": "refund",
+    "blockedDays": 2,
+    "fundReuse": [],
+    "lockIn30": "2027-01-07",
+    "lockIn90": "2027-03-08"
    },
    "2029": {
     "name": "Integris Medtech",
@@ -303663,7 +304174,7 @@
      "2026-12",
      "2027-01"
     ],
-    "events": 105
+    "events": 110
    },
    "ig607": {
     "rows": 5,
