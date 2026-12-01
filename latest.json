@@ -1,6 +1,6 @@
 {
  "meta": {
-  "asOf": "2026-12-01T08:44:49+05:30",
+  "asOf": "2026-12-01T17:38:55+05:30",
   "awaitingData": [
    "ILJIN Electronics",
    "SJVN Green Energy",
@@ -18,7 +18,7 @@
    "Bajaj Energy",
    "Gretex Share Broking"
   ],
-  "label": "1 Dec 2026, 08:44 IST",
+  "label": "1 Dec 2026, 17:38 IST",
   "marketNotes": [
    "9 Sep refresh: Trendlyne MCP attached (7 calls — 8 parent prices at the 8 Sep close, SAST logs for RELIANCE, COALINDIA, EDELWEISS, HEROMOTOCO). Collector feed still unconfigured. Superinvestor move prices and the quota pipeline are carried from 8 Sep.",
    "Six mainboard issues opened today (ARCIL, LCC Projects, Karamtara, Rentomojo, Manipal Payment, Steamhouse) plus SME Amtech Esters, Vinod Texworld and Infrax Renewable. Pranav Constructions and Apana Logistics close today; Qualiance International closed 8 Sep and lists 11 Sep.",
@@ -39,8 +39,8 @@
   ],
   "quotaSourceNote": "Quota pipeline fully re-verified 7 Sep 2026 (Monday sweep: every approved/DRHP/awaited row, last-10-day search, plus a new-filing search for listed-parent subsidiaries) against dated reports (Business Standard, Business Today, Moneycontrol, ET, Upstox, SEBI/BSE filings); source links on each row.",
   "unresolved": [
-   "[subscription] subscription missing for A J Packaging — check NSE/BSE ids on the row",
-   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics"
+   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics",
+   "[gmp] gmp: no grey-market print found for open issue Airpro Technology"
   ]
  },
  "expected": [
@@ -1864,8 +1864,8 @@
    "issueSizeCr": 360.76,
    "freshCr": 192.0,
    "ofsCr": 168.76,
-   "gmp": 1.0,
-   "gmpPct": 0.52,
+   "gmp": 1.25,
+   "gmpPct": 0.65,
    "gmpTrend": "flat",
    "sub": {
     "qib": 1.78,
@@ -1895,17 +1895,17 @@
    "gmpWitness": {
     "src": "ipowatch",
     "gmp": 1.0,
-    "gmpPct": 0.52,
+    "gmpPct": 0.65,
     "agree": true
    },
-   "igFetchedAt": "2026-12-01T06:43:59+05:30",
+   "igFetchedAt": "2026-12-01T13:08:25+05:30",
    "refund": "2026-12-02",
    "sector": "Restaurants",
    "anchorShares": 8499483,
    "logo": "foodlink-fb-india-ltd-logo.jpeg",
-   "gmpAsOf": "2026-12-01T06:02:00+05:30",
-   "gmpEve": 1.0,
-   "gmpEveAsOf": "2026-12-01T06:02:00+05:30",
+   "gmpAsOf": "2026-12-01T12:37:00+05:30",
+   "gmpEve": 1.25,
+   "gmpEveAsOf": "2026-12-01T12:37:00+05:30",
    "facts": {
     "sector": "Restaurants",
     "listingAt": "BSE, NSE",
@@ -1991,7 +1991,7 @@
      "received": 143177,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-01T08:43:42+05:30"
+    "asOf": "2026-12-01T17:38:49+05:30"
    }
   },
   {
@@ -2013,12 +2013,12 @@
    "gmpPct": 19.77,
    "gmpTrend": "flat",
    "sub": {
-    "qib": 0.0,
-    "nii": 0.0,
-    "retail": 0.0,
-    "total": 0.0,
-    "asOf": "2026-12-01T08:43:43+05:30",
-    "src": "bse"
+    "qib": 10.52,
+    "nii": 11.39,
+    "retail": 8.35,
+    "total": 9.62,
+    "asOf": "2026-12-01T17:03:00+05:30",
+    "src": "nse"
    },
    "shareholderQuota": {
     "flag": false,
@@ -2036,10 +2036,10 @@
    "igId": "2290",
    "bseIpoNo": "8100",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-01T08:43:32+05:30",
+   "igFetchedAt": "2026-12-01T17:38:37+05:30",
    "refund": "2026-12-07",
    "sector": "Tyres & Rubber Products",
-   "anchorShares": 0,
+   "anchorShares": 2183090,
    "logo": "matangi-rubber-logo.png",
    "apply": {
     "retail": {
@@ -2058,9 +2058,9 @@
      "lots": 67
     }
    },
-   "gmpAsOf": "2026-12-01T08:02:00+05:30",
+   "gmpAsOf": "2026-12-01T17:02:00+05:30",
    "gmpEve": 34.0,
-   "gmpEveAsOf": "2026-12-01T08:02:00+05:30",
+   "gmpEveAsOf": "2026-12-01T17:02:00+05:30",
    "facts": {
     "sector": "Tyres & Rubber Products",
     "listingAt": "BSE, NSE",
@@ -2095,10 +2095,10 @@
     ],
     "docs": {
      "drhp": "https://nsearchives.nseindia.com/corporate/Registration_25052026235319_Matangi_Draft_Red_Herring_Prospectus.pdf",
-     "rhp": "https://matangirubber.com/wp-content/uploads/2026/11/Matangi_Red-Herring-Prospectus.pdf",
+     "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/matangi-rubber-limited-rhp_105931.html",
      "anchorLetter": "https://www.chittorgarh.net/reports/anchor-investor/matangi-ipo-anchor-book.pdf"
     },
-    "asOf": "2026-11-30T18:28:00+05:30"
+    "asOf": "2026-12-01T15:25:00+05:30"
    },
    "gmpSrc": "investorgain",
    "gmpWitness": {
@@ -2106,6 +2106,39 @@
     "gmp": 34.0,
     "gmpPct": 19.77,
     "agree": true
+   },
+   "apps": {
+    "qib": {
+     "reserved": 1455397,
+     "received": 21,
+     "reservedSrc": "narada"
+    },
+    "nii": {
+     "reserved": 896,
+     "received": 5231,
+     "reservedSrc": "narada"
+    },
+    "bnii": {
+     "reserved": 597,
+     "received": 1246,
+     "reservedSrc": "rhp=narada"
+    },
+    "snii": {
+     "reserved": 298,
+     "received": 3985,
+     "reservedSrc": "rhp"
+    },
+    "retail": {
+     "reserved": 29275,
+     "received": 197678,
+     "reservedSrc": "rhp=narada"
+    },
+    "total": {
+     "reserved": 1485568,
+     "received": 202930,
+     "reservedSrc": "narada"
+    },
+    "asOf": "2026-12-01T17:38:55+05:30"
    }
   },
   {
@@ -2123,8 +2156,8 @@
    "issueSizeCr": 175.5,
    "freshCr": 175.5,
    "ofsCr": null,
-   "gmp": 17.5,
-   "gmpPct": 26.92,
+   "gmp": 15.0,
+   "gmpPct": 23.08,
    "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
@@ -2143,7 +2176,7 @@
    "igId": "2232",
    "bseIpoNo": "8102",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-01T06:43:59+05:30",
+   "igFetchedAt": "2026-12-01T13:08:25+05:30",
    "sector": "Civil Construction",
    "anchorShares": 0,
    "logo": "monomark-engineering-logo.png",
@@ -2179,13 +2212,13 @@
    "gmpWitness": {
     "src": "ipowatch",
     "gmp": 17.0,
-    "gmpPct": 26.92,
-    "agree": true
+    "gmpPct": 26.15,
+    "agree": false
    },
    "refund": "2026-12-08",
-   "gmpAsOf": "2026-12-01T06:02:00+05:30",
-   "gmpEve": 17.5,
-   "gmpEveAsOf": "2026-12-01T06:02:00+05:30",
+   "gmpAsOf": "2026-12-01T12:37:00+05:30",
+   "gmpEve": 17.0,
+   "gmpEveAsOf": "2026-12-01T12:37:00+05:30",
    "apply": {
     "retail": {
      "amount": 14625,
@@ -2239,7 +2272,7 @@
    "igId": "2340",
    "bseIpoNo": "8105",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-01T06:43:59+05:30",
+   "igFetchedAt": "2026-12-01T13:08:25+05:30",
    "sector": "Personal Care",
    "anchorShares": 0,
    "logo": "main-swara-logo.png",
@@ -2271,7 +2304,7 @@
      "drhp": "https://nsearchives.nseindia.com/corporate/Registration_02072026083806_DRHP.pdf",
      "rhp": "https://www.swarababy.com/wp-content/uploads/2026/11/Project-Dream-Red-Herring-Prospectus-Filing-Version.pdf"
     },
-    "asOf": "2026-11-27T23:00:00+05:30"
+    "asOf": "2026-12-01T10:35:00+05:30"
    },
    "refund": "2026-12-08",
    "apply": {
@@ -2291,14 +2324,14 @@
      "lots": 67
     }
    },
-   "gmpAsOf": "2026-12-01T06:02:00+05:30",
-   "gmpEve": 2.0,
-   "gmpEveAsOf": "2026-12-01T06:02:00+05:30",
+   "gmpAsOf": "2026-12-01T12:37:00+05:30",
+   "gmpEve": 3.25,
+   "gmpEveAsOf": "2026-12-01T12:37:00+05:30",
    "gmpSrc": "investorgain",
    "gmpWitness": {
     "src": "ipowatch",
     "gmp": 2.0,
-    "gmpPct": 1.8,
+    "gmpPct": 2.48,
     "agree": true
    }
   },
@@ -2317,9 +2350,9 @@
    "issueSizeCr": 2830.79,
    "freshCr": null,
    "ofsCr": 2830.79,
-   "gmp": 166.0,
-   "gmpPct": 25.27,
-   "gmpTrend": "flat",
+   "gmp": 171.0,
+   "gmpPct": 26.03,
+   "gmpTrend": "up",
    "sub": null,
    "shareholderQuota": {
     "flag": false,
@@ -2340,11 +2373,11 @@
    "gmpSrc": "investorgain",
    "gmpWitness": {
     "src": "ipowatch",
-    "gmp": 166.0,
-    "gmpPct": 25.27,
+    "gmp": 165.0,
+    "gmpPct": 25.11,
     "agree": true
    },
-   "igFetchedAt": "2026-12-01T06:43:59+05:30",
+   "igFetchedAt": "2026-12-01T13:08:25+05:30",
    "refund": "2026-12-09",
    "sector": "Pharmaceuticals",
    "anchorShares": 0,
@@ -2366,9 +2399,9 @@
      "lots": 70
     }
    },
-   "gmpAsOf": "2026-12-01T06:02:00+05:30",
+   "gmpAsOf": "2026-12-01T12:37:00+05:30",
    "gmpEve": 166.0,
-   "gmpEveAsOf": "2026-12-01T06:02:00+05:30",
+   "gmpEveAsOf": "2026-12-01T12:37:00+05:30",
    "facts": {
     "sector": "Pharmaceuticals",
     "listingAt": "BSE, NSE",
@@ -2417,8 +2450,8 @@
    "issueSizeCr": 1112.6,
    "freshCr": 600.0,
    "ofsCr": 512.6,
-   "gmp": 45.0,
-   "gmpPct": 9.51,
+   "gmp": 24.0,
+   "gmpPct": 5.07,
    "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
@@ -2437,7 +2470,7 @@
    "igId": "2029",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-01T06:43:59+05:30",
+   "igFetchedAt": "2026-12-01T13:08:25+05:30",
    "refund": "2026-12-10",
    "sector": "Medical Equipment & Supplies",
    "anchorShares": 0,
@@ -2472,13 +2505,13 @@
      "drhp": "https://www.sebi.gov.in/filings/public-issues/oct-2025/integris-medtech-limited_97425.html",
      "rhp": "https://www.chittorgarh.net/reports/ipo_notes/integris-medtech-limited-rhp.pdf"
     },
-    "asOf": "2026-11-30T23:00:00+05:30"
+    "asOf": "2026-12-01T10:14:00+05:30"
    },
    "gmpSrc": "investorgain",
    "gmpWitness": {
     "src": "ipowatch",
-    "gmp": 45.0,
-    "gmpPct": 9.51,
+    "gmp": 24.0,
+    "gmpPct": 5.07,
     "agree": true
    },
    "apply": {
@@ -2498,9 +2531,9 @@
      "lots": 69
     }
    },
-   "gmpAsOf": "2026-12-01T06:02:00+05:30",
-   "gmpEve": 45.0,
-   "gmpEveAsOf": "2026-12-01T06:02:00+05:30"
+   "gmpAsOf": "2026-12-01T12:37:00+05:30",
+   "gmpEve": 27.0,
+   "gmpEveAsOf": "2026-12-01T12:37:00+05:30"
   },
   {
    "name": "Tmc Transformers (India)",
@@ -2511,14 +2544,14 @@
    "close": "2026-12-08",
    "allotment": "2026-12-09",
    "listing": "2026-12-11",
-   "bandLow": null,
-   "bandHigh": null,
-   "lotSize": null,
+   "bandLow": 611.0,
+   "bandHigh": 642.0,
+   "lotSize": 23,
    "issueSizeCr": 550.0,
    "freshCr": 550.0,
    "ofsCr": null,
-   "gmp": 80.0,
-   "gmpPct": null,
+   "gmp": 56.0,
+   "gmpPct": 8.72,
    "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
@@ -2537,7 +2570,7 @@
    "igId": "2332",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-01T06:43:59+05:30",
+   "igFetchedAt": "2026-12-01T13:08:25+05:30",
    "refund": "2026-12-10",
    "sector": "Heavy Electrical Equipment",
    "anchorShares": 0,
@@ -2546,15 +2579,19 @@
     "sector": "Heavy Electrical Equipment",
     "listingAt": "BSE, NSE",
     "kpis": {
-     "asOf": "2026-03-31",
-     "roe": 75.21,
-     "roce": 79.31,
-     "debtEquity": 0.13,
-     "ronw": 62.28,
-     "patMargin": 22.94,
-     "ebitdaMargin": 31.89,
-     "eps": 13.89,
-     "promoterPre": 96.57
+     "asOf": "2026-06-30",
+     "debtEquity": 0.42,
+     "ronw": 13.82,
+     "patMargin": -4.22,
+     "ebitdaMargin": 31.67,
+     "pb": 19.66,
+     "eps": 13.51,
+     "epsPost": -3.2,
+     "pe": 47.52,
+     "pePost": -200.63,
+     "mcapCr": 5099.09,
+     "promoterPre": 96.57,
+     "promoterPost": 83.8
     },
     "registrar": "MUFG Intime India Pvt.Ltd.",
     "leadManagers": [
@@ -2562,20 +2599,38 @@
      "Intensive Fiscal Services Pvt.Ltd."
     ],
     "docs": {
-     "drhp": "https://www.bseindia.com/corporates/download/356318/IPO%20Prior/DRHP_20260630230617.zip"
+     "drhp": "https://www.bseindia.com/corporates/download/356318/IPO%20Prior/DRHP_20260630230617.zip",
+     "rhp": "https://intensivefiscal.com/documents/tmc-transformers-(india)-limited-red-herring-prospectus.pdf"
     },
-    "asOf": "2026-11-30T16:01:00+05:30"
+    "asOf": "2026-12-01T11:43:00+05:30"
    },
    "gmpSrc": "investorgain",
    "gmpWitness": {
     "src": "ipowatch",
-    "gmp": 80.0,
-    "gmpPct": null,
+    "gmp": 56.0,
+    "gmpPct": 8.72,
     "agree": true
    },
-   "gmpAsOf": "2026-12-01T06:02:00+05:30",
-   "gmpEve": 80.0,
-   "gmpEveAsOf": "2026-12-01T06:02:00+05:30"
+   "gmpAsOf": "2026-12-01T12:37:00+05:30",
+   "gmpEve": 70.0,
+   "gmpEveAsOf": "2026-12-01T12:37:00+05:30",
+   "apply": {
+    "retail": {
+     "amount": 14766,
+     "shares": 23,
+     "lots": 1
+    },
+    "snii": {
+     "amount": 206724,
+     "shares": 322,
+     "lots": 14
+    },
+    "bnii": {
+     "amount": 1004088,
+     "shares": 1564,
+     "lots": 68
+    }
+   }
   },
   {
    "name": "Travelstack Tech",
@@ -2586,15 +2641,15 @@
    "close": "2026-12-08",
    "allotment": "2026-12-09",
    "listing": "2026-12-11",
-   "bandLow": null,
-   "bandHigh": null,
-   "lotSize": null,
-   "issueSizeCr": null,
-   "freshCr": 250.0,
-   "ofsCr": null,
-   "gmp": null,
-   "gmpPct": null,
-   "gmpTrend": null,
+   "bandLow": 166.0,
+   "bandHigh": 175.0,
+   "lotSize": 85,
+   "issueSizeCr": 662.65,
+   "freshCr": 200.0,
+   "ofsCr": 462.65,
+   "gmp": 0.0,
+   "gmpPct": 0.0,
+   "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
     "flag": false,
@@ -2612,7 +2667,7 @@
    "igId": "2065",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-01T08:43:32+05:30",
+   "igFetchedAt": "2026-12-01T15:08:35+05:30",
    "refund": "2026-12-10",
    "sector": "Tour, Travel Related Services",
    "anchorShares": 0,
@@ -2621,11 +2676,21 @@
     "sector": "Tour, Travel Related Services",
     "listingAt": "BSE, NSE",
     "kpis": {
-     "asOf": "2025-03-31",
-     "roe": 2.84,
-     "debtEquity": 0.41,
-     "patMargin": -0.86,
-     "promoterPre": 90.42
+     "asOf": "2026-06-30",
+     "roe": 1.52,
+     "roce": 2.75,
+     "debtEquity": 0.54,
+     "ronw": 1.52,
+     "patMargin": 1.27,
+     "ebitdaMargin": 3.13,
+     "pb": 13.1,
+     "eps": 2.96,
+     "epsPost": 0.75,
+     "pe": 59.12,
+     "pePost": 233.33,
+     "mcapCr": 2755.34,
+     "promoterPre": 25.48,
+     "promoterPost": 18.1
     },
     "registrar": "MUFG Intime India Pvt.Ltd.",
     "leadManagers": [
@@ -2634,10 +2699,31 @@
      "Nuvama Wealth Management Ltd."
     ],
     "docs": {
-     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_18122025070701_TravelstackTechLimitedDRHP.pdf"
+     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_18122025070701_TravelstackTechLimitedDRHP.pdf",
+     "rhp": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
     },
-    "asOf": "2026-12-01T08:28:00+05:30"
-   }
+    "asOf": "2026-12-01T11:38:00+05:30"
+   },
+   "apply": {
+    "retail": {
+     "amount": 14875,
+     "shares": 85,
+     "lots": 1
+    },
+    "snii": {
+     "amount": 208250,
+     "shares": 1190,
+     "lots": 14
+    },
+    "bnii": {
+     "amount": 1011500,
+     "shares": 5780,
+     "lots": 68
+    }
+   },
+   "gmpAsOf": "2026-12-01T14:35:00+05:30",
+   "gmpEve": 0.0,
+   "gmpEveAsOf": "2026-12-01T14:35:00+05:30"
   }
  ],
  "offers": {
@@ -3166,7 +3252,7 @@
    "igId": "2349",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-01T06:43:59+05:30",
+   "igFetchedAt": "2026-12-01T13:08:25+05:30",
    "refund": "2026-12-01",
    "sector": "Sugar",
    "anchorShares": 0,
@@ -3188,9 +3274,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-01T06:02:00+05:30",
+   "gmpAsOf": "2026-12-01T12:37:00+05:30",
    "gmpEve": 1.0,
-   "gmpEveAsOf": "2026-12-01T06:02:00+05:30",
+   "gmpEveAsOf": "2026-12-01T12:37:00+05:30",
    "facts": {
     "sector": "Sugar",
     "listingAt": "NSE SME",
@@ -3218,9 +3304,10 @@
     "docs": {
      "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/DRHP_SSGID.zip",
      "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_SHREESIDHI.zip",
+     "prospectus": "https://shreesiddhivinayakgreentech.com/wp-content/uploads/2026/11/Prospectuspdf.pdf",
      "allotment": "https://www.masserv.com/opt.asp"
     },
-    "asOf": "2026-11-30T18:15:00+05:30"
+    "asOf": "2026-12-01T12:42:00+05:30"
    },
    "gmpSrc": "investorgain",
    "gmpWitness": {
@@ -3278,14 +3365,14 @@
    "issueSizeCr": 33.86,
    "freshCr": 27.13,
    "ofsCr": 6.73,
-   "gmp": 1.0,
-   "gmpPct": 1.01,
-   "gmpTrend": "down",
+   "gmp": 0.0,
+   "gmpPct": 0.0,
+   "gmpTrend": "flat",
    "sub": {
-    "other": 0.71,
-    "retail": 1.45,
-    "total": 1.08,
-    "asOf": "2026-12-01T08:43:43+05:30",
+    "other": 1.3,
+    "retail": 2.42,
+    "total": 1.86,
+    "asOf": "2026-12-01T17:38:55+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -3304,7 +3391,7 @@
    "igId": "2316",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-01T08:43:32+05:30",
+   "igFetchedAt": "2026-12-01T17:38:37+05:30",
    "refund": "2026-12-03",
    "sector": "Industrial Products",
    "anchorShares": 0,
@@ -3326,9 +3413,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-01T08:02:00+05:30",
-   "gmpEve": 1.0,
-   "gmpEveAsOf": "2026-12-01T08:02:00+05:30",
+   "gmpAsOf": "2026-12-01T17:02:00+05:30",
+   "gmpEve": 0.0,
+   "gmpEveAsOf": "2026-12-01T17:02:00+05:30",
    "facts": {
     "sector": "Industrial Products",
     "listingAt": "NSE SME",
@@ -3358,29 +3445,24 @@
     "asOf": "2026-11-27T23:00:00+05:30"
    },
    "gmpSrc": "investorgain",
-   "gmpWitness": {
-    "src": "ipowatch",
-    "gmp": 3.0,
-    "gmpPct": 3.03,
-    "agree": false
-   },
+   "gmpWitness": null,
    "apps": {
     "other": {
      "reserved": 475,
-     "received": 285,
+     "received": 461,
      "reservedSrc": "narada"
     },
     "retail": {
      "reserved": 713,
-     "received": 1035,
+     "received": 1723,
      "reservedSrc": "narada"
     },
     "total": {
      "reserved": 1188,
-     "received": 1320,
+     "received": 2184,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-01T08:43:43+05:30"
+    "asOf": "2026-12-01T17:38:55+05:30"
    }
   },
   {
@@ -3401,7 +3483,16 @@
    "gmp": 26.0,
    "gmpPct": 14.44,
    "gmpTrend": "flat",
-   "sub": null,
+   "sub": {
+    "qib": 11.65,
+    "nii": 2.0,
+    "bnii": 2.27,
+    "snii": 1.44,
+    "retail": 2.55,
+    "total": 5.0,
+    "asOf": "2026-12-01T17:38:55+05:30",
+    "src": "narada"
+   },
    "shareholderQuota": {
     "flag": false,
     "src": "ig",
@@ -3425,7 +3516,7 @@
     "gmpPct": 14.44,
     "agree": true
    },
-   "igFetchedAt": "2026-12-01T08:43:32+05:30",
+   "igFetchedAt": "2026-12-01T17:38:37+05:30",
    "refund": "2026-12-07",
    "sector": "Packaging",
    "anchorShares": 840000,
@@ -3447,9 +3538,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-01T08:02:00+05:30",
+   "gmpAsOf": "2026-12-01T17:02:00+05:30",
    "gmpEve": 26.0,
-   "gmpEveAsOf": "2026-12-01T08:02:00+05:30",
+   "gmpEveAsOf": "2026-12-01T17:02:00+05:30",
    "facts": {
     "sector": "Packaging",
     "listingAt": "NSE SME",
@@ -3474,10 +3565,43 @@
     ],
     "docs": {
      "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_30032026183242_DRHP_AJPackagingLtd_300326.pdf",
-     "rhp": "https://dnafinserv.com/wp-content/uploads/2026/11/Red-Herring-Prospectus.pdf",
+     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_AJPACK.zip",
      "anchorLetter": "https://www.chittorgarh.net/reports/anchor-investor/ajpackaging-ipo-anchor-book.pdf"
     },
-    "asOf": "2026-11-30T18:45:00+05:30"
+    "asOf": "2026-12-01T10:35:00+05:30"
+   },
+   "apps": {
+    "qib": {
+     "reserved": 708,
+     "received": 7,
+     "reservedSrc": "narada"
+    },
+    "nii": {
+     "reserved": 180,
+     "received": 198,
+     "reservedSrc": "narada"
+    },
+    "bnii": {
+     "reserved": 120,
+     "received": 117,
+     "reservedSrc": "narada"
+    },
+    "snii": {
+     "reserved": 60,
+     "received": 81,
+     "reservedSrc": "narada"
+    },
+    "retail": {
+     "reserved": 632,
+     "received": 1614,
+     "reservedSrc": "narada"
+    },
+    "total": {
+     "reserved": 1520,
+     "received": 1819,
+     "reservedSrc": "narada"
+    },
+    "asOf": "2026-12-01T17:38:55+05:30"
    }
   },
   {
@@ -3515,7 +3639,7 @@
    "igId": "2384",
    "bseIpoNo": "8111",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-01T06:43:59+05:30",
+   "igFetchedAt": "2026-12-01T13:08:25+05:30",
    "refund": "2026-12-09",
    "sector": "Edible Oil",
    "anchorShares": 798400,
@@ -3537,9 +3661,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-01T06:02:00+05:30",
+   "gmpAsOf": "2026-12-01T12:37:00+05:30",
    "gmpEve": 3.0,
-   "gmpEveAsOf": "2026-12-01T06:02:00+05:30",
+   "gmpEveAsOf": "2026-12-01T12:37:00+05:30",
    "facts": {
     "sector": "Edible Oil",
     "listingAt": "BSE SME",
@@ -3587,15 +3711,15 @@
    "close": "2026-12-09",
    "allotment": "2026-12-10",
    "listing": "2026-12-14",
-   "bandLow": null,
-   "bandHigh": null,
-   "lotSize": null,
-   "issueSizeCr": 0.55,
-   "freshCr": null,
+   "bandLow": 66.0,
+   "bandHigh": 70.0,
+   "lotSize": 2000,
+   "issueSizeCr": 38.37,
+   "freshCr": 38.37,
    "ofsCr": null,
-   "gmp": null,
-   "gmpPct": null,
-   "gmpTrend": null,
+   "gmp": 0.0,
+   "gmpPct": 0.0,
+   "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
     "flag": false,
@@ -3613,7 +3737,7 @@
    "igId": "1797",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-01T06:43:59+05:30",
+   "igFetchedAt": "2026-12-01T13:08:25+05:30",
    "refund": "2026-12-11",
    "sector": "Iron & Steel",
    "anchorShares": 1638000,
@@ -3642,8 +3766,28 @@
      "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_30092025052936_Shreyas_DRHP.pdf",
      "rhp": "https://www.chittorgarh.net/reports/ipo_notes/rhp-shreyasfabtechlimited.pdf"
     },
-    "asOf": "2026-11-30T22:08:00+05:30"
-   }
+    "asOf": "2026-12-01T08:55:00+05:30"
+   },
+   "apply": {
+    "retail": {
+     "amount": 280000,
+     "shares": 4000,
+     "lots": 2
+    },
+    "snii": {
+     "amount": 280000,
+     "shares": 6000,
+     "lots": 3
+    },
+    "bnii": {
+     "amount": 1120000,
+     "shares": 6000,
+     "lots": 3
+    }
+   },
+   "gmpAsOf": "2026-12-01T12:33:00+05:30",
+   "gmpEve": 0.0,
+   "gmpEveAsOf": "2026-12-01T12:33:00+05:30"
   }
  ],
  "comps": [
@@ -92423,8 +92567,41 @@
   ]
  },
  "integrity": {
-  "asOf": "2026-12-01T08:44:49+05:30",
+  "asOf": "2026-12-01T17:38:55+05:30",
   "checks": [
+   {
+    "area": "gmp",
+    "method": "investorgain:ok, ipowatch:ok",
+    "status": "ok",
+    "asOf": "9-Nov 9:37",
+    "elapsed": 2.03,
+    "calls": 2,
+    "note": "gmp: 10 board rows patched via investorgain; 11 active, 8 of them matched; gmp: second site — 9 agree (within 2% of the issue price), 1 differ, 0 quoted by one site only; gmp: 9 GMP-site names not on the board: Ajwa Projects (₹1, investorgain); Bombay Coated and Special Steels (₹8, investorgain); Crystal Crop Protection (₹17, investorgain); HGS (India) (₹27, investorgain); Johnsoncab Electricals (₹8, investorgain); Mahanadi Coalfields (₹0.7, investorgain); Maxwell Engineering Solutions (₹105, investorgain); Vedant Poly Fabs (₹1, investorgain) …",
+    "lastOk": "2026-12-01T17:38:55+05:30",
+    "dueBy": "2026-12-01T18:58:00+05:30"
+   },
+   {
+    "area": "details",
+    "method": "investorgain:ok",
+    "status": "ok",
+    "asOf": "2026-12-01T17:38:37+05:30",
+    "elapsed": 4.28,
+    "calls": 3,
+    "note": "3 records fetched for 13 identified listings (0 without an id); 0 anchor books updated, 109 on file",
+    "lastOk": "2026-12-01T17:38:55+05:30",
+    "dueBy": "2026-12-01T18:58:00+05:30"
+   },
+   {
+    "area": "subscription",
+    "method": "narada+nse:ok",
+    "status": "ok",
+    "asOf": "2026-12-01T17:38:55+05:30",
+    "elapsed": 13.46,
+    "calls": 7,
+    "note": "4/4 rows patched via narada, nse",
+    "lastOk": "2026-12-01T17:38:55+05:30",
+    "dueBy": "2026-12-01T18:58:00+05:30"
+   },
    {
     "area": "calendar",
     "method": "investorgain:ok",
@@ -92434,40 +92611,8 @@
     "calls": 5,
     "note": "investorgain list=13 carried=0 +nse=5 +bse=5 exchange-only=0: 8 mainboard, 5 sme; 3 open, 8 upcoming",
     "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
-   },
-   {
-    "area": "gmp",
-    "method": "investorgain:ok, ipowatch:ok",
-    "status": "ok",
-    "asOf": "9-Nov 9:37",
-    "elapsed": 1.63,
-    "calls": 2,
-    "note": "gmp: 11 board rows patched via investorgain; 11 active, 9 of them matched; gmp: second site — 10 agree (within 2% of the issue price), 1 differ, 0 quoted by one site only; gmp: 11 GMP-site names not on the board: Ajwa Projects (₹1, investorgain); Bombay Coated and Special Steels (₹8, investorgain); Carver Roboweld (₹4, investorgain); Crystal Crop Protection (₹17, investorgain); HGS (India) (₹27, investorgain); Johnsoncab Electricals (₹8, investorgain); M.K.Sons Fine Jewels (₹11, investorgain); Mahanadi Coalfields (₹0.7, investorgain) …",
-    "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T10:22:00+05:30"
-   },
-   {
-    "area": "details",
-    "method": "investorgain:ok",
-    "status": "ok",
-    "asOf": "2026-12-01T08:43:32+05:30",
-    "elapsed": 3.37,
-    "calls": 4,
-    "note": "4 records fetched for 13 identified listings (0 without an id); 1 anchor books updated, 109 on file; 1 first records fetched for upcoming issues",
-    "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T10:22:00+05:30"
-   },
-   {
-    "area": "subscription",
-    "method": "bse+narada+nse:ok",
-    "status": "ok",
-    "asOf": "2026-12-01T08:43:44+05:30",
-    "elapsed": 8.24,
-    "calls": 9,
-    "note": "3/4 rows patched via bse, narada, nse; no subscription for: A J Packaging",
-    "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T10:22:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "listings",
@@ -92478,7 +92623,8 @@
     "calls": 0,
     "note": "5 names priced, 0 moved to recent, 0 history points",
     "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "history",
@@ -92489,7 +92635,8 @@
     "calls": 2,
     "note": "1415 listings since 2022 (1000 SME); fetched 2026: 312; QIB on file for 116 of 415 mainboard issues; shareholder-quota books frozen for 1",
     "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "tape",
@@ -92500,7 +92647,8 @@
     "calls": 0,
     "note": "216 listings with an NSE symbol; 0 NSE file(s) read, 0 closes added; 184 trading days on file, 0 still to fill · 96 BSE-only listings; 0 BSE file(s) read, 0 closes added, 184 days on file",
     "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "anchorbook",
@@ -92511,7 +92659,8 @@
     "calls": 0,
     "note": "0 anchor books read (0 without an anchor table, 0 failed); 926 on file, 589 partial (feed gave only the first names); 0 of 1415 listings still to fetch",
     "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "evidence",
@@ -92522,7 +92671,8 @@
     "calls": 0,
     "note": "track records: 926 of 926 anchor books have an outcome; 916 of 1508 investors with 2+; 1415 listings; windows: mainboard 126, SME 237; 4 warnings",
     "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "players",
@@ -92533,7 +92683,8 @@
     "calls": 55,
     "note": "54 of 2839 anchor investors read (0 failed); names found for 0 of 13 unlisted issues",
     "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "parents",
@@ -92544,7 +92695,8 @@
     "calls": 0,
     "note": "5/5 parent prices; 31/35 investor stocks priced",
     "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "filings",
@@ -92555,7 +92707,8 @@
     "calls": 7,
     "note": "bse_ann: feed of 0 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (50 rows), 0 stage changes; discover: 1169 announcements scanned, 1 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 1 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 41 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 5 candidates (1 by announcement, 4 by group name); 12 leads held; 19 rows patched, 14 kept previous stage",
     "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "planner",
@@ -92566,7 +92719,8 @@
     "calls": 4,
     "note": "170 events 2026-11-24..2027-01-15, 13 issues with terms, 3 from the report only",
     "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "offers",
@@ -92577,7 +92731,8 @@
     "calls": 3,
     "note": "bse rows=23: 16 rights, 15 buybacks, 0 ofs, 0 ncd; 23 refreshed, 0 new, 0 closed windows dropped",
     "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "flows",
@@ -92588,7 +92743,8 @@
     "calls": 4,
     "note": "2026-11-30 already in history; nsdl to 2026-11-30: 11 months, 12 years; FII +6,305 / DII -2,306 Cr",
     "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "deals",
@@ -92599,7 +92755,8 @@
     "calls": 4,
     "note": "bulk.csv: 154 deals; block.csv: 36 deals; 0 tracked-investor deals of 190; 13 patterns; BSE bulk: 62 deals, 12 in this year's listings; BSE block: 6 deals, 0 in this year's listings; listing deals: 40 of today's 190 deals are in this year's listings (12 stocks); 1717 kept over 60 days; 215 of 312 listings have an NSE symbol; 242 with a BSE code",
     "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "news",
@@ -92610,7 +92767,8 @@
     "calls": 3,
     "note": "business-standard: 4/35 primary-market items; economic-times: 4/50 primary-market items; moneycontrol-ipo: 0/4 primary-market items; 8 fresh, 25 kept",
     "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "logos",
@@ -92621,7 +92779,8 @@
     "calls": 1,
     "note": "1 logos made, 0 missing, 0 errors; 0 left; 85 on file",
     "lastOk": "2026-12-01T08:44:49+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "research layer",
@@ -92633,7 +92792,7 @@
     "area": "run",
     "method": "collector",
     "status": "ok",
-    "note": "84s, 103 calls, 18/18 modules ok"
+    "note": "20s, 12 calls, 3/3 modules ok"
    }
   ],
   "discrepancies": [
@@ -124787,8 +124946,8 @@
   {
    "name": "Shreyas Fabtech",
    "date": "2026-12-04",
-   "amountCr": null,
-   "issueSizeCr": 0.55,
+   "amountCr": 11.47,
+   "issueSizeCr": 38.37,
    "count": null,
    "topTierShare": null,
    "investors": [],
@@ -124798,9 +124957,10 @@
    "lockIn30": "2027-01-09",
    "lockIn90": "2027-03-10",
    "anchorShares": 1638000,
-   "price": null,
-   "anchor": "bid 4 Dec · lock-in ends 9 Jan (half) and 10 Mar",
-   "note": "Anchor shares, allocation price, bid date and lock-in dates are fields of InvestorGain's IPO record. Who took the book is published only as the issuer's letter (linked), which a run does not read."
+   "price": 70.0,
+   "anchor": "₹11.47 Cr anchor book · bid 4 Dec · 30% of the issue · lock-in ends 9 Jan (half) and 10 Mar",
+   "note": "Anchor shares, allocation price, bid date and lock-in dates are fields of InvestorGain's IPO record. Who took the book is published only as the issuer's letter (linked), which a run does not read.",
+   "amountBasis": "exchange-json"
   },
   {
    "name": "Tmc Transformers (India)",
@@ -124822,7 +124982,7 @@
    "name": "Travelstack Tech",
    "date": "2026-12-03",
    "amountCr": null,
-   "issueSizeCr": null,
+   "issueSizeCr": 662.65,
    "count": null,
    "topTierShare": null,
    "investors": [],
@@ -124904,7 +125064,7 @@
   {
    "name": "Matangi Rubber",
    "date": "2026-11-30",
-   "amountCr": null,
+   "amountCr": 37.55,
    "issueSizeCr": 125.16,
    "count": null,
    "topTierShare": null,
@@ -124916,8 +125076,11 @@
    "auto": true,
    "lockIn30": "2027-01-03",
    "lockIn90": "2027-03-04",
-   "anchor": "bid 30 Nov · lock-in ends 3 Jan (half) and 4 Mar",
-   "note": "Anchor shares, allocation price, bid date and lock-in dates are fields of InvestorGain's IPO record. Who took the book is published only as the issuer's letter (linked), which a run does not read."
+   "anchor": "₹37.55 Cr anchor book · bid 30 Nov · 30% of the issue · lock-in ends 3 Jan (half) and 4 Mar",
+   "note": "Anchor shares, allocation price, bid date and lock-in dates are fields of InvestorGain's IPO record. Who took the book is published only as the issuer's letter (linked), which a run does not read.",
+   "anchorShares": 2183090,
+   "price": 172.0,
+   "amountBasis": "exchange-json"
   },
   {
    "name": "A J Packaging",
@@ -134795,7 +134958,7 @@
  "records": {
   "2349": {
    "name": "Shree Siddhivinayak Greentech Industries",
-   "fetchedAt": "2026-12-01T06:43:59+05:30",
+   "fetchedAt": "2026-12-01T13:08:25+05:30",
    "about": [
     "Shree Siddhivinayak Greentech Industries Limited is an integrated agro-processing company engaged in the production of Jaggery Powder, Khandsari Sugar, jaggery-based value-added food products and sugarcane-derived by-products. The company also operates a Cane Seed nursery to support sugarcane cultivation and strengthen its backward integration capabilities. Its business model caters to both B2B and B2C markets. While its B2B portfolio includes jaggery powder, Khandsari sugar and industrial by-products, its consumer-facing products are marketed under the \"Feel Guddy\" brand, which offers jaggery-based premixes such as Jaggery Tea, Jaggery Coffee, Instant Rice Kheer, Jaggery Laddoo and Jaggery Lapsi. The company operates an integrated sugarcane processing model, enabling it to derive multiple products from a single agricultural input. Alongside its primary products, it commercially utilises processing by-products, including bagasse, molasses, press mud and ash, to improve resource efficiency and minimise waste. Its operations are supported by backward integration through cane seed cultivation, in-house processing infrastructure and established procurement networks. This integrated approach enables the company to serve diverse industrial and retail customer segments while focusing on sustainable and resource-efficient manufacturing. Shree Siddhivinayak Greentech Industries Limited places emphasis on production efficiency, quality assurance, sustainable operations and continuous product development. As of March 31, 2026, the company had 155 permanent employees across various functions, including production, engineering, agriculture, administration, sales, finance, security and other operational departments. Competitive Strengths Integrated Sugarcane Processing Infrastructure: An integrated manufacturing model that enables the production of multiple sugarcane-based products and value-added derivatives. Backward Integration and Farmer Network: Cane seed nursery operations and farmer relationships that support sugarcane cultivation and raw material sourcing. Strategic Location and Procurement Efficiency: Proximity to key sugarcane-growing regions, facilitating efficient procurement and raw material availability. Seasonal Operational Expertise: Experience in managing seasonal sugarcane processing cycles and optimising production capacity utilisation. Sustainable and Zero-Waste Manufacturing: Efficient utilisation of sugarcane and its by-products to minimise waste and maximise resource recovery. Captive Power Generation: Improved energy efficiency through the utilisation of available processing resources for captive power generation. Diversified Product Portfolio: A combination of industrial-grade products and branded consumer offerings catering to B2B and B2C markets. Government Incentives: Potential benefits from applicable government policies and incentive schemes supporting the sugar and agro-processing industries."
    ],
@@ -134823,12 +134986,17 @@
      [
       "3",
       "General Corporate Expenses",
-      ""
+      "9.88"
+     ],
+     [
+      "4",
+      "Issue Expenses",
+      "11.74"
      ],
      [
       "",
       "Total",
-      "72.04"
+      "93.66"
      ]
     ]
    },
@@ -135113,7 +135281,7 @@
   },
   "1810": {
    "name": "Foodlink F&B Holdings",
-   "fetchedAt": "2026-12-01T06:43:59+05:30",
+   "fetchedAt": "2026-12-01T13:08:25+05:30",
    "about": [
     "```html Foodlink F&B Holdings (India) Limited is a prominent player in the catering and hospitality industry, offering a wide range of food and beverage services across domestic and international markets. The company follows an integrated business model built around three major business verticals: Events Catering: Specialised catering services for weddings, corporate gatherings, MICE events, sporting events, and private celebrations. Casual Dining Restaurants and Cloud Kitchens: Operations covering dine-in restaurants and delivery-focused cloud kitchen formats. Banquets and Integrated F&B Services: Premium banquet venues and comprehensive food and beverage solutions offered under the Jade Luxury Banquets brand. As of December 31, 2024, the company had an operational presence in India and the United Arab Emirates (UAE). In addition, it has delivered catering services for events across several international destinations, including Switzerland, Turkey, Italy, Spain, France, Oman, Qatar, Egypt, Jordan, the Maldives, Thailand, and Nigeria. As disclosed in its Draft Red Herring Prospectus (DRHP), Foodlink operated 30 casual dining restaurant and cloud kitchen units. Of these, 18 units were located across 13 locations in two Indian cities, while the remaining 12 units operated across six locations in Dubai. To support its catering and restaurant operations, the company has established five centralised kitchens in key Indian cities: Mumbai (Maharashtra), Ahmedabad (Gujarat), Mohali (Punjab), Hyderabad (Telangana), and New Delhi. These facilities form an important part of its food preparation and distribution network. As of December 31, 2024, Foodlink had a total workforce of 1,235 employees supporting its business operations and service delivery. Competitive Strengths: Leadership in Premium Catering: Ranked as India's largest organised ultra-luxury and luxury catering company by revenue for Fiscal 2024 among its Indian peers, with services covering weddings, MICE events, sports events, personal celebrations, and banquets. Strong Customer Relationships: Focus on delivering distinctive, innovative, and high-quality food and hospitality experiences, supported by a diversified portfolio of reputed customers. Efficient Kitchen and Supply Chain Network: Strategically positioned centralised kitchens, established operating procedures, and streamlined supply chain capabilities that support consistent service delivery. International Market Presence: Geographically diversified operations and catering experience across multiple domestic and overseas markets. Experienced Leadership: Backed by promoters and a professional management team with extensive industry experience and expertise in the catering and hospitality sector. ```"
    ],
@@ -135308,9 +135476,9 @@
    "gmpHistory": [
     {
      "date": "2026-12-01",
-     "gmp": 1.0,
-     "est": 192.0,
-     "pct": 0.52,
+     "gmp": 1.25,
+     "est": 192.25,
+     "pct": 0.65,
      "kostakSauda": "100/1400"
     },
     {
@@ -135399,7 +135567,7 @@
   },
   "2232": {
    "name": "Monomark Engineering",
-   "fetchedAt": "2026-12-01T06:43:59+05:30",
+   "fetchedAt": "2026-12-01T13:08:25+05:30",
    "about": [
     "Monomark Engineering (India) Limited provides industrial operations and maintenance (O&M) services, metal fabrication, and project execution services to industries such as metals, cement, ports, and engineering. The company executes projects through two models: EPC, which covers complete project execution from engineering to commissioning, and FEIC, which mainly involves fabrication, erection, installation, and commissioning. As of February, 2026, the company has 28 ongoing projects, including 20 O&M and 8 execution projects. It has completed 20 projects over the last five years and has an unexecuted order book of ₹1,09,535.03 lakhs. The company operates a manufacturing facility in Chittorgarh, Rajasthan, with offices and project sites across several states. It has a total workforce of 6,381 employees, including 836 permanent and 5,545 project-based employees."
    ],
@@ -135588,10 +135756,10 @@
    "gmpHistory": [
     {
      "date": "2026-12-01",
-     "gmp": 17.5,
-     "est": 82.5,
-     "pct": 26.92,
-     "kostakSauda": "3000/42000"
+     "gmp": 17.0,
+     "est": 82.0,
+     "pct": 26.15,
+     "kostakSauda": "2900/40600"
     },
     {
      "date": "2026-11-30",
@@ -135644,7 +135812,7 @@
   },
   "2029": {
    "name": "Integris Medtech",
-   "fetchedAt": "2026-12-01T06:43:59+05:30",
+   "fetchedAt": "2026-12-01T13:08:25+05:30",
    "about": [
     "Integris Medtech Limited is an India-based diversified medical technology company with an international presence, specialising in medical devices, healthcare products, and laboratory solutions. Its operations cover the development, manufacturing, marketing, distribution, and sale of a wide range of products across three key segments: cardiovascular devices, clinical diagnostics, and scientific laboratory solutions. The company has manufacturing facilities in India, Germany, and the Netherlands, with a distribution network extending to more than 65 countries across India, Europe, and Southeast Asia. It caters to a large customer base comprising over 9,500 laboratories and approximately 2,000 hospitals and catheterisation laboratories (cath labs). Its product portfolio includes more than 22,000 stock-keeping units (SKUs) across over 200 brands in the laboratory and cardiovascular segments. Integris Medtech conducts its business through the following two principal divisions: Cardiovascular Devices: This division offers a range of interventional cardiology and vascular products, including drug-eluting stents, drug-coated balloons, advanced coronary intervention devices, and vascular access solutions. Laboratory Solutions: This segment provides equipment, reagents, and consumables for clinical, research, and industrial laboratories. It also offers technical support services, including equipment installation, servicing, maintenance, and calibration under its BioCal™ brand. In Asia, the company serves healthcare institutions and laboratory customers across India, Singapore, Thailand, Malaysia, and the Philippines, catering to both government and private-sector organisations. Its European business is primarily focused on cardiovascular medical devices, marketed through proprietary brands such as Chrome and Protégé. Beyond Europe and Asia, the company has an established presence in several other international markets, including the Middle East, Africa, and Latin America. As of June 30, 2025, Integris Medtech had a workforce of 1,879 employees, comprising sales professionals, service engineers, and application specialists. The company has also contributed to clinical research, supporting more than 15,000 patients through over 100 clinical trial sites worldwide, highlighting its focus on medical innovation, clinical validation, and the advancement of healthcare technology."
    ],
@@ -135661,28 +135829,23 @@
     "rows": [
      [
       "1",
-      "Repayment/ prepayment, in full or in part, of certain outstanding borrowings, interest accrued and prepayment penalties, as applicable, availed by:",
-      "509.85"
-     ],
-     [
-      "2",
-      "The wholly-owned Subsidiaries, namely, Translumina Therapeutics Pvt.Ltd. (Translumina Therapeutics), Transhealth Pvt.Ltd. (Transhealth) ) and HaleMed Medical Pvt.Ltd.",
+      "Repayment/ prepayment, in full or in part, of certain outstanding borrowings, interest accrued and prepayment penalties, as applicable, availed by the wholly-owned Subsidiaries, namely, Translumina Therapeutics Pvt.Ltd. (Translumina Therapeutics), Transhealth Pvt.Ltd. (Transhealth) ) and HaleMed Medical Pvt.Ltd",
       "93.87"
      ],
      [
-      "3",
-      "The step-down Subsidiaries, namely, CPC Diagnostics Pvt.Ltd., Chemopharm Sdn. Bhd., Chemoscience Pte Ltd., Lifeline Diagnostics Supplies Inc., Hausen Bernstein Co. Ltd, Medigene Sdn. Bhd., Research Instruments Sdn Bhd and Research Instruments Pte. Ltd.",
+      "2",
+      "Repayment/ prepayment, in full or in part, of certain outstanding borrowings, interest accrued and prepayment penalties, as applicable, availed by the step-down Subsidiaries, namely, CPC Diagnostics Pvt.Ltd., Chemopharm Sdn. Bhd., Chemoscience Pte Ltd., Lifeline Diagnostics Supplies Inc., Hausen Bernstein Co. Ltd, Medigene Sdn. Bhd., Research Instruments Sdn Bhd and Research Instruments Pte. Ltd",
       "415.98"
      ],
      [
-      "4",
+      "3",
       "General Corporate Purposes",
       ""
      ],
      [
       "",
       "Total",
-      "1,019.70"
+      "509.85"
      ]
     ]
    },
@@ -135845,10 +136008,10 @@
    "gmpHistory": [
     {
      "date": "2026-12-01",
-     "gmp": 45.0,
-     "est": 518.0,
-     "pct": 9.51,
-     "kostakSauda": "1100/15400"
+     "gmp": 27.0,
+     "est": 500.0,
+     "pct": 5.71,
+     "kostakSauda": "600/8400"
     },
     {
      "date": "2026-11-30",
@@ -135866,7 +136029,7 @@
   },
   "2290": {
    "name": "Matangi Rubber",
-   "fetchedAt": "2026-12-01T08:43:32+05:30",
+   "fetchedAt": "2026-12-01T17:38:37+05:30",
    "about": [
     "Matangi Rubber Limited is engaged in manufacturing tyres, tyre tubes, tyre flaps and rubber compounds. The Company mainly serves the two-wheeler and three-wheeler tyre segments, while its tubes and flaps are also used in trucks, buses and other commercial vehicles. The Company operates through three business models: manufacturing and selling products under its own brand, contract manufacturing for customers, and job work using customer-supplied raw materials. It also manufactures rubber compounds used in various rubber products. The Company operates five manufacturing plants across three locations: Selaqui (Dehradun, Uttarakhand), Bhind (Madhya Pradesh) and Gummidipoondi (Chennai, Tamil Nadu). Its manufacturing facilities are supported by in-house production, testing and warehousing infrastructure. The Company has an established manufacturing relationship with JK Tyre and also serves other customers through contract manufacturing and job work. Competitive Strengths Five manufacturing plants across three locations. Established manufacturing relationship with JK Tyre. Experienced workforce and management team. Established experience in the tyre and rubber industry. In-house manufacturing and testing facilities. Diverse product portfolio covering tyres, tubes, flaps and rubber compounds. Multiple business models, including own-brand sales, contract manufacturing and job work."
    ],
@@ -136016,20 +136179,58 @@
    "reservation": {
     "head": [
      "Investor Category",
-     "Shares"
+     "Shares",
+     "% of Total Issue",
+     "Max Allottees"
     ],
     "rows": [
      [
       "QIB",
-      "Not more than 50% of the Net Offer"
+      "36,38,491",
+      "50.00%",
+      "NA"
+     ],
+     [
+      "Anchor Investor",
+      "21,83,090",
+      "30.00%",
+      "NA"
+     ],
+     [
+      "QIB (Ex. Anchor)",
+      "14,55,401",
+      "20.00%",
+      "NA"
+     ],
+     [
+      "NII (HNI)",
+      "10,91,547",
+      "15.00%",
+      "NA"
+     ],
+     [
+      "bNII > ₹10L",
+      "7,27,698",
+      "10.00%",
+      "597"
+     ],
+     [
+      "sNII < ₹10L",
+      "3,63,849",
+      "5.00%",
+      "298"
      ],
      [
       "Retail",
-      "Not less than 35% of the Net Offer"
+      "25,46,943",
+      "35.00%",
+      "29,275"
      ],
      [
-      "NII",
-      "Not Less than 15% of the Net Issue"
+      "Total",
+      "72,76,981",
+      "100.00%",
+      ""
      ]
     ]
    },
@@ -136110,6 +136311,19 @@
      "kostakSauda": "1800/25200"
     }
    ],
+   "bidding": [
+    {
+     "asOf": "2026-12-01T17:11:00+05:30",
+     "qib": 10.52,
+     "nii": 11.4,
+     "bnii": 10.07,
+     "snii": 14.06,
+     "retail": 8.37,
+     "total": 9.63,
+     "bidCr": 844.02,
+     "retailBidCr": 366.77
+    }
+   ],
    "company": {
     "address": "Unit No. 401, 4th Floor, Southern Park, Saket District Center, Saket (South Delhi)",
     "website": "https://www.matangirubber.com/",
@@ -136118,7 +136332,7 @@
   },
   "2247": {
    "name": "A J Packaging",
-   "fetchedAt": "2026-12-01T08:43:32+05:30",
+   "fetchedAt": "2026-12-01T17:38:37+05:30",
    "about": [
     "```html A J Packaging is engaged in the manufacturing of a wide variety of metal tin containers in different shapes, including round, oval, and rectangular designs. Its product range covers capacities from 50 grams to 500 grams and 50 ml to 5,000 ml. The company provides various packaging solutions, including printed, lacquered, embossed, specially shaped, and tailor-made metal cans to suit the diverse packaging needs of solid, powdered, and liquid products. The company operates manufacturing units in Hyderabad, Telangana; Ghaziabad, Uttar Pradesh; and Khandala, Maharashtra. These strategically located facilities enable it to cater to the packaging requirements of prominent FMCG companies and paint manufacturers across domestic as well as international markets. A J Packaging follows a business-to-business (B2B) model and supplies its metal packaging products to several established clients. Its customer base includes CCL Products (India) Limited, Indus Coffee, Vayhan Coffee, Modigold and Beverages, Mrs. Bectors Food Specialities Limited, Haldirams Foods International Private Limited, R K Ganapathi Chettiar, SLN Coffee Private Limited, Marino Foods Private Limited, and Asian Paints Limited. Competitive Strengths: Established Track Record Diverse Product Range State-of-the-Art Manufacturing Facilities Strong Customer Base Strategic Location"
    ],
@@ -136308,6 +136522,18 @@
       "14.40%"
      ],
      [
+      "bNII > ₹10L",
+      "2,88,000",
+      "",
+      "9.60%"
+     ],
+     [
+      "sNII < ₹10L",
+      "1,44,000",
+      "",
+      "4.80%"
+     ],
+     [
       "Retail",
       "10,11,200",
       "35.49%",
@@ -136406,6 +136632,19 @@
      "kostakSauda": "14600"
     }
    ],
+   "bidding": [
+    {
+     "asOf": "2026-12-01T17:11:00+05:30",
+     "qib": 11.65,
+     "nii": 2.0,
+     "bnii": 2.28,
+     "snii": 1.44,
+     "retail": 2.56,
+     "total": 5.0,
+     "bidCr": 180.95,
+     "retailBidCr": 46.66
+    }
+   ],
    "company": {
     "address": "Plot No.-120 CIE, Gandhinagar, Balanagar",
     "website": "https://ajpack.net/",
@@ -136414,7 +136653,7 @@
   },
   "2316": {
    "name": "Airpro Technology",
-   "fetchedAt": "2026-12-01T08:43:32+05:30",
+   "fetchedAt": "2026-12-01T17:38:37+05:30",
    "about": [
     "Airpro Technology India Limited is engaged in the development, manufacturing, and supply of networking and communication equipment for industrial, enterprise, and infrastructure applications. The company offers a comprehensive range of technology products that support reliable connectivity, efficient network management, and seamless data communication across diverse operating environments. Its product portfolio caters to the growing demand for advanced wireless and wired networking infrastructure. Airpro Technology India Limited focuses on delivering customized technology solutions through product innovation, firmware development, and application-specific configurations. By combining technical expertise with an integrated product and distribution ecosystem, the company aims to address the evolving connectivity requirements of businesses and industrial customers. Products: Wireless Access Points: Designed to provide stable and high-speed wireless connectivity across indoor spaces, outdoor areas, and high-density network environments. WLAN Controllers: Support centralized administration, configuration, and performance monitoring of wireless access point networks. Ethernet Switches: Enable connectivity between multiple network devices while facilitating efficient data transfer across enterprise networks. Gateways: Support secure network communication and manage data traffic between internal systems and external networks. Outdoor Wireless Solutions: Deliver wireless network coverage for industrial facilities, institutional campuses, and geographically remote locations. 4G/5G Customer Premises Equipment (CPE): Provide wireless broadband connectivity through cellular networks, particularly in areas with limited wired internet infrastructure. Industrial PoE Switches: Combine power and data transmission through a single Ethernet connection to support devices such as IP cameras, wireless access points, and industrial IoT equipment in demanding environments. Competitive Strengths: Development of Application-Specific and Customized Networking Solutions In-House Firmware Development and Product Customization Expertise Diversified and Integrated Networking Product Portfolio Established Channel Network and Demand Generation Ecosystem Customer Engagement Driven by Specific Market and Application Requirements"
    ],
@@ -136641,10 +136880,10 @@
    "gmpHistory": [
     {
      "date": "2026-12-01",
-     "gmp": 1.0,
-     "est": 100.0,
-     "pct": 1.01,
-     "kostakSauda": "900"
+     "gmp": 0.0,
+     "est": 99.0,
+     "pct": 0.0,
+     "kostakSauda": "--"
     },
     {
      "date": "2026-11-30",
@@ -136711,6 +136950,17 @@
      "total": 1.04,
      "bidCr": 35.08,
      "retailBidCr": 24.85
+    },
+    {
+     "asOf": "2026-12-01T17:11:00+05:30",
+     "qib": 0.0,
+     "nii": 1.19,
+     "bnii": 0.0,
+     "snii": 0.0,
+     "retail": 2.42,
+     "total": 1.8,
+     "bidCr": 61.1,
+     "retailBidCr": 40.94
     }
    ],
    "company": {
@@ -136721,7 +136971,7 @@
   },
   "2340": {
    "name": "Swara Baby Products",
-   "fetchedAt": "2026-12-01T06:43:59+05:30",
+   "fetchedAt": "2026-12-01T13:08:25+05:30",
    "about": [
     "Swara Baby Products is an independent manufacturer of disposable consumer hygiene products, specializing in three key segments: baby care, adult incontinence and feminine hygiene. It focuses on research and development, product innovation and quality, offering a diversified portfolio that includes baby pant-style and tape-style diapers, adult pant-style and tape-style diapers, sanitary napkins, panty liners and other hygiene products. Its business model primarily comprises contract manufacturing for customers, who market and sell the products to end consumers. Additionally, the company manufactures and sells its own branded products, including baby diapers under the “Cuddles” brand and adult diapers under the “Shields” brand, through online commerce platforms and modern retail channels. The company's operations are spread across three major segments of the disposable consumer hygiene industry: baby care, adult incontinence and feminine hygiene. Initially focused on baby care products, it expanded into adult incontinence product manufacturing in Fiscal 2023. It has four Manufacturing Facilities which comprise 20 manufacturing lines that are distributed across 24 acres at Pithampur and Indore, Madhya Pradesh, India. Strengths Largest contract manufacturer in the large, fast-growing hygiene manufacturing industry One-stop solution for the manufacturing of disposable consumer hygiene products Strong and trusted customer relationships developed across years of value addition High-quality, large-scale manufacturing expertise and centralized R&D capabilities Centralized, strategically located, production lines supported by an efficient supply chain Focus on environmental, social and governance initiatives"
    ],
@@ -136875,10 +137125,10 @@
    "gmpHistory": [
     {
      "date": "2026-12-01",
-     "gmp": 2.0,
-     "est": 113.0,
-     "pct": 1.8,
-     "kostakSauda": "200/2800"
+     "gmp": 3.25,
+     "est": 114.25,
+     "pct": 2.93,
+     "kostakSauda": "300/4200"
     },
     {
      "date": "2026-11-30",
@@ -136917,7 +137167,7 @@
   },
   "2384": {
    "name": "Vishwas Refoils & Consumer",
-   "fetchedAt": "2026-12-01T06:43:59+05:30",
+   "fetchedAt": "2026-12-01T13:08:25+05:30",
    "about": [
     "Vishwas Refoils & Consumer Limited is engaged in the processing, refining, manufacturing and packaging of edible oils. Its product portfolio comprises a variety of refined oils, including palmolein, sunflower, groundnut, cottonseed, corn, castor, soybean and rice bran oil, as well as filtered and mild mustard oil. The company markets its products under its proprietary “Vishwas” brand, offering different packaging options such as pouches, bottles, jars and tins. In addition to retail packs, it supplies edible oils in bulk to food processing companies and other commercial customers. Its products cater to both household consumers and institutional buyers, including bakeries, snack manufacturers, hotels, restaurants and catering businesses. The company's distribution model primarily relies on wholesalers and direct supplies to food processing units. It has established business relationships with wholesalers and retailers through consistent engagement, product quality and customer-focused services. Apart from manufacturing and selling its own products, the company also undertakes edible oil trading based on prevailing market conditions. Vishwas Refoils & Consumer Limited follows established food safety and quality management practices and holds certifications such as ISO 22000:2018, ISO 9001:2015 and MSME ZED Gold Certification. As of March 31, 2026, the company employed 15 permanent employees. Company Strengths Integrated supply chain and distribution capabilities: The company has developed an operating network encompassing edible oil procurement, processing, packaging and distribution. Established presence in Gujarat: It has built a market presence in Gujarat, with a particular focus on the Saurashtra region and Ahmedabad. Wide-ranging customer base: The company serves diverse customers, including wholesalers, food processing units, bakeries and snack manufacturing businesses. Flexible product and packaging portfolio: Its range of edible oils is available in multiple packaging formats and quantities, including bulk supplies, catering to different consumer and commercial requirements. Recognised proprietary brand: Marketing products under the “Vishwas” brand enables the company to develop brand awareness and strengthen its position in its target markets."
    ],
@@ -137186,7 +137436,7 @@
   },
   "2365": {
    "name": "Encube Ethicals",
-   "fetchedAt": "2026-12-01T06:43:59+05:30",
+   "fetchedAt": "2026-12-01T13:08:25+05:30",
    "about": [
     "Encube Ethicals Limited is a pharmaceutical formulations company specialising in topical and transdermal products. Its business operates across three segments: Global Generics, Global CDMO and India Branded Formulations. Its products include creams, lotions, gels, sprays, transdermal patches and hormone products, with generic medicines primarily targeting the US market. The Company operates two manufacturing facilities in Goa and Indore, with a combined installed capacity of 21,384 metric tonnes and approvals from 11 regulatory authorities, including USFDA and EU GMP. It also has an advanced research centre in Mumbai. Its CDMO business serves over 160 pharmaceutical companies across 50 countries, while its India business has a distribution network of over 2,500 distributors and 500,000 retailers. It had commercialised 54 ANDAs as of September 30, 2026. Competitive Strengths Integrated R&D and manufacturing capabilities. Strong presence in the US topical generics market. International regulatory approvals and quality standards. Established brands and pan-India distribution network. Long-standing global pharmaceutical customer relationships. Expertise in complex topical and transdermal formulations. Diversified business across Generics, CDMO and branded formulations."
    ],
@@ -137444,12 +137694,12 @@
   },
   "2332": {
    "name": "Tmc Transformers (India)",
-   "fetchedAt": "2026-12-01T06:43:59+05:30",
+   "fetchedAt": "2026-12-01T13:08:25+05:30",
    "about": [
-    "Incorporated in February 2009, TMC Transformers (India) Limited is an established transformer manufacturer in India, engaged in designing, manufacturing, and supplying a wide range of power and distribution transformers across multiple voltage classes. The company manufactures oil-filled transformers up to 160 MVA / 220 kV, dry-type transformers up to 20 MVA / 36 kV, and compact substations up to 3 MVA / 36 kV, catering to industries such as railways, renewable energy, metro, power utilities, industrials, and distribution companies. The company operates an integrated, design-led manufacturing model supported by in-house engineering, testing, and certification capabilities. It is the only transformer manufacturer in India certified by RDSO for all transformer classes required for 2×25 kV traction substations and is among the only two Indian manufacturers approved to manufacture 100 MVA / 220 kV Scott-connected traction transformers for Indian Railways. TMC Transformers has also demonstrated strong financial performance, recording one of the fastest revenue growth rates among its peers while maintaining industry-leading gross profit margins. Led by an experienced management team with deep expertise in transformer manufacturing, the company focuses on technology-driven product development, quality assurance, and serving high-entry-barrier sectors with customized transformer solutions. As of March 31, 2026, the company had 192 full-time employees across manufacturing, design, quality, sourcing, sales, finance, administration, legal, and senior management functions. Strengths Established transformer manufacturer with expertise across high MVA and high-voltage transformer segments. Strong presence in the railway sector supported by comprehensive RDSO approvals. Integrated in-house design, engineering, testing, and certification capabilities. Strong revenue growth, profitability, and healthy order book providing business visibility. Experienced leadership team with deep domain expertise in transformer manufacturing."
+    "TMC Transformers (India) Limited is an Indian manufacturer specializing in the design, production and supply of power and distribution transformers across various voltage ranges. Its product portfolio includes oil-filled transformers with capacities of up to 160 MVA / 220 kV, dry-type transformers up to 20 MVA / 36 kV, and compact substations up to 3 MVA / 36 kV. These products serve a diverse customer base across sectors such as railways, renewable energy, metro rail, power utilities, industrial applications and electricity distribution. The company follows an integrated, engineering-oriented manufacturing approach, with dedicated in-house facilities for product design, engineering, testing and certification. TMC Transformers holds a distinctive position in the Indian market as the only transformer manufacturer certified by RDSO across all transformer categories required for 2×25 kV traction substations. It is also one of only two domestic manufacturers approved to produce 100 MVA / 220 kV Scott-connected traction transformers for Indian Railways. The company has reported robust revenue growth compared with industry peers while maintaining strong gross profit margins. Supported by an experienced management team with extensive knowledge of the transformer industry, TMC Transformers emphasizes technological innovation, product customization and stringent quality standards. Its business strategy focuses on developing specialized transformer solutions for sectors characterized by demanding technical requirements and high entry barriers. As of March 31, 2026, the company employed 192 permanent employees across various functions, including manufacturing, engineering and design, quality control, procurement, sales, finance, administration, legal and senior management. Strengths Diversified transformer manufacturing capabilities covering high-capacity and high-voltage product categories. Strong positioning in the railway segment, backed by extensive RDSO certifications and approvals. End-to-end in-house capabilities encompassing design, engineering, manufacturing, testing and certification. Consistent business growth, healthy profitability and a strong order book supporting future"
    ],
    "desc": [
-    "Incorporated in February 2009, TMC Transformers (India) Limited is an established transformer manufacturer in India, engaged in designing, manufacturing, and supplying a wide range of power and distribution transformers across multiple voltage classes. The company manufactures oil-filled transformers up to 160 MVA / 220 kV, dry-type transformers up to 20 MVA / 36 kV, and compact substations up to 3 MVA / 36 kV, catering to industries such as railways, renewable energy, metro, power utilities, industrials, and distribution companies. The company operates an integrated, design-led manufacturing model supported by in-house engineering, testing, and certification capabilities. It is the only transformer manufacturer in India certified by RDSO for all transformer classes required for 2×25 kV traction substations and is among the only two Indian manufacturers approved to manufacture 100 MVA / 220 kV Scott-connected traction transformers for Indian Railways. TMC Transformers has also demonstrated strong financial performance, recording one of the fastest revenue growth rates among its peers while maintaining industry-leading gross profit margins. Led by an experienced management team with deep expertise in transformer manufacturing, the company focuses on technology-driven product development, quality assurance, and serving high-entry-barrier sectors with customized transformer solutions. As of March 31, 2026, the company had 192 full-time employees across manufacturing, design, quality, sourcing, sales, finance, administration, legal, and senior management functions. Strengths Established transformer manufacturer with expertise across high MVA and high-voltage transformer segments. Strong presence in the railway sector supported by comprehensive RDSO approvals. Integrated in-house design, engineering, testing, and certification capabilities. Strong revenue growth, profitability, and healthy order book providing business visibility. Experienced leadership team with deep domain expertise in transformer manufacturing."
+    "Company Overview Incorporated in February 2009, TMC Transformers (India) Limited is an Indian manufacturer of power and distribution transformers. The company designs, manufactures, and supplies transformers across various voltage categories to industries such as railways, renewable energy, metro rail, power utilities, industrial sectors, and electricity distribution companies. Its product portfolio includes oil-filled transformers up to 160 MVA / 220 kV, dry-type transformers up to 20 MVA / 36 kV, and compact substations up to 3 MVA / 36 kV. The company follows an integrated manufacturing model supported by in-house design, engineering, testing, and certification facilities. It is the only transformer manufacturer in India certified by RDSO for all transformer classes required for 2×25 kV traction substations. It is also among only two Indian manufacturers approved to manufacture 100 MVA / 220 kV Scott-connected traction transformers for Indian Railways. The company has also reported strong revenue growth and healthy gross profit margins compared with industry peers. As of September 30, 2026, the company had an in-house design team of 14 employees. The team uses advanced 2D and 3D modeling software, including CAD and Solid Edge, to support product design and development. Its transformer manufacturing facility is located in Vadodara, Gujarat, and covers 18,684.63 square meters. As of September 30, 2026, the facility had an annualized installed manufacturing capacity of 13,500 MVA. The company's manufacturing operations are supported by backward integration through its wholly owned subsidiary, Anshuman Transpower System Private Limited (Anshuman), which processes Cold Rolled Grain Oriented (CRGO) electrical steel. CRGO steel is an important raw material used in transformer manufacturing, as it directly affects transformer performance and energy efficiency and accounts for a significant portion of production costs. During FY2024, FY2025, and FY2026, Anshuman had an installed CRGO processing capacity of 4,500 MT per year, which was sufficient to meet 100% of the company's CRGO requirements. This arrangement helps the company maintain a reliable supply of raw materials, improve procurement planning, and manage manufacturing costs. On August 20, 2026, Anshuman relocated its CRGO processing operations to an expanded facility, increasing its annual processing capacity to 25,000 MT. This relocation also helped the company optimize space at its transformer manufacturing facility, increasing its installed transformer manufacturing capacity from 8,500 MVA as of March 31, 2026, to 13,500 MVA as of September 30, 2026. The company is also strengthening backward integration by developing in-house radiator manufacturing capabilities through its subsidiary. The proposed facility is being established within the CRGO processing premises and is expected to improve supply chain reliability and operational control. TMC Transformers is led by an experienced team with extensive knowledge of transformer manufacturing. The company focuses on technology-based product development, quality control, and customized transformer solutions for specialized industries with high entry barriers. As of September 30, 2026, the company had 209 full-time employees across manufacturing, design, quality control, sourcing, sales, finance, administration, legal, and senior management. Strengths Established Transformer Manufacturer: The company has experience in manufacturing power and distribution transformers across high-voltage and high-capacity segments. Strong Railway Sector Presence: Its comprehensive RDSO certifications and approvals for specialised traction transformers strengthen its position in the railway infrastructure sector. Integrated Manufacturing Capabilities: In-house design, engineering, testing, and certification facilities provide greater control over product quality and manufacturing processes. Backward Integration: Its subsidiary's CRGO processing capabilities support raw material availability, procurement efficiency, and supply chain reliability. The company is also developing in-house radiator manufacturing capabilities. Strong Financial Performance: The company has reported healthy revenue growth, strong gross profit margins, and a healthy order book, supporting business growth and revenue visibility."
    ],
    "promoters": "Hriday Narayan R Shukla",
    "objects": {
@@ -137462,7 +137712,7 @@
      [
       "1",
       "Funding capital expenditure towards setting up the Proposed Facility",
-      "231.78"
+      "244.40"
      ],
      [
       "2",
@@ -137477,13 +137727,14 @@
      [
       "",
       "Total",
-      "397.73"
+      "410.35"
      ]
     ]
    },
    "financials": {
     "head": [
      "Period Ended",
+     "30 Jun 2026",
      "31 Mar 2026",
      "31 Mar 2025",
      "31 Mar 2024"
@@ -137491,42 +137742,49 @@
     "rows": [
      [
       "Assets",
+      "496.81",
       "395.20",
       "172.12",
       "94.52"
      ],
      [
       "Total Income",
+      "151.59",
       "419.65",
       "273.16",
       "248.00"
      ],
      [
       "Profit After Tax",
+      "6.36",
       "95.71",
       "46.65",
       "15.10"
      ],
      [
       "EBITDA",
+      "47.66",
       "133.05",
       "66.69",
       "22.39"
      ],
      [
       "NET Worth",
+      "289.51",
       "205.33",
       "102.04",
       "55.42"
      ],
      [
       "Reserves and Surplus",
-      "205.30",
-      "102.00",
-      "55.37"
+      "153.62",
+      "178.89",
+      "75.59",
+      "28.96"
      ],
      [
       "Total Borrowing",
+      "181.93",
       "117.42",
       "20.70",
       "22.86"
@@ -137536,7 +137794,7 @@
      ]
     ],
     "title": "Company Financials (Restated Consolidated)",
-    "asOf": "2026-03-31"
+    "asOf": "2026-06-30"
    },
    "peers": {
     "head": [
@@ -137551,7 +137809,7 @@
     ],
     "rows": [
      [
-      "Tmc Transformers (India) Ltd.",
+      "TMC Transformers (India)",
       "14.11",
       "14.05",
       "26.27",
@@ -137564,30 +137822,30 @@
       "Transformers & Rectifiers India",
       "9.07",
       "9.07",
-      "51.40",
-      "37.56",
-      "19.34",
-      "6.67",
+      "50.47",
+      "33.83",
+      "19.67",
+      "6.12",
       "Consolidated"
      ],
      [
-      "Voltamp Transformers",
+      "Voltamp Transformers Ltd.",
       "301.85",
       "301.85",
       "1,771.06",
-      "34.65",
+      "31.37",
       "18.07",
-      "5.91",
+      "5.35",
       "Standalone"
      ],
      [
       "Atlanta Electricals",
       "27.17",
       "27.17",
-      "120.84",
-      "67.46",
+      "125.12",
+      "54.01",
       "31.52",
-      "15.27",
+      "11.74",
       "Consolidated"
      ],
      [
@@ -137595,9 +137853,9 @@
       "138.25",
       "138.25",
       "429.05",
-      "33.22",
+      "24.61",
       "37.91",
-      "10.70",
+      "7.93",
       "Standalone"
      ],
      [
@@ -137605,9 +137863,9 @@
       "2.69",
       "2.69",
       "12.64",
-      "43.59",
-      "27.23",
-      "9.75",
+      "59.83",
+      "31.90",
+      "13.33",
       "Consolidated"
      ],
      [
@@ -137615,9 +137873,9 @@
       "87.36",
       "87.36",
       "351.89",
-      "33.27",
+      "29.08",
       "51.43",
-      "8.28",
+      "7.24",
       "Standalone"
      ],
      [
@@ -137625,10 +137883,20 @@
       "35.03",
       "35.03",
       "234.32",
-      "29.31",
-      "17.76",
-      "4.38",
+      "27.45",
+      "19.59",
+      "4.11",
       "Consolidated"
+     ],
+     [
+      "Kanohar Electricals",
+      "17.41",
+      "17.41",
+      "50.09",
+      "61.51",
+      "42.07",
+      "21.40",
+      "Standalone"
      ]
     ],
     "asOf": "2026-03-31"
@@ -137636,19 +137904,19 @@
    "reservation": {
     "head": [
      "Investor Category",
-     "Shares Offered"
+     "Shares"
     ],
     "rows": [
      [
-      "QIB Shares Offered",
+      "QIB",
       "Not more than 75% of the Net Issue"
      ],
      [
-      "Retail Shares Offered",
+      "Retail",
       "Not less than 10% of the Net Offer"
      ],
      [
-      "NII Shares Offered",
+      "NII",
       "Not less than 15% of the Net Offer"
      ]
     ]
@@ -137662,20 +137930,28 @@
      "patMargin": 22.94,
      "ebitdaMargin": 31.89,
      "debtEquity": 0.13
+    },
+    {
+     "asOf": "2026-06-30",
+     "ronw": 13.82,
+     "patMargin": -4.22,
+     "ebitdaMargin": 31.67,
+     "debtEquity": 0.42
     }
    ],
    "holding": {
     "promoterPre": 96.57,
-    "sharesPre": 68931455.0,
-    "sharesPost": 0.0
+    "promoterPost": 83.8,
+    "sharesPre": 70858059.0,
+    "sharesPost": 79425037.0
    },
    "gmpHistory": [
     {
      "date": "2026-12-01",
-     "gmp": 80.0,
-     "est": 80.0,
-     "pct": 0.0,
-     "kostakSauda": "--"
+     "gmp": 70.0,
+     "est": 712.0,
+     "pct": 10.9,
+     "kostakSauda": "1200/16800"
     },
     {
      "date": "2026-11-30",
@@ -137693,7 +137969,7 @@
   },
   "1797": {
    "name": "Shreyas Fabtech",
-   "fetchedAt": "2026-12-01T06:43:59+05:30",
+   "fetchedAt": "2026-12-01T13:08:25+05:30",
    "about": [
     "Shreyas Fabtech is engaged in the manufacturing of a wide range of fabricated and precision-engineered components. Its product portfolio includes hot-dip galvanized components, sub-assemblies, aluminium extrusion parts, structural fabrication components, deep-drawn components for pneumatic actuators, and panel mounting brackets. The company also manufactures and supplies various fabricated and pressed components for applications such as telecommunications, diesel engines, diesel engine brackets, weighbridges, and other industrial requirements. Its products serve multiple sectors, including telecommunications, automotive-related applications, and infrastructure. Operating under a B2B business model, the company supplies its products across various states in India and international markets, including the USA. It operates through two manufacturing facilities located in Nashik, Maharashtra. Shreyas Fabtech caters to a diverse customer base comprising domestic and overseas clients. In India, it primarily supplies products to Original Equipment Manufacturers (OEMs) and fabricators. Its export operations mainly include hot-dip galvanized telecom assemblies supplied to customers in the USA and European countries. Strengths In-house Tooling and Fixturing Capabilities: Enables flexible production processes and customization to meet varied customer requirements. Quality Assurance and Certification: Follows established quality standards and holds ISO 9001 certification. Strong Customer Relationships: Benefits from long-standing client associations, repeat business, and relatively high entry barriers. Diversified Industry Presence: Serves multiple industry segments, reducing dependence on any single sector and supporting business stability."
    ],
@@ -137924,6 +138200,7 @@
     {
      "date": "2026-12-01",
      "gmp": 0.0,
+     "est": 70.0,
      "pct": 0.0,
      "kostakSauda": "--"
     }
@@ -137936,14 +138213,14 @@
   },
   "2065": {
    "name": "Travelstack Tech",
-   "fetchedAt": "2026-12-01T08:43:32+05:30",
+   "fetchedAt": "2026-12-01T15:08:35+05:30",
    "about": [
-    "Travelstack Tech Ltd is a technology-driven company focused on providing digital solutions for the travel and tourism industry. It develops platforms and tools that help travel businesses manage operations, bookings, and customer engagement efficiently through scalable, technology-led solutions. Travelstack Tech Ltd is a technology-focused company incorporated to build digital solutions for the travel and tourism ecosystem. The company aims to simplify travel operations through innovative, scalable, and user-friendly technology platforms. The company offers software products and technology services that support booking management, travel inventory distribution, and customer engagement. Its solutions are designed to help travel agencies, tour operators, and travel enterprises improve efficiency. Travelstack Tech Ltd emphasizes continuous innovation, data-driven insights, and automation to enhance business performance. By leveraging modern technologies, the company helps travel businesses adapt to evolving market demands and deliver seamless travel experiences. As of September 30, 2025, the company had 665 permanent employees. Competitive Strengths: Leading hotels-focused corporate travel platform combining process and service excellence Deep operational expertise rooted in our hospitality origins Strong client retention through operational embedding and relationship capital Established brand trusted by enterprises across sectors Comprehensive technology platform purpose-built for enterprise complexity"
+    "Travelstack Tech Ltd is a technology-oriented company engaged in developing digital solutions for businesses operating in the travel and tourism sector. It aims to streamline travel-related processes by offering scalable and user-friendly technology platforms that address the evolving needs of the industry. The company's product and service portfolio includes technology solutions for booking management, travel inventory distribution and customer relationship management. These offerings enable travel agencies, tour operators and other travel enterprises to automate business processes, improve operational efficiency and enhance interactions with customers. Travelstack Tech Ltd focuses on innovation, automation and the effective use of data to improve business operations. By adopting modern technology, the company seeks to help travel industry participants respond to changing customer expectations, optimize workflows and provide more convenient and seamless travel services. Competitive Strengths: Established corporate travel platform with a strong focus on hotel-related services, operational efficiency and service quality. Extensive industry knowledge and operational capabilities developed through its background in the hospitality sector. Strong customer relationships and retention supported by integration into clients' day-to-day business operations. Recognized brand presence with established credibility among corporate customers across multiple industries. End-to-end technology platform designed to address the complex travel management requirements of large enterprises."
    ],
    "desc": [
-    "Travelstack Tech Ltd is a technology-driven company focused on providing digital solutions for the travel and tourism industry. It develops platforms and tools that help travel businesses manage operations, bookings, and customer engagement efficiently through scalable, technology-led solutions. Travelstack Tech Ltd is a technology-focused company incorporated to build digital solutions for the travel and tourism ecosystem. The company aims to simplify travel operations through innovative, scalable, and user-friendly technology platforms. The company offers software products and technology services that support booking management, travel inventory distribution, and customer engagement. Its solutions are designed to help travel agencies, tour operators, and travel enterprises improve efficiency. Travelstack Tech Ltd emphasizes continuous innovation, data-driven insights, and automation to enhance business performance. By leveraging modern technologies, the company helps travel businesses adapt to evolving market demands and deliver seamless travel experiences. As of September 30, 2025, the company had 665 permanent employees. Competitive Strengths: Leading hotels-focused corporate travel platform combining process and service excellence Deep operational expertise rooted in our hospitality origins Strong client retention through operational embedding and relationship capital Established brand trusted by enterprises across sectors Comprehensive technology platform purpose-built for enterprise complexity"
+    "About Travelstack Tech Ltd Travelstack Tech Ltd is a technology-driven company focused on developing digital solutions for the travel and tourism industry. The company aims to streamline and modernize travel management operations through innovative, scalable, user-friendly technology platforms that help travel businesses operate more efficiently. The company offers software products and technology-enabled services that facilitate booking management, travel inventory distribution, and customer engagement. Its solutions help travel agencies, tour operators, and corporate travel enterprises optimize operations, improve service delivery, and enhance the overall travel experience. A key offering is the company's TravelPlus mobile application and web portal , which provide a technology-enabled platform for managing corporate travel requirements. As of June 30, 2026, more than 65,000 employees across the company's client organizations had accessed the TravelPlus application and web portal. The platform's growing adoption beyond corporate travel desk teams to individual employees reflects its expanding reach and increasing integration into clients' travel management processes. The company also operates a managed hotel marketplace through TravelPlus, comprising more than 30,000 active hotels across India as of June 30, 2026. The platform caters to corporate travel needs across economy and premium accommodation segments, giving enterprises access to a broad range of hotel options. Travelstack Tech Ltd emphasizes continuous technological innovation, automation, and data-driven insights to improve operational efficiency and business performance. Its technology infrastructure is supported by investments in website development and maintenance, communication systems, and payment processing capabilities. During the three months ended June 30, 2026, and the financial years 2026, 2025, and 2024, the company's technology expenses amounted to ₹23.02 million, ₹84.82 million, ₹74.89 million, and ₹69.02 million, respectively. As of June 30, 2026, the company had 620 permanent employees and 89 contractual employees, supporting its technology development, operational management, and client servicing activities. Through its combination of technology capabilities, hospitality expertise, established enterprise relationships, and an expanding digital platform, Travelstack Tech Ltd seeks to strengthen its position in the corporate travel management ecosystem and deliver seamless, efficient, and scalable travel solutions. Competitive Strengths Hotels-Focused Corporate Travel Platform: The company offers a specialized corporate travel platform that combines technology-driven processes with service excellence to meet enterprises' accommodation and travel management requirements. Deep Operational Expertise: Its hospitality-oriented origins provide practical industry knowledge and operational expertise, enabling it to understand the complexities of corporate travel and deliver solutions aligned with client requirements. Strong Client Retention: The company's technology platforms are integrated into clients' day-to-day travel management processes, supported by established relationships and operational integration. This creates long-standing client relationships and strengthens customer retention. Established Brand and Enterprise Trust: The company has built a strong presence in the corporate travel segment, with its brand recognized by enterprises across multiple industries. Comprehensive Technology Platform: Its purpose-built technology platform addresses the complexities of enterprise travel management by integrating booking management, hotel inventory distribution, and customer engagement capabilities, helping corporate clients streamline travel-related processes and improve operational efficiency."
    ],
-   "promoters": "Vaibhav Aggarwal and Adarssh Mnpuria",
+   "promoters": "Vaibhav Aggarwal, Adarssh Mnpuria",
    "objects": {
     "head": [
      "#",
@@ -137954,114 +138231,148 @@
      [
       "1",
       "Part-funding the working capital requirements of the Company",
-      "135.00"
+      "108.00"
      ],
      [
       "2",
       "Repayment and / or prepayment, in full or in part, of certain borrowings availed by the Company",
-      "45.00"
+      "36.00"
      ],
      [
       "3",
-      "General corporate purposes",
+      "General Corporate Purposes",
       ""
+     ],
+     [
+      "",
+      "Total",
+      "144.00"
      ]
     ]
    },
    "financials": {
     "head": [
      "Period Ended",
-     "30 Sep 2025",
+     "30 Jun 2026",
+     "31 Mar 2026",
      "31 Mar 2025",
-     "31 Mar 2024",
-     "31 Mar 2023"
+     "31 Mar 2024"
     ],
     "rows": [
      [
       "Assets",
-      "270.36",
+      "345.71",
+      "322.23",
       "220.79",
-      "199.09",
-      "67.71"
+      "199.09"
      ],
      [
       "Total Income",
-      "404.32",
+      "236.07",
+      "975.07",
       "725.22",
-      "559.08",
-      "417.34"
+      "559.08"
      ],
      [
       "Profit After Tax",
-      "32.16",
+      "2.97",
+      "43.16",
       "6.27",
-      "114.07",
-      "92.75"
+      "114.07"
+     ],
+     [
+      "EBITDA",
+      "6.31",
+      "17.64",
+      "3.35",
+      "109.87"
      ],
      [
       "NET Worth",
-      "172.89",
+      "198.23",
+      "193.45",
       "130.74",
-      "572.81",
-      "468.40"
+      "572.81"
      ],
      [
       "Reserves and Surplus",
+      "187.78",
+      "183.00",
       "123.40",
-      "123.40",
-      "573.82",
-      "469.17"
+      "573.82"
+     ],
+     [
+      "Total Borrowing",
+      "98.56",
+      "80.03",
+      "41.46",
+      "715.50"
      ],
      [
       "Amount in ₹ Crore"
      ]
     ],
-    "title": "Company Financials (Restated Consolidated)",
-    "asOf": null
+    "title": "Company Financials (Restated)",
+    "asOf": "2026-06-30"
    },
    "reservation": {
     "head": [
      "Investor Category",
-     "Shares Offered"
+     "Shares"
     ],
     "rows": [
      [
-      "QIB Shares Offered",
+      "QIB",
       "Not less than 75% of the Net Offer"
      ],
      [
-      "Retail Shares Offered",
+      "Retail",
       "Not more than 10% of the Net Offer"
      ],
      [
-      "NII Shares Offered",
+      "NII",
       "Not more than 15% of the Net Offer"
      ]
     ]
    },
    "kpiPeriods": [
     {
-     "asOf": "2025-03-31",
-     "roe": 2.84,
-     "patMargin": -0.86,
-     "debtEquity": 0.41
+     "asOf": "2026-03-31",
+     "roe": 26.63,
+     "roce": 6.87,
+     "ronw": 26.63,
+     "patMargin": 4.46,
+     "ebitdaMargin": 3.19,
+     "debtEquity": 0.46
+    },
+    {
+     "asOf": "2026-06-30",
+     "roe": 1.52,
+     "roce": 2.75,
+     "ronw": 1.52,
+     "patMargin": 1.27,
+     "ebitdaMargin": 3.13,
+     "debtEquity": 0.54
     }
    ],
    "holding": {
-    "promoterPre": 90.42,
-    "sharesPre": 41142440.0,
-    "sharesPost": 141696635.0
+    "promoterPre": 25.48,
+    "promoterPost": 18.1,
+    "sharesPre": 146019175.0,
+    "sharesPost": 157447746.0
    },
    "gmpHistory": [
     {
      "date": "2026-12-01",
      "gmp": 0.0,
+     "est": 175.0,
+     "pct": 0.0,
      "kostakSauda": "--"
     }
    ],
    "company": {
     "address": "H-294, Plot 2A, First Floor, Kehar Singh Estate, Saidulajab, Lane no. 2, Saket",
-    "website": "http://www.travelplusapp.com/",
+    "website": "https://www.travelplusapp.com/",
     "process": "Book Build Issue"
    }
   }
