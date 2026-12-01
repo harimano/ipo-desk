@@ -1,6 +1,6 @@
 {
  "meta": {
-  "asOf": "2026-12-01T06:45:46+05:30",
+  "asOf": "2026-12-01T07:21:52+05:30",
   "awaitingData": [
    "ILJIN Electronics",
    "SJVN Green Energy",
@@ -18,7 +18,7 @@
    "Bajaj Energy",
    "Gretex Share Broking"
   ],
-  "label": "1 Dec 2026, 06:45 IST",
+  "label": "1 Dec 2026, 07:21 IST",
   "marketNotes": [
    "9 Sep refresh: Trendlyne MCP attached (7 calls — 8 parent prices at the 8 Sep close, SAST logs for RELIANCE, COALINDIA, EDELWEISS, HEROMOTOCO). Collector feed still unconfigured. Superinvestor move prices and the quota pipeline are carried from 8 Sep.",
    "Six mainboard issues opened today (ARCIL, LCC Projects, Karamtara, Rentomojo, Manipal Payment, Steamhouse) plus SME Amtech Esters, Vinod Texworld and Infrax Renewable. Pranav Constructions and Apana Logistics close today; Qualiance International closed 8 Sep and lists 11 Sep.",
@@ -39,8 +39,8 @@
   ],
   "quotaSourceNote": "Quota pipeline fully re-verified 7 Sep 2026 (Monday sweep: every approved/DRHP/awaited row, last-10-day search, plus a new-filing search for listed-parent subsidiaries) against dated reports (Business Standard, Business Today, Moneycontrol, ET, Upstox, SEBI/BSE filings); source links on each row.",
   "unresolved": [
-   "[subscription] subscription missing for A J Packaging — check NSE/BSE ids on the row",
-   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics"
+   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics",
+   "[subscription] subscription missing for Matangi Rubber, A J Packaging — check NSE/BSE ids on the row"
   ]
  },
  "expected": [
@@ -1991,7 +1991,7 @@
      "received": 143177,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-01T06:44:16+05:30"
+    "asOf": "2026-12-01T07:21:41+05:30"
    }
   },
   {
@@ -2011,7 +2011,7 @@
    "ofsCr": 26.06,
    "gmp": 34.0,
    "gmpPct": 19.77,
-   "gmpTrend": "up",
+   "gmpTrend": "flat",
    "sub": {
     "qib": 0.0,
     "nii": 0.0,
@@ -2036,7 +2036,7 @@
    "igId": "2290",
    "bseIpoNo": "8100",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-01T06:43:59+05:30",
+   "igFetchedAt": "2026-12-01T07:21:31+05:30",
    "refund": "2026-12-07",
    "sector": "Tyres & Rubber Products",
    "anchorShares": 0,
@@ -2058,9 +2058,9 @@
      "lots": 67
     }
    },
-   "gmpAsOf": "2026-12-01T06:02:00+05:30",
+   "gmpAsOf": "2026-12-01T07:02:00+05:30",
    "gmpEve": 34.0,
-   "gmpEveAsOf": "2026-12-01T06:02:00+05:30",
+   "gmpEveAsOf": "2026-12-01T07:02:00+05:30",
    "facts": {
     "sector": "Tyres & Rubber Products",
     "listingAt": "BSE, NSE",
@@ -2125,7 +2125,7 @@
    "ofsCr": null,
    "gmp": 17.5,
    "gmpPct": 26.92,
-   "gmpTrend": "up",
+   "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
     "flag": false,
@@ -2221,7 +2221,7 @@
    "ofsCr": 300.0,
    "gmp": 2.0,
    "gmpPct": 1.8,
-   "gmpTrend": "up",
+   "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
     "flag": false,
@@ -2319,7 +2319,7 @@
    "ofsCr": 2830.79,
    "gmp": 166.0,
    "gmpPct": 25.27,
-   "gmpTrend": "down",
+   "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
     "flag": false,
@@ -2419,7 +2419,7 @@
    "ofsCr": 512.6,
    "gmp": 45.0,
    "gmpPct": 9.51,
-   "gmpTrend": "down",
+   "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
     "flag": false,
@@ -2518,7 +2518,7 @@
    "freshCr": 550.0,
    "ofsCr": null,
    "gmp": 80.0,
-   "gmpPct": 0.0,
+   "gmpPct": null,
    "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
@@ -3070,7 +3070,7 @@
    "bandLow": 130.0,
    "bandHigh": 142.0,
    "lotSize": 1000,
-   "issueSizeCr": 88.98,
+   "issueSizeCr": 93.66,
    "freshCr": 88.98,
    "ofsCr": null,
    "gmp": 1.0,
@@ -3218,7 +3218,7 @@
     "other": 0.71,
     "retail": 1.45,
     "total": 1.08,
-    "asOf": "2026-12-01T06:44:17+05:30",
+    "asOf": "2026-12-01T07:21:47+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -3237,7 +3237,7 @@
    "igId": "2316",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-01T06:43:59+05:30",
+   "igFetchedAt": "2026-12-01T07:21:31+05:30",
    "refund": "2026-12-03",
    "sector": "Industrial Products",
    "anchorShares": 0,
@@ -3259,9 +3259,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-01T06:02:00+05:30",
+   "gmpAsOf": "2026-12-01T07:02:00+05:30",
    "gmpEve": 3.0,
-   "gmpEveAsOf": "2026-12-01T06:02:00+05:30",
+   "gmpEveAsOf": "2026-12-01T07:02:00+05:30",
    "facts": {
     "sector": "Industrial Products",
     "listingAt": "NSE SME",
@@ -3313,7 +3313,7 @@
      "received": 1320,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-01T06:44:17+05:30"
+    "asOf": "2026-12-01T07:21:47+05:30"
    }
   },
   {
@@ -3358,7 +3358,7 @@
     "gmpPct": 11.11,
     "agree": false
    },
-   "igFetchedAt": "2026-12-01T06:43:59+05:30",
+   "igFetchedAt": "2026-12-01T07:21:31+05:30",
    "refund": "2026-12-07",
    "sector": "Packaging",
    "anchorShares": 840000,
@@ -3380,9 +3380,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-01T06:02:00+05:30",
+   "gmpAsOf": "2026-12-01T07:02:00+05:30",
    "gmpEve": 26.0,
-   "gmpEveAsOf": "2026-12-01T06:02:00+05:30",
+   "gmpEveAsOf": "2026-12-01T07:02:00+05:30",
    "facts": {
     "sector": "Packaging",
     "listingAt": "NSE SME",
@@ -3425,7 +3425,7 @@
    "bandLow": 85.0,
    "bandHigh": 90.0,
    "lotSize": 1600,
-   "issueSizeCr": 24.48,
+   "issueSizeCr": 25.78,
    "freshCr": 24.48,
    "ofsCr": null,
    "gmp": 3.0,
@@ -92356,8 +92356,41 @@
   ]
  },
  "integrity": {
-  "asOf": "2026-12-01T06:45:46+05:30",
+  "asOf": "2026-12-01T07:21:52+05:30",
   "checks": [
+   {
+    "area": "gmp",
+    "method": "investorgain:ok, ipowatch:ok",
+    "status": "ok",
+    "asOf": "9-Nov 9:37",
+    "elapsed": 2.2,
+    "calls": 2,
+    "note": "gmp: 11 board rows patched via investorgain; 10 active, 9 of them matched; gmp: second site — 8 agree (within 2% of the issue price), 2 differ, 0 quoted by one site only; gmp: 11 GMP-site names not on the board: Ajwa Projects (₹1, investorgain); Bombay Coated and Special Steels (₹8, investorgain); Carver Roboweld (₹4, investorgain); Crystal Crop Protection (₹17, investorgain); HGS (India) (₹27, investorgain); Johnsoncab Electricals (₹8, investorgain); M.K.Sons Fine Jewels (₹11, investorgain); Mahanadi Coalfields (₹0.7, investorgain) …",
+    "lastOk": "2026-12-01T07:21:52+05:30",
+    "dueBy": "2026-12-01T10:22:00+05:30"
+   },
+   {
+    "area": "details",
+    "method": "investorgain:ok",
+    "status": "ok",
+    "asOf": "2026-12-01T07:21:31+05:30",
+    "elapsed": 3.21,
+    "calls": 3,
+    "note": "3 records fetched for 12 identified listings (0 without an id); 0 anchor books updated, 108 on file",
+    "lastOk": "2026-12-01T07:21:52+05:30",
+    "dueBy": "2026-12-01T10:22:00+05:30"
+   },
+   {
+    "area": "subscription",
+    "method": "narada+nse:ok",
+    "status": "ok",
+    "asOf": "2026-12-01T07:21:52+05:30",
+    "elapsed": 18.24,
+    "calls": 10,
+    "note": "2/4 rows patched via narada, nse; no subscription for: Matangi Rubber, A J Packaging",
+    "lastOk": "2026-12-01T07:21:52+05:30",
+    "dueBy": "2026-12-01T10:22:00+05:30"
+   },
    {
     "area": "calendar",
     "method": "investorgain:ok",
@@ -92367,40 +92400,8 @@
     "calls": 5,
     "note": "investorgain list=12 carried=0 +nse=5 +bse=5 exchange-only=0: 7 mainboard, 5 sme; 3 open, 7 upcoming",
     "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
-   },
-   {
-    "area": "gmp",
-    "method": "investorgain:ok, ipowatch:ok",
-    "status": "ok",
-    "asOf": "9-Nov 9:37",
-    "elapsed": 1.97,
-    "calls": 2,
-    "note": "gmp: 11 board rows patched via investorgain; 10 active, 9 of them matched; gmp: second site — 8 agree (within 2% of the issue price), 2 differ, 0 quoted by one site only; gmp: 11 GMP-site names not on the board: Ajwa Projects (₹1, investorgain); Bombay Coated and Special Steels (₹8, investorgain); Carver Roboweld (₹4, investorgain); Crystal Crop Protection (₹17, investorgain); HGS (India) (₹27, investorgain); Johnsoncab Electricals (₹8, investorgain); M.K.Sons Fine Jewels (₹11, investorgain); Mahanadi Coalfields (₹0.7, investorgain) …",
-    "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T10:22:00+05:30"
-   },
-   {
-    "area": "details",
-    "method": "investorgain:ok",
-    "status": "ok",
-    "asOf": "2026-12-01T06:43:59+05:30",
-    "elapsed": 11.04,
-    "calls": 12,
-    "note": "12 records fetched for 12 identified listings (0 without an id); 1 anchor books updated, 108 on file; 1 first records fetched for upcoming issues",
-    "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T10:22:00+05:30"
-   },
-   {
-    "area": "subscription",
-    "method": "bse+narada+nse:ok",
-    "status": "ok",
-    "asOf": "2026-12-01T06:44:19+05:30",
-    "elapsed": 9.39,
-    "calls": 9,
-    "note": "3/4 rows patched via bse, narada, nse; no subscription for: A J Packaging",
-    "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T10:22:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "listings",
@@ -92411,7 +92412,8 @@
     "calls": 0,
     "note": "5 names priced, 0 moved to recent, 0 history points",
     "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "history",
@@ -92422,7 +92424,8 @@
     "calls": 2,
     "note": "1415 listings since 2022 (1000 SME); fetched 2026: 312; QIB on file for 116 of 415 mainboard issues; shareholder-quota books frozen for 1",
     "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "tape",
@@ -92433,7 +92436,8 @@
     "calls": 2,
     "note": "216 listings with an NSE symbol; 1 NSE file(s) read, 165 closes added; 184 trading days on file, 0 still to fill · 96 BSE-only listings; 1 BSE file(s) read, 84 closes added, 184 days on file",
     "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "anchorbook",
@@ -92444,7 +92448,8 @@
     "calls": 0,
     "note": "0 anchor books read (0 without an anchor table, 0 failed); 926 on file, 589 partial (feed gave only the first names); 0 of 1415 listings still to fetch",
     "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "evidence",
@@ -92455,7 +92460,8 @@
     "calls": 0,
     "note": "track records: 926 of 926 anchor books have an outcome; 916 of 1508 investors with 2+; 1415 listings; windows: mainboard 126, SME 237; 4 warnings",
     "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "players",
@@ -92466,7 +92472,8 @@
     "calls": 55,
     "note": "54 of 2839 anchor investors read (0 failed); names found for 0 of 12 unlisted issues",
     "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "parents",
@@ -92477,7 +92484,8 @@
     "calls": 0,
     "note": "5/5 parent prices; 31/35 investor stocks priced",
     "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "filings",
@@ -92488,7 +92496,8 @@
     "calls": 7,
     "note": "bse_ann: feed of 1931 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (50 rows), 0 stage changes; discover: 1164 announcements scanned, 1 subsidiary-offer leads; 2 quota rows carry both the register row and the parent's announcement; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 1 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 41 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 5 candidates (1 by announcement, 4 by group name); 12 leads held; 19 rows patched, 14 kept previous stage",
     "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "planner",
@@ -92499,7 +92508,8 @@
     "calls": 4,
     "note": "164 events 2026-11-24..2027-01-15, 12 issues with terms, 3 from the report only",
     "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "offers",
@@ -92510,7 +92520,8 @@
     "calls": 3,
     "note": "bse rows=23: 16 rights, 15 buybacks, 0 ofs, 0 ncd; 23 refreshed, 0 new, 1 closed windows dropped",
     "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "flows",
@@ -92521,7 +92532,8 @@
     "calls": 4,
     "note": "2026-11-30 already in history; nsdl to 2026-11-30: 11 months, 12 years; FII +6,305 / DII -2,306 Cr",
     "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "deals",
@@ -92532,7 +92544,8 @@
     "calls": 6,
     "note": "bulk.csv: 154 deals; block.csv: 36 deals; 0 tracked-investor deals of 190; 13 patterns; BSE bulk: 62 deals, 12 in this year's listings; BSE block: 6 deals, 0 in this year's listings; listing deals: 40 of today's 190 deals are in this year's listings (12 stocks); 1717 kept over 60 days; 215 of 312 listings have an NSE symbol; 242 with a BSE code",
     "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "news",
@@ -92543,7 +92556,8 @@
     "calls": 3,
     "note": "business-standard: 4/35 primary-market items; economic-times: 4/50 primary-market items; moneycontrol-ipo: blocked — HTTP 403; 8 fresh, 25 kept",
     "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "logos",
@@ -92554,7 +92568,8 @@
     "calls": 1,
     "note": "1 logos made, 0 missing, 0 errors; 0 left; 84 on file",
     "lastOk": "2026-12-01T06:45:46+05:30",
-    "dueBy": "2026-12-01T18:58:00+05:30"
+    "dueBy": "2026-12-01T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "research layer",
@@ -92566,7 +92581,7 @@
     "area": "run",
     "method": "collector",
     "status": "ok",
-    "note": "114s, 115 calls, 18/18 modules ok"
+    "note": "24s, 15 calls, 3/3 modules ok"
    }
   ],
   "discrepancies": [
@@ -135783,7 +135798,7 @@
   },
   "2290": {
    "name": "Matangi Rubber",
-   "fetchedAt": "2026-12-01T06:43:59+05:30",
+   "fetchedAt": "2026-12-01T07:21:31+05:30",
    "about": [
     "Matangi Rubber Limited is engaged in manufacturing tyres, tyre tubes, tyre flaps and rubber compounds. The Company mainly serves the two-wheeler and three-wheeler tyre segments, while its tubes and flaps are also used in trucks, buses and other commercial vehicles. The Company operates through three business models: manufacturing and selling products under its own brand, contract manufacturing for customers, and job work using customer-supplied raw materials. It also manufactures rubber compounds used in various rubber products. The Company operates five manufacturing plants across three locations: Selaqui (Dehradun, Uttarakhand), Bhind (Madhya Pradesh) and Gummidipoondi (Chennai, Tamil Nadu). Its manufacturing facilities are supported by in-house production, testing and warehousing infrastructure. The Company has an established manufacturing relationship with JK Tyre and also serves other customers through contract manufacturing and job work. Competitive Strengths Five manufacturing plants across three locations. Established manufacturing relationship with JK Tyre. Experienced workforce and management team. Established experience in the tyre and rubber industry. In-house manufacturing and testing facilities. Diverse product portfolio covering tyres, tubes, flaps and rubber compounds. Multiple business models, including own-brand sales, contract manufacturing and job work."
    ],
@@ -136035,7 +136050,7 @@
   },
   "2247": {
    "name": "A J Packaging",
-   "fetchedAt": "2026-12-01T06:43:59+05:30",
+   "fetchedAt": "2026-12-01T07:21:31+05:30",
    "about": [
     "```html A J Packaging is engaged in the manufacturing of a wide variety of metal tin containers in different shapes, including round, oval, and rectangular designs. Its product range covers capacities from 50 grams to 500 grams and 50 ml to 5,000 ml. The company provides various packaging solutions, including printed, lacquered, embossed, specially shaped, and tailor-made metal cans to suit the diverse packaging needs of solid, powdered, and liquid products. The company operates manufacturing units in Hyderabad, Telangana; Ghaziabad, Uttar Pradesh; and Khandala, Maharashtra. These strategically located facilities enable it to cater to the packaging requirements of prominent FMCG companies and paint manufacturers across domestic as well as international markets. A J Packaging follows a business-to-business (B2B) model and supplies its metal packaging products to several established clients. Its customer base includes CCL Products (India) Limited, Indus Coffee, Vayhan Coffee, Modigold and Beverages, Mrs. Bectors Food Specialities Limited, Haldirams Foods International Private Limited, R K Ganapathi Chettiar, SLN Coffee Private Limited, Marino Foods Private Limited, and Asian Paints Limited. Competitive Strengths: Established Track Record Diverse Product Range State-of-the-Art Manufacturing Facilities Strong Customer Base Strategic Location"
    ],
@@ -136331,7 +136346,7 @@
   },
   "2316": {
    "name": "Airpro Technology",
-   "fetchedAt": "2026-12-01T06:43:59+05:30",
+   "fetchedAt": "2026-12-01T07:21:31+05:30",
    "about": [
     "Airpro Technology India Limited is engaged in the development, manufacturing, and supply of networking and communication equipment for industrial, enterprise, and infrastructure applications. The company offers a comprehensive range of technology products that support reliable connectivity, efficient network management, and seamless data communication across diverse operating environments. Its product portfolio caters to the growing demand for advanced wireless and wired networking infrastructure. Airpro Technology India Limited focuses on delivering customized technology solutions through product innovation, firmware development, and application-specific configurations. By combining technical expertise with an integrated product and distribution ecosystem, the company aims to address the evolving connectivity requirements of businesses and industrial customers. Products: Wireless Access Points: Designed to provide stable and high-speed wireless connectivity across indoor spaces, outdoor areas, and high-density network environments. WLAN Controllers: Support centralized administration, configuration, and performance monitoring of wireless access point networks. Ethernet Switches: Enable connectivity between multiple network devices while facilitating efficient data transfer across enterprise networks. Gateways: Support secure network communication and manage data traffic between internal systems and external networks. Outdoor Wireless Solutions: Deliver wireless network coverage for industrial facilities, institutional campuses, and geographically remote locations. 4G/5G Customer Premises Equipment (CPE): Provide wireless broadband connectivity through cellular networks, particularly in areas with limited wired internet infrastructure. Industrial PoE Switches: Combine power and data transmission through a single Ethernet connection to support devices such as IP cameras, wireless access points, and industrial IoT equipment in demanding environments. Competitive Strengths: Development of Application-Specific and Customized Networking Solutions In-House Firmware Development and Product Customization Expertise Diversified and Integrated Networking Product Portfolio Established Channel Network and Demand Generation Ecosystem Customer Engagement Driven by Specific Market and Application Requirements"
    ],
