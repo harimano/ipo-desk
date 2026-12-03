@@ -108,3 +108,28 @@ def test_an_empty_board_is_a_lull_when_the_calendar_answered_and_a_fault_when_it
     (tmp_path / "new.json").write_text(json.dumps(doc))
     out = run()
     assert out.returncode == 1 and "both empty" in out.stdout, out.stdout
+
+
+def test_nsdl_days_start_again_on_the_first_of_the_month(tmp_path):
+    # 1 Dec 2026: flows.trend.nsdl.days is the current month's days; November's 19 became December's 1, then 3, and
+    # the gate refused every full run ("84% loss") — two days with no calendar, rows stuck at Upcoming past their open.
+    import json
+    import subprocess
+    import sys
+    days = lambda month, n: [[f"{month}-{d:02d}", 100.0, 5.0] for d in range(1, n + 1)]
+    doc = {k: [] for k in validate.TOP_LEVEL}
+    doc.update({"meta": {"asOf": "2026-12-03T18:13:00+05:30", "label": "x", "unresolved": []}, "lot": {}, "priceHistory": {}, "current": {}, "sheets": {},
+                "flows": {"history": [[f"2026-11-{d:02d}", 1.0, 1.0] for d in range(1, 21)], "trend": {"nsdl": {"days": days("2026-12", 3)}}},
+                "investors": {}, "offers": {}, "records": {},
+                "integrity": {"checks": [{"area": "calendar", "status": "ok", "method": "investorgain:ok"}]}})
+    doc["mainboard"] = [{"name": "A", "status": "Open", "listing": "2026-12-10", "sources": ["a"]}]
+    doc["listedPerf"] = [{"name": f"p{i}", "date": "2026-01-01"} for i in range(40)]
+    prev = json.loads(json.dumps(doc))
+    prev["flows"]["trend"]["nsdl"]["days"] = days("2026-11", 19)
+    (tmp_path / "prev.json").write_text(json.dumps(prev)); (tmp_path / "new.json").write_text(json.dumps(doc))
+    run = lambda: subprocess.run([sys.executable, str(validate.__file__), str(tmp_path / "new.json"), "--prev", str(tmp_path / "prev.json"), "--max-age-hours", "999999"], capture_output=True, text=True, check=False)
+    out = run()
+    assert "nsdl/days" not in out.stdout and "loss" not in out.stdout, out.stdout
+    doc["flows"]["history"] = doc["flows"]["history"][:5]                  # our own NSE rows are still gated
+    (tmp_path / "new.json").write_text(json.dumps(doc))
+    assert "latest/flows/history: 20 -> 5" in run().stdout

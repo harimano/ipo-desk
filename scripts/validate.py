@@ -262,7 +262,11 @@ def main() -> int:
                     # dependency break. Each one moved into /players/frozen, which is still gated and only ever grows.
                     # /calendar is a rolling -7/+45 day window rebuilt from scratch every run: a quiet fortnight after a
                     # crowded one is fewer events, not a loss.
-                    if (old < MIN_CENSUS or path.startswith(("/integrity", "/news", "/records/", "/players/books/", "/calendar"))
+                    # /flows/trend/nsdl/days is THIS month's days on NSDL's page: it starts again on the 1st (1 Dec 2026:
+                    # "19 -> 3, 84% loss" refused every full run for two days; the calendar never ran and board rows sat
+                    # at Upcoming past their opening day). An empty or reshaped page already raises in sources/nsdl.py.
+                    if (old < MIN_CENSUS or path.startswith(("/integrity", "/news", "/records/", "/players/books/", "/calendar",
+                                                             "/flows/trend/nsdl/days"))
                             or path == "/meta/unresolved"
                             or path in ("/players/covered", "/players/names")
                             or ("[]" in path and old < MIN_CENSUS_NESTED)):
