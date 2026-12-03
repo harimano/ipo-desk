@@ -202,7 +202,7 @@ tr[data-row].cur { outline:none; box-shadow: inset 3px 0 0 var(--focus); backgro
 @media (max-width:1000px) { .pipe-lanes { grid-template-columns:repeat(2, minmax(0,1fr)); } .lanes { flex-direction:column; } }
 
 /* ============ TABLES ============ */
-.tw { overflow-x:auto; } .tw.scroll { max-height:248px; overflow:auto; } .tw.scroll.tall { max-height:360px; }  /* a long table beside a short card: cap it (the Move log's 360), never stretch the neighbour (5 Nov 2026, /admin layout gaps) */ .tw.scroll thead th { position:sticky; top:0; background:var(--surface); z-index:1; }
+.tw { overflow-x:auto; } .tw.scroll { max-height:248px; overflow:auto; } .tw.scroll.tall { max-height:360px; } .tw.scroll.long { max-height:520px; }  /* a long table beside a short card: cap it (the Move log's 360), never stretch the neighbour (5 Nov 2026, /admin layout gaps) */ .tw.scroll thead th { position:sticky; top:0; background:var(--surface); z-index:1; }
 table { width:100%; border-collapse:collapse; font-size:13px; }
 th { text-align:left; font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-3); padding:9px 12px; border-bottom:1px solid var(--line); white-space:nowrap; }
 td { padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
