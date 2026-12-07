@@ -1,6 +1,6 @@
 {
  "meta": {
-  "asOf": "2026-12-07T17:39:50+05:30",
+  "asOf": "2026-12-07T18:15:58+05:30",
   "awaitingData": [
    "ILJIN Electronics",
    "SJVN Green Energy",
@@ -18,7 +18,7 @@
    "Bajaj Energy",
    "Gretex Share Broking"
   ],
-  "label": "7 Dec 2026, 17:39 IST",
+  "label": "7 Dec 2026, 18:15 IST",
   "marketNotes": [
    "9 Sep refresh: Trendlyne MCP attached (7 calls — 8 parent prices at the 8 Sep close, SAST logs for RELIANCE, COALINDIA, EDELWEISS, HEROMOTOCO). Collector feed still unconfigured. Superinvestor move prices and the quota pipeline are carried from 8 Sep.",
    "Six mainboard issues opened today (ARCIL, LCC Projects, Karamtara, Rentomojo, Manipal Payment, Steamhouse) plus SME Amtech Esters, Vinod Texworld and Infrax Renewable. Pranav Constructions and Apana Logistics close today; Qualiance International closed 8 Sep and lists 11 Sep.",
@@ -39,10 +39,10 @@
   ],
   "quotaSourceNote": "Quota pipeline fully re-verified 7 Sep 2026 (Monday sweep: every approved/DRHP/awaited row, last-10-day search, plus a new-filing search for listed-parent subsidiaries) against dated reports (Business Standard, Business Today, Moneycontrol, ET, Upstox, SEBI/BSE filings); source links on each row.",
   "unresolved": [
-   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics",
    "[gmp] gmp: no grey-market print found for open issue Travelstack Tech",
    "[gmp] gmp: no grey-market print found for open issue Shree Balajee Tapes & Packaging",
-   "[gmp] gmp: no grey-market print found for open issue Cloud Interiors"
+   "[gmp] gmp: no grey-market print found for open issue Cloud Interiors",
+   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics"
   ]
  },
  "expected": [
@@ -1908,6 +1908,11 @@
    "shares": 35,
    "price": 422.0,
    "listDate": "2026-12-17"
+  },
+  "Oyo": {
+   "shares": 1153,
+   "price": 13.0,
+   "listDate": "2026-12-18"
   }
  },
  "mainboard": [
@@ -2368,11 +2373,11 @@
    "gmpTrend": "flat",
    "sub": {
     "qib": 226.36,
-    "nii": 62.91,
-    "retail": 7.86,
-    "total": 81.75,
-    "employee": 5.84,
-    "asOf": "2026-12-07T17:36:00+05:30",
+    "nii": 62.93,
+    "retail": 7.88,
+    "total": 81.76,
+    "employee": 5.86,
+    "asOf": "2026-12-07T18:12:00+05:30",
     "src": "nse"
    },
    "shareholderQuota": {
@@ -2393,7 +2398,7 @@
    "bseScripCode": null,
    "gmpSrc": "investorgain",
    "gmpWitness": null,
-   "igFetchedAt": "2026-12-07T17:38:23+05:30",
+   "igFetchedAt": "2026-12-07T18:14:19+05:30",
    "refund": "2026-12-09",
    "sector": "Pharmaceuticals",
    "anchorShares": 12885843,
@@ -2422,9 +2427,9 @@
      "offered": 133779
     }
    },
-   "gmpAsOf": "2026-12-07T17:02:00+05:30",
+   "gmpAsOf": "2026-12-07T17:37:00+05:30",
    "gmpEve": 234.0,
-   "gmpEveAsOf": "2026-12-07T17:02:00+05:30",
+   "gmpEveAsOf": "2026-12-07T17:37:00+05:30",
    "facts": {
     "sector": "Pharmaceuticals",
     "listingAt": "BSE, NSE",
@@ -2474,7 +2479,7 @@
     },
     "nii": {
      "reserved": 20919,
-     "received": 499666,
+     "received": 500003,
      "reservedSrc": "narada"
     },
     "bnii": {
@@ -2484,25 +2489,25 @@
     },
     "snii": {
      "reserved": 6972,
-     "received": 287156,
+     "received": 287493,
      "reservedSrc": "rhp"
     },
     "retail": {
      "reserved": 683340,
-     "received": 4577180,
+     "received": 4585902,
      "reservedSrc": "rhp=narada"
     },
     "employee": {
      "reserved": 6081,
-     "received": 20331,
+     "received": 20390,
      "reservedSrc": "narada"
     },
     "total": {
      "reserved": 9300905,
-     "received": 5099636,
+     "received": 5108754,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-07T17:38:47+05:30"
+    "asOf": "2026-12-07T18:14:29+05:30"
    }
   },
   {
@@ -2520,9 +2525,9 @@
    "issueSizeCr": 1112.6,
    "freshCr": 600.0,
    "ofsCr": 512.6,
-   "gmp": 10.0,
-   "gmpPct": 2.11,
-   "gmpTrend": "flat",
+   "gmp": 7.0,
+   "gmpPct": 1.48,
+   "gmpTrend": "down",
    "sub": {
     "qib": 0.01,
     "nii": 0.29,
@@ -2547,7 +2552,7 @@
    "igId": "2029",
    "bseIpoNo": "8118",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-07T17:38:23+05:30",
+   "igFetchedAt": "2026-12-07T18:14:19+05:30",
    "refund": "2026-12-10",
    "sector": "Medical Equipment & Supplies",
    "anchorShares": 10585015,
@@ -2612,9 +2617,9 @@
      "lots": 69
     }
    },
-   "gmpAsOf": "2026-12-07T17:02:00+05:30",
-   "gmpEve": 10.0,
-   "gmpEveAsOf": "2026-12-07T17:02:00+05:30",
+   "gmpAsOf": "2026-12-07T17:37:00+05:30",
+   "gmpEve": 7.0,
+   "gmpEveAsOf": "2026-12-07T17:37:00+05:30",
    "apps": {
     "qib": {
      "reserved": 7056676,
@@ -2646,7 +2651,7 @@
      "received": 45604,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-07T17:39:02+05:30"
+    "asOf": "2026-12-07T18:14:30+05:30"
    }
   },
   {
@@ -2664,9 +2669,9 @@
    "issueSizeCr": 549.79,
    "freshCr": 549.79,
    "ofsCr": null,
-   "gmp": 30.0,
-   "gmpPct": 4.67,
-   "gmpTrend": "up",
+   "gmp": 28.0,
+   "gmpPct": 4.36,
+   "gmpTrend": "down",
    "sub": {
     "qib": 0.0,
     "nii": 0.66,
@@ -2692,7 +2697,7 @@
    "igId": "2332",
    "bseIpoNo": "8115",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-07T17:38:23+05:30",
+   "igFetchedAt": "2026-12-07T18:14:19+05:30",
    "refund": "2026-12-10",
    "sector": "Heavy Electrical Equipment",
    "anchorShares": 3841122,
@@ -2737,9 +2742,9 @@
    },
    "gmpSrc": "investorgain",
    "gmpWitness": null,
-   "gmpAsOf": "2026-12-07T17:02:00+05:30",
-   "gmpEve": 30.0,
-   "gmpEveAsOf": "2026-12-07T17:02:00+05:30",
+   "gmpAsOf": "2026-12-07T17:37:00+05:30",
+   "gmpEve": 28.0,
+   "gmpEveAsOf": "2026-12-07T17:37:00+05:30",
    "apply": {
     "retail": {
      "amount": 14766,
@@ -2800,7 +2805,7 @@
      "received": 57500,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-07T17:39:16+05:30"
+    "asOf": "2026-12-07T18:14:37+05:30"
    }
   },
   {
@@ -2845,7 +2850,7 @@
    "igId": "2065",
    "bseIpoNo": "8116",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-07T17:38:23+05:30",
+   "igFetchedAt": "2026-12-07T18:14:19+05:30",
    "refund": "2026-12-10",
    "sector": "Tour, Travel Related Services",
    "anchorShares": 17039613,
@@ -2908,9 +2913,9 @@
      "lots": 68
     }
    },
-   "gmpAsOf": "2026-12-07T17:02:00+05:30",
+   "gmpAsOf": "2026-12-07T17:37:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-07T17:02:00+05:30",
+   "gmpEveAsOf": "2026-12-07T17:37:00+05:30",
    "gmpSrc": "investorgain",
    "gmpWitness": null,
    "apps": {
@@ -2944,7 +2949,7 @@
      "received": 9206,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-07T17:39:31+05:30"
+    "asOf": "2026-12-07T18:14:38+05:30"
    }
   },
   {
@@ -2991,7 +2996,7 @@
    "bseScripCode": null,
    "gmpSrc": "investorgain",
    "gmpWitness": null,
-   "igFetchedAt": "2026-12-07T17:38:23+05:30",
+   "igFetchedAt": "2026-12-07T18:14:19+05:30",
    "refund": "2026-12-11",
    "sector": "Copper",
    "anchorShares": 5550000,
@@ -3013,9 +3018,9 @@
      "lots": 68
     }
    },
-   "gmpAsOf": "2026-12-07T17:02:00+05:30",
+   "gmpAsOf": "2026-12-07T17:37:00+05:30",
    "gmpEve": 13.0,
-   "gmpEveAsOf": "2026-12-07T17:02:00+05:30",
+   "gmpEveAsOf": "2026-12-07T17:37:00+05:30",
    "facts": {
     "sector": "Copper",
     "listingAt": "BSE, NSE",
@@ -3087,7 +3092,7 @@
      "received": 25429,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-07T17:39:46+05:30"
+    "asOf": "2026-12-07T18:14:38+05:30"
    }
   },
   {
@@ -3409,8 +3414,8 @@
    "sources": [
     "InvestorGain IPO list"
    ],
-   "symbol": null,
-   "series": null,
+   "symbol": "VERITASFIN",
+   "series": "EQUITY",
    "igId": "1614",
    "bseIpoNo": null,
    "bseScripCode": null,
@@ -3577,7 +3582,7 @@
    "ofsCr": 668.39,
    "gmp": 8.5,
    "gmpPct": 4.75,
-   "gmpTrend": "down",
+   "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
     "flag": false,
@@ -3728,9 +3733,9 @@
    "issueSizeCr": 3350.0,
    "freshCr": 3350.0,
    "ofsCr": null,
-   "gmp": 0.8,
-   "gmpPct": 6.15,
-   "gmpTrend": "flat",
+   "gmp": 0.5,
+   "gmpPct": 3.85,
+   "gmpTrend": "down",
    "sub": null,
    "shareholderQuota": {
     "flag": false,
@@ -4449,12 +4454,12 @@
    "gmpTrend": "flat",
    "sub": {
     "qib": 3.57,
-    "nii": 19.29,
+    "nii": 19.35,
     "bnii": 23.46,
-    "snii": 10.97,
-    "retail": 8.6,
-    "total": 9.61,
-    "asOf": "2026-12-07T17:39:46+05:30",
+    "snii": 11.13,
+    "retail": 8.82,
+    "total": 9.73,
+    "asOf": "2026-12-07T18:14:39+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -4473,7 +4478,7 @@
    "igId": "2384",
    "bseIpoNo": "8111",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-07T17:38:23+05:30",
+   "igFetchedAt": "2026-12-07T18:14:19+05:30",
    "refund": "2026-12-09",
    "sector": "Edible Oil",
    "anchorShares": 798400,
@@ -4495,9 +4500,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-07T17:02:00+05:30",
+   "gmpAsOf": "2026-12-07T17:37:00+05:30",
    "gmpEve": 1.0,
-   "gmpEveAsOf": "2026-12-07T17:02:00+05:30",
+   "gmpEveAsOf": "2026-12-07T17:37:00+05:30",
    "facts": {
     "sector": "Edible Oil",
     "listingAt": "BSE SME",
@@ -4539,7 +4544,7 @@
     },
     "nii": {
      "reserved": 90,
-     "received": 781,
+     "received": 786,
      "reservedSrc": "narada"
     },
     "bnii": {
@@ -4549,20 +4554,20 @@
     },
     "snii": {
      "reserved": 30,
-     "received": 316,
+     "received": 321,
      "reservedSrc": "narada"
     },
     "retail": {
      "reserved": 299,
-     "received": 2570,
+     "received": 2636,
      "reservedSrc": "narada"
     },
     "total": {
      "reserved": 722,
-     "received": 3363,
+     "received": 3434,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-07T17:39:46+05:30"
+    "asOf": "2026-12-07T18:14:39+05:30"
    }
   },
   {
@@ -4587,7 +4592,7 @@
     "other": 0.17,
     "retail": 0.7,
     "total": 0.44,
-    "asOf": "2026-12-07T17:39:46+05:30",
+    "asOf": "2026-12-07T18:14:39+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -4606,7 +4611,7 @@
    "igId": "2386",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-07T17:38:23+05:30",
+   "igFetchedAt": "2026-12-07T18:14:19+05:30",
    "refund": "2026-12-10",
    "sector": "Other Industrial Products",
    "anchorShares": 0,
@@ -4628,9 +4633,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-07T16:57:00+05:30",
+   "gmpAsOf": "2026-12-07T17:37:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-07T16:57:00+05:30",
+   "gmpEveAsOf": "2026-12-07T17:37:00+05:30",
    "facts": {
     "sector": "Other Industrial Products",
     "listingAt": "NSE SME",
@@ -4677,7 +4682,7 @@
      "received": 211,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-07T17:39:46+05:30"
+    "asOf": "2026-12-07T18:14:39+05:30"
    }
   },
   {
@@ -4705,7 +4710,7 @@
     "snii": 2.11,
     "retail": 0.04,
     "total": 1.65,
-    "asOf": "2026-12-07T17:39:49+05:30",
+    "asOf": "2026-12-07T18:14:39+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -4724,7 +4729,7 @@
    "igId": "2300",
    "bseIpoNo": "8120",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-07T17:38:23+05:30",
+   "igFetchedAt": "2026-12-07T18:14:19+05:30",
    "refund": "2026-12-11",
    "sector": "Other Consumer Services",
    "anchorShares": 0,
@@ -4746,9 +4751,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-07T17:02:00+05:30",
+   "gmpAsOf": "2026-12-07T17:37:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-07T17:02:00+05:30",
+   "gmpEveAsOf": "2026-12-07T17:37:00+05:30",
    "facts": {
     "sector": "Other Consumer Services",
     "listingAt": "BSE SME",
@@ -4812,7 +4817,7 @@
      "received": 616,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-07T17:39:49+05:30"
+    "asOf": "2026-12-07T18:14:39+05:30"
    }
   },
   {
@@ -4840,7 +4845,7 @@
     "snii": 0.85,
     "retail": 0.11,
     "total": 2.16,
-    "asOf": "2026-12-07T17:39:50+05:30",
+    "asOf": "2026-12-07T18:14:40+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -4859,7 +4864,7 @@
    "igId": "1797",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-07T17:38:23+05:30",
+   "igFetchedAt": "2026-12-07T18:14:19+05:30",
    "refund": "2026-12-11",
    "sector": "Iron & Steel",
    "anchorShares": 1638000,
@@ -4908,9 +4913,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-07T17:02:00+05:30",
+   "gmpAsOf": "2026-12-07T17:37:00+05:30",
    "gmpEve": 3.0,
-   "gmpEveAsOf": "2026-12-07T17:02:00+05:30",
+   "gmpEveAsOf": "2026-12-07T17:37:00+05:30",
    "gmpSrc": "investorgain",
    "gmpWitness": null,
    "apps": {
@@ -4944,7 +4949,7 @@
      "received": 345,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-07T17:39:50+05:30"
+    "asOf": "2026-12-07T18:14:40+05:30"
    }
   },
   {
@@ -4969,7 +4974,7 @@
     "other": 0.01,
     "retail": 0.08,
     "total": 0.05,
-    "asOf": "2026-12-07T17:39:50+05:30",
+    "asOf": "2026-12-07T18:14:40+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -4988,7 +4993,7 @@
    "igId": "2258",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-07T17:38:23+05:30",
+   "igFetchedAt": "2026-12-07T18:14:19+05:30",
    "refund": "2026-12-11",
    "sector": "Civil Construction",
    "anchorShares": 0,
@@ -5010,9 +5015,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-07T17:02:00+05:30",
+   "gmpAsOf": "2026-12-07T17:37:00+05:30",
    "gmpEve": 8.0,
-   "gmpEveAsOf": "2026-12-07T17:02:00+05:30",
+   "gmpEveAsOf": "2026-12-07T17:37:00+05:30",
    "facts": {
     "sector": "Civil Construction",
     "listingAt": "NSE SME",
@@ -5061,7 +5066,7 @@
      "received": 85,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-07T17:39:50+05:30"
+    "asOf": "2026-12-07T18:14:40+05:30"
    }
   },
   {
@@ -5167,7 +5172,7 @@
    "bandLow": 101.0,
    "bandHigh": 106.0,
    "lotSize": 1200,
-   "issueSizeCr": 52.28,
+   "issueSizeCr": 55.08,
    "freshCr": 52.28,
    "ofsCr": null,
    "gmp": 0.0,
@@ -19569,26 +19574,21 @@
  ],
  "flows": {
   "latest": {
-   "date": "2026-12-04",
-   "fiiNetCr": -456.31,
-   "diiNetCr": 743.19,
+   "date": "2026-12-07",
+   "fiiNetCr": 683.64,
+   "diiNetCr": 3344.6,
    "previousDay": {
-    "date": "2026-12-03",
-    "fiiNetCr": -1096.08,
-    "diiNetCr": 18.03
+    "date": "2026-12-04",
+    "fiiNetCr": -456.31,
+    "diiNetCr": 743.19
    },
    "source": "NSE provisional",
-   "fiiBuyCr": 12452.48,
-   "fiiSellCr": 12908.79,
-   "diiBuyCr": 16147.01,
-   "diiSellCr": 15403.82
+   "fiiBuyCr": 12305.21,
+   "fiiSellCr": 11621.57,
+   "diiBuyCr": 16205.41,
+   "diiSellCr": 12860.81
   },
   "history": [
-   [
-    "2026-10-06",
-    -2961.3,
-    5088.92
-   ],
    [
     "2026-10-07",
     -6121.37,
@@ -19783,6 +19783,11 @@
     "2026-12-04",
     -456.31,
     743.19
+   ],
+   [
+    "2026-12-07",
+    683.64,
+    3344.6
    ]
   ],
   "monthly": [
@@ -19860,18 +19865,18 @@
     },
     {
      "m": "2026-12",
-     "fii": -1552.39,
-     "dii": 761.22,
-     "n": 2,
-     "fiiUp": 0,
-     "diiUp": 2,
+     "fii": -868.75,
+     "dii": 4105.82,
+     "n": 3,
+     "fiiUp": 1,
+     "diiUp": 3,
      "from": "2026-12-03",
-     "to": "2026-12-04"
+     "to": "2026-12-07"
     }
    ],
    "nsdl": {
-    "asOf": "2026-12-04",
-    "checkedAt": "2026-12-07T09:53:00+00:00",
+    "asOf": "2026-12-07",
+    "checkedAt": "2026-12-07T12:45:56+00:00",
     "years": [
      [
       "2015-16",
@@ -19919,7 +19924,7 @@
      ],
      [
       "2026-27",
-      5197.0
+      5103.0
      ]
     ],
     "since": "1992-93",
@@ -19971,14 +19976,14 @@
      ],
      [
       "2026-12",
-      12733.0
+      12638.0
      ]
     ],
-    "ytd": -125923.0,
+    "ytd": -126018.0,
     "primary": {
      "month": "2026-12",
-     "net": 393.53,
-     "days": 4,
+     "net": 395.99,
+     "days": 5,
      "top": {
       "date": "2026-12-01",
       "net": 272.18
@@ -20004,11 +20009,16 @@
       "2026-12-04",
       448.17,
       -0.68
+     ],
+     [
+      "2026-12-07",
+      -96.66,
+      2.46
      ]
     ]
    },
    "facts": [
-    "Financial year 2026-27 so far: +₹5,197 Cr"
+    "Financial year 2026-27 so far: +₹5,103 Cr"
    ]
   }
  },
@@ -38632,6 +38642,16 @@
  ],
  "news": [
   {
+   "title": "Tata Sons IPO likely to include fresh issue, stake sales by group firms",
+   "url": "https://www.business-standard.com/markets/ipo/tata-sons-ipo-likely-to-include-fresh-issue-stake-sales-by-group-firms-126120700944_1.html",
+   "date": "2026-12-07T17:46:56+05:30"
+  },
+  {
+   "title": "Tata Sons said to seek stake sale by group firms in IPO plan",
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms",
+   "date": "2026-12-07T17:37:28+05:30"
+  },
+  {
    "title": "IPO lock-in expiry: 119 firms to see $94 bn shares open for trade by March",
    "url": "https://www.business-standard.com/markets/news/ipo-lock-in-expiry-119-firms-to-see-94-bn-shares-open-for-trade-by-march-126120700555_1.html",
    "date": "2026-12-07T14:25:55+05:30"
@@ -38659,7 +38679,7 @@
   {
    "title": "Oyo parent Prism to launch ₹3,350 crore IPO on December 11, shows filing",
    "url": "https://www.business-standard.com/markets/ipo/oyo-parent-prism-to-launch-3-350-crore-ipo-on-december-11-shows-filing-126120700062_1.html",
-   "date": "2026-12-07T08:57:18+05:30"
+   "date": "2026-12-07T08:57:20+05:30"
   },
   {
    "title": "Indian appliance maker Atomberg to launch IPO on December 11, cuts issue size",
@@ -38745,16 +38765,6 @@
    "title": "Travelstack Tech IPO opens today; SBI Sec assigns 'Neutral' rating",
    "url": "https://www.business-standard.com/markets/news/travelstack-tech-ipo-opens-today-sbi-sec-assigns-neutral-rating-126120400117_1.html",
    "date": "2026-12-04T09:12:45+05:30"
-  },
-  {
-   "title": "TMC Transformers IPO: Experts say 'subscribe' to ₹550-cr offer; here's why",
-   "url": "https://www.business-standard.com/markets/news/tmc-transformers-ipo-experts-rate-subscribe-to-550-cr-offer-here-s-why-126120400104_1.html",
-   "date": "2026-12-04T09:06:54+05:30"
-  },
-  {
-   "title": "KKR-backed InCred Holdings IPO to open on Dec 9; fresh issue cut to ₹750 cr",
-   "url": "https://www.business-standard.com/markets/ipo/kkr-backed-incred-holdings-ipo-to-open-on-dec-9-fresh-issue-cut-to-750-cr-126120300365_1.html",
-   "date": "2026-12-04T08:06:16+05:30"
   }
  ],
  "priceHistory": {
@@ -95366,76 +95376,73 @@
   ]
  },
  "integrity": {
-  "asOf": "2026-12-07T17:39:50+05:30",
+  "asOf": "2026-12-07T18:15:58+05:30",
   "checks": [
+   {
+    "area": "calendar",
+    "method": "investorgain:ok",
+    "status": "ok",
+    "asOf": "2026-12-07T18:14:18+05:30",
+    "elapsed": 4.67,
+    "calls": 5,
+    "note": "investorgain list=25 carried=0 +nse=12 +bse=10 exchange-only=0: 16 mainboard, 9 sme; 10 open, 11 upcoming",
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
+   },
    {
     "area": "gmp",
     "method": "investorgain:ok, ipowatch:blocked",
     "status": "ok",
-    "asOf": "7-Dec 17:37",
-    "elapsed": 0.67,
+    "asOf": "7-Dec 18:02",
+    "elapsed": 0.77,
     "calls": 2,
     "note": "gmp: 18 board rows patched via investorgain; 21 active, 14 of them matched",
-    "lastOk": "2026-12-07T17:39:50+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30"
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "details",
     "method": "investorgain:ok",
     "status": "ok",
-    "asOf": "2026-12-07T17:38:23+05:30",
-    "elapsed": 8.78,
+    "asOf": "2026-12-07T18:14:19+05:30",
+    "elapsed": 9.09,
     "calls": 10,
     "note": "10 records fetched for 25 identified listings (0 without an id); 0 anchor books updated, 120 on file",
-    "lastOk": "2026-12-07T17:39:50+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30"
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "subscription",
     "method": "narada+nse:ok",
     "status": "ok",
-    "asOf": "2026-12-07T17:39:50+05:30",
-    "elapsed": 77.63,
-    "calls": 16,
+    "asOf": "2026-12-07T18:14:40+05:30",
+    "elapsed": 11.79,
+    "calls": 15,
     "note": "10/10 rows patched via narada, nse",
-    "lastOk": "2026-12-07T17:39:50+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30"
-   },
-   {
-    "area": "calendar",
-    "method": "investorgain:ok",
-    "status": "ok",
-    "asOf": "2026-12-07T15:21:08+05:30",
-    "elapsed": 5.18,
-    "calls": 5,
-    "note": "investorgain list=25 carried=0 +nse=11 +bse=10 exchange-only=0: 16 mainboard, 9 sme; 10 open, 11 upcoming",
-    "lastOk": "2026-12-07T15:23:03+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "listings",
     "method": "yahoo:ok",
     "status": "ok",
     "asOf": "2026-12-07",
-    "elapsed": 11.33,
+    "elapsed": 12.43,
     "calls": 0,
-    "note": "3 names priced, 0 moved to recent, 3 history points",
-    "lastOk": "2026-12-07T15:23:03+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30",
-    "carried": true
+    "note": "3 names priced, 0 moved to recent, 0 history points",
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "history",
     "method": "investorgain-566:ok, investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-07",
-    "elapsed": 2.57,
+    "elapsed": 2.75,
     "calls": 2,
     "note": "1418 listings since 2022 (1002 SME); fetched 2026: 315; QIB on file for 117 of 416 mainboard issues; shareholder-quota books frozen for 1",
-    "lastOk": "2026-12-07T15:23:03+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "tape",
@@ -95445,9 +95452,8 @@
     "elapsed": 0.01,
     "calls": 0,
     "note": "219 listings with an NSE symbol; 0 NSE file(s) read, 0 closes added; 185 trading days on file, 0 still to fill · 96 BSE-only listings; 0 BSE file(s) read, 0 closes added, 185 days on file",
-    "lastOk": "2026-12-07T15:23:03+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "anchorbook",
@@ -95457,129 +95463,118 @@
     "elapsed": 0.0,
     "calls": 0,
     "note": "0 anchor books read (0 without an anchor table, 0 failed); 927 on file, 589 partial (feed gave only the first names); 0 of 1418 listings still to fetch",
-    "lastOk": "2026-12-07T15:23:03+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "evidence",
     "method": "computed:ok",
     "status": "ok",
     "asOf": "2026-12-07",
-    "elapsed": 0.22,
+    "elapsed": 0.29,
     "calls": 0,
     "note": "track records: 927 of 927 anchor books have an outcome; 916 of 1510 investors with 2+; 1418 listings; windows: mainboard 127, SME 233; 4 warnings",
-    "lastOk": "2026-12-07T15:23:03+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "players",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-07",
-    "elapsed": 29.74,
+    "elapsed": 26.8,
     "calls": 55,
     "note": "54 of 2839 anchor investors read (0 failed); names found for 6 of 25 unlisted issues",
-    "lastOk": "2026-12-07T15:23:03+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "parents",
     "method": "yahoo:ok",
     "status": "ok",
     "asOf": "2026-12-07",
-    "elapsed": 11.11,
+    "elapsed": 11.02,
     "calls": 0,
     "note": "5/5 parent prices; 31/35 investor stocks priced",
-    "lastOk": "2026-12-07T15:23:03+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "filings",
     "method": "bse_ann:ok, sebi:ok, nse_ann:ok",
     "status": "ok",
     "asOf": "2026-12-07",
-    "elapsed": 4.92,
+    "elapsed": 6.18,
     "calls": 7,
-    "note": "bse_ann: feed of 6993 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (50 rows), 0 stage changes; discover: 1277 announcements scanned, 1 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 41 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 13 leads held; 18 rows patched, 15 kept previous stage",
-    "lastOk": "2026-12-07T15:23:03+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30",
-    "carried": true
+    "note": "bse_ann: feed of 8775 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (50 rows), 0 stage changes; discover: 1438 announcements scanned, 1 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 41 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 13 leads held; 18 rows patched, 15 kept previous stage",
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "planner",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-07",
-    "elapsed": 2.06,
+    "elapsed": 2.52,
     "calls": 4,
     "note": "243 events 2026-11-30..2027-01-21, 25 issues with terms, 3 from the report only",
-    "lastOk": "2026-12-07T15:23:03+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "offers",
     "method": "bse:ok",
     "status": "ok",
     "asOf": "2026-12-07",
-    "elapsed": 3.33,
+    "elapsed": 4.75,
     "calls": 3,
-    "note": "bse rows=22: 14 rights, 16 buybacks, 1 ofs, 2 ncd; 21 refreshed, 1 new, 0 closed windows dropped",
-    "lastOk": "2026-12-07T15:23:03+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30",
-    "carried": true
+    "note": "bse rows=22: 14 rights, 16 buybacks, 1 ofs, 2 ncd; 22 refreshed, 0 new, 0 closed windows dropped",
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "flows",
     "method": "nse:ok",
     "status": "ok",
-    "asOf": "2026-12-04",
-    "elapsed": 6.71,
+    "asOf": "2026-12-07",
+    "elapsed": 7.91,
     "calls": 4,
-    "note": "2026-12-04 already in history; nsdl to 2026-12-04: 12 months, 12 years; FII -456 / DII +743 Cr",
-    "lastOk": "2026-12-07T15:23:03+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30",
-    "carried": true
+    "note": "appended 2026-12-07; nsdl to 2026-12-07: 12 months, 12 years; FII +684 / DII +3,345 Cr",
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "deals",
     "method": "nsearchives:ok",
     "status": "ok",
     "asOf": "2026-12-04",
-    "elapsed": 1.9,
+    "elapsed": 1.69,
     "calls": 4,
     "note": "bulk.csv: 179 deals; block.csv: 2 deals; 0 tracked-investor deals of 181; 13 patterns; BSE bulk: 74 deals, 12 in this year's listings; BSE block: 2 deals, 0 in this year's listings; listing deals: 37 of today's 181 deals are in this year's listings (11 stocks); 1544 kept over 60 days; 218 of 315 listings have an NSE symbol; 243 with a BSE code",
-    "lastOk": "2026-12-07T15:23:03+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "news",
     "method": "rss:ok",
     "status": "ok",
-    "asOf": "2026-12-07T14:25:55+05:30",
-    "elapsed": 0.66,
+    "asOf": "2026-12-07T17:46:56+05:30",
+    "elapsed": 0.45,
     "calls": 3,
-    "note": "business-standard: 8/35 primary-market items; economic-times: 5/50 primary-market items; moneycontrol-ipo: 0/4 primary-market items; 13 fresh, 25 kept",
-    "lastOk": "2026-12-07T15:23:03+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30",
-    "carried": true
+    "note": "business-standard: 8/35 primary-market items; economic-times: 4/50 primary-market items; moneycontrol-ipo: 0/4 primary-market items; 12 fresh, 25 kept",
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "logos",
-    "method": "chittorgarh.net:ok",
+    "method": "none:ok",
     "status": "ok",
     "asOf": "2026-12-07",
-    "elapsed": 0.76,
-    "calls": 3,
-    "note": "3 logos made, 0 missing, 0 errors; 0 left; 100 on file",
-    "lastOk": "2026-12-07T15:23:03+05:30",
-    "dueBy": "2026-12-07T18:58:00+05:30",
-    "carried": true
+    "elapsed": 0.0,
+    "calls": 0,
+    "note": "100 logos on file; none to fetch",
+    "lastOk": "2026-12-07T18:15:58+05:30",
+    "dueBy": "2026-12-08T07:28:00+05:30"
    },
    {
     "area": "research layer",
@@ -95591,7 +95586,7 @@
     "area": "run",
     "method": "collector",
     "status": "ok",
-    "note": "87s, 28 calls, 3/3 modules ok"
+    "note": "105s, 114 calls, 18/18 modules ok"
    }
   ],
   "discrepancies": [
@@ -97123,12 +97118,12 @@
   "prices": {
    "IEX": {
     "symbol": "IEX",
-    "value": 109.44,
+    "value": 109.33,
     "asOf": "2026-12-07"
    },
    "NLC India": {
     "symbol": "NLCINDIA",
-    "value": 227.85,
+    "value": 227.57,
     "asOf": "2026-12-07"
    },
    "Coal India": {
@@ -97138,12 +97133,12 @@
    },
    "Amber Enterprises": {
     "symbol": "AMBER",
-    "value": 6834.5,
+    "value": 6834.0,
     "asOf": "2026-12-07"
    },
    "SJVN": {
     "symbol": "SJVN",
-    "value": 54.42,
+    "value": 54.4,
     "asOf": "2026-12-07"
    },
    "Tata Motors": {
@@ -97153,52 +97148,52 @@
    },
    "Reliance Industries": {
     "symbol": "RELIANCE",
-    "value": 1332.5,
+    "value": 1339.0,
     "asOf": "2026-12-07"
    },
    "LIC": {
     "symbol": "LICI",
-    "value": 407.0,
+    "value": 408.9,
     "asOf": "2026-12-07"
    },
    "NHPC": {
     "symbol": "NHPC",
-    "value": 78.44,
+    "value": 78.99,
     "asOf": "2026-12-07"
    },
    "ONGC": {
     "symbol": "ONGC",
-    "value": 225.48,
+    "value": 225.98,
     "asOf": "2026-12-07"
    },
    "HDFC Bank": {
     "symbol": "HDFCBANK",
-    "value": 866.95,
+    "value": 869.0,
     "asOf": "2026-12-07"
    },
    "Kotak Mahindra Bank": {
     "symbol": "KOTAKBANK",
-    "value": 520.65,
+    "value": 522.4,
     "asOf": "2026-12-07"
    },
    "Axis Bank": {
     "symbol": "AXISBANK",
-    "value": 1444.4,
+    "value": 1454.0,
     "asOf": "2026-12-07"
    },
    "Bajaj Finserv": {
     "symbol": "BAJAJFINSV",
-    "value": 1785.2,
+    "value": 1799.2,
     "asOf": "2026-12-07"
    },
    "Info Edge": {
     "symbol": "NAUKRI",
-    "value": 1225.0,
+    "value": 1232.0,
     "asOf": "2026-12-07"
    },
    "Bajaj Hindusthan Sugar": {
     "symbol": "BAJAJHIND",
-    "value": 18.44,
+    "value": 18.47,
     "asOf": "2026-12-07"
    },
    "Gretex Corporate Services": {
@@ -97208,17 +97203,17 @@
    },
    "Gaudium IVF and Women Health": {
     "symbol": "GAUDIUMIVF",
-    "value": 97.9,
+    "value": 97.78,
     "asOf": "2026-12-07"
    },
    "Symbiotec Pharmalab": {
     "symbol": "SYMBIOTEC",
-    "value": 1542.2,
+    "value": 1530.4,
     "asOf": "2026-12-07"
    },
    "Tempsens Instruments": {
     "symbol": "TEMPSENS",
-    "value": 523.4,
+    "value": 523.1,
     "asOf": "2026-12-07"
    },
    "Milky Mist Dairy Food": {
@@ -97228,27 +97223,27 @@
    },
    "Shiprocket": {
     "symbol": "SHIPROCKET",
-    "value": 121.11,
+    "value": 121.09,
     "asOf": "2026-12-07"
    },
    "ESDS Software Solution": {
     "symbol": "ESDS",
-    "value": 1080.0,
+    "value": 1079.7,
     "asOf": "2026-12-07"
    },
    "Dhoot Transmission": {
     "symbol": "DHOOTTRANS",
-    "value": 1660.0,
+    "value": 1670.2,
     "asOf": "2026-12-07"
    },
    "Molbio Diagnostics": {
     "symbol": "MOLBIO",
-    "value": 1413.4,
+    "value": 1419.6,
     "asOf": "2026-12-07"
    },
    "Lumino Industries": {
     "symbol": "LUMINO",
-    "value": 88.95,
+    "value": 89.07,
     "asOf": "2026-12-07"
    },
    "SBI Funds Management": {
@@ -97258,22 +97253,22 @@
    },
    "Caliber Mining and Logistics": {
     "symbol": "CMLL",
-    "value": 552.6,
+    "value": 553.75,
     "asOf": "2026-12-07"
    },
    "Indo-MIM": {
     "symbol": "INDOMIM",
-    "value": 1432.5,
+    "value": 1432.0,
     "asOf": "2026-12-07"
    },
    "Behari Lal Engineering": {
     "symbol": "BLEL",
-    "value": 399.05,
+    "value": 399.45,
     "asOf": "2026-12-07"
    },
    "Purple Style Labs (upcoming, not yet listed)": {
     "symbol": "PERNIASPOP",
-    "value": 523.05,
+    "value": 520.75,
     "asOf": "2026-12-07"
    },
    "Ashutosh Fibre (upcoming)": {
@@ -97283,7 +97278,7 @@
    },
    "Sahajanand Medical Technologies (upcoming)": {
     "symbol": "SMT",
-    "value": 529.8,
+    "value": 529.3,
     "asOf": "2026-12-07"
    },
    "Indo SMC": {
@@ -132679,7 +132674,7 @@
    "metrics": [],
    "parent": "Reliance Industries",
    "parentPrice": {
-    "value": 1332.5,
+    "value": 1339.0,
     "asOf": "2026-12-07"
    },
    "parentTicker": "RELIANCE",
@@ -132732,7 +132727,7 @@
    "metrics": [],
    "parent": "Edelweiss Financial Services",
    "parentPrice": {
-    "value": 118.29,
+    "value": 118.49,
     "asOf": "2026-12-07"
    },
    "parentTicker": "EDELWEISS",
@@ -133016,7 +133011,7 @@
    "metrics": [],
    "parent": "Hero MotoCorp",
    "parentPrice": {
-    "value": 5421.5,
+    "value": 5415.0,
     "asOf": "2026-12-07"
    },
    "parentTicker": "HEROMOTOCO",
@@ -135417,7 +135412,7 @@
   },
   "2029": {
    "name": "Integris Medtech",
-   "fetchedAt": "2026-12-07T17:38:23+05:30",
+   "fetchedAt": "2026-12-07T18:14:19+05:30",
    "about": [
     "Integris Medtech Limited is an India-based diversified medical technology company with an international presence, specialising in medical devices, healthcare products, and laboratory solutions. Its operations cover the development, manufacturing, marketing, distribution, and sale of a wide range of products across three key segments: cardiovascular devices, clinical diagnostics, and scientific laboratory solutions. The company has manufacturing facilities in India, Germany, and the Netherlands, with a distribution network extending to more than 65 countries across India, Europe, and Southeast Asia. It caters to a large customer base comprising over 9,500 laboratories and approximately 2,000 hospitals and catheterisation laboratories (cath labs). Its product portfolio includes more than 22,000 stock-keeping units (SKUs) across over 200 brands in the laboratory and cardiovascular segments. Integris Medtech conducts its business through the following two principal divisions: Cardiovascular Devices: This division offers a range of interventional cardiology and vascular products, including drug-eluting stents, drug-coated balloons, advanced coronary intervention devices, and vascular access solutions. Laboratory Solutions: This segment provides equipment, reagents, and consumables for clinical, research, and industrial laboratories. It also offers technical support services, including equipment installation, servicing, maintenance, and calibration under its BioCal™ brand. In Asia, the company serves healthcare institutions and laboratory customers across India, Singapore, Thailand, Malaysia, and the Philippines, catering to both government and private-sector organisations. Its European business is primarily focused on cardiovascular medical devices, marketed through proprietary brands such as Chrome and Protégé. Beyond Europe and Asia, the company has an established presence in several other international markets, including the Middle East, Africa, and Latin America. As of June 30, 2025, Integris Medtech had a workforce of 1,879 employees, comprising sales professionals, service engineers, and application specialists. The company has also contributed to clinical research, supporting more than 15,000 patients through over 100 clinical trial sites worldwide, highlighting its focus on medical innovation, clinical validation, and the advancement of healthcare technology."
    ],
@@ -135651,9 +135646,9 @@
    "gmpHistory": [
     {
      "date": "2026-12-07",
-     "gmp": 10.0,
-     "est": 483.0,
-     "pct": 2.11,
+     "gmp": 7.0,
+     "est": 480.0,
+     "pct": 1.48,
      "kostakSauda": "200/2800"
     },
     {
@@ -136714,7 +136709,7 @@
   },
   "2384": {
    "name": "Vishwas Refoils & Consumer",
-   "fetchedAt": "2026-12-07T17:38:23+05:30",
+   "fetchedAt": "2026-12-07T18:14:19+05:30",
    "about": [
     "Vishwas Refoils & Consumer Limited is engaged in the processing, refining, manufacturing and packaging of edible oils. Its product portfolio comprises a variety of refined oils, including palmolein, sunflower, groundnut, cottonseed, corn, castor, soybean and rice bran oil, as well as filtered and mild mustard oil. The company markets its products under its proprietary “Vishwas” brand, offering different packaging options such as pouches, bottles, jars and tins. In addition to retail packs, it supplies edible oils in bulk to food processing companies and other commercial customers. Its products cater to both household consumers and institutional buyers, including bakeries, snack manufacturers, hotels, restaurants and catering businesses. The company's distribution model primarily relies on wholesalers and direct supplies to food processing units. It has established business relationships with wholesalers and retailers through consistent engagement, product quality and customer-focused services. Apart from manufacturing and selling its own products, the company also undertakes edible oil trading based on prevailing market conditions. Vishwas Refoils & Consumer Limited follows established food safety and quality management practices and holds certifications such as ISO 22000:2018, ISO 9001:2015 and MSME ZED Gold Certification. As of March 31, 2026, the company employed 15 permanent employees. Company Strengths Integrated supply chain and distribution capabilities: The company has developed an operating network encompassing edible oil procurement, processing, packaging and distribution. Established presence in Gujarat: It has built a market presence in Gujarat, with a particular focus on the Saurashtra region and Ahmedabad. Wide-ranging customer base: The company serves diverse customers, including wholesalers, food processing units, bakeries and snack manufacturing businesses. Flexible product and packaging portfolio: Its range of edible oils is available in multiple packaging formats and quantities, including bulk supplies, catering to different consumer and commercial requirements. Recognised proprietary brand: Marketing products under the “Vishwas” brand enables the company to develop brand awareness and strengthen its position in its target markets."
    ],
@@ -137020,7 +137015,7 @@
      "retailBidCr": 21.89
     },
     {
-     "asOf": "2026-12-07T17:11:00+05:30",
+     "asOf": "2026-12-07T17:41:00+05:30",
      "qib": 3.57,
      "nii": 18.96,
      "bnii": 22.96,
@@ -137039,7 +137034,7 @@
   },
   "2365": {
    "name": "Encube Ethicals",
-   "fetchedAt": "2026-12-07T17:38:23+05:30",
+   "fetchedAt": "2026-12-07T18:14:19+05:30",
    "about": [
     "Encube Ethicals Limited is a pharmaceutical formulations company specialising in topical and transdermal products. Its business operates across three segments: Global Generics, Global CDMO and India Branded Formulations. Its products include creams, lotions, gels, sprays, transdermal patches and hormone products, with generic medicines primarily targeting the US market. The Company operates two manufacturing facilities in Goa and Indore, with a combined installed capacity of 21,384 metric tonnes and approvals from 11 regulatory authorities, including USFDA and EU GMP. It also has an advanced research centre in Mumbai. Its CDMO business serves over 160 pharmaceutical companies across 50 countries, while its India business has a distribution network of over 2,500 distributors and 500,000 retailers. It had commercialised 54 ANDAs as of September 30, 2026. Competitive Strengths Integrated R&D and manufacturing capabilities. Strong presence in the US topical generics market. International regulatory approvals and quality standards. Established brands and pan-India distribution network. Long-standing global pharmaceutical customer relationships. Expertise in complex topical and transdermal formulations. Diversified business across Generics, CDMO and branded formulations."
    ],
@@ -137407,7 +137402,7 @@
      "retailBidCr": 1406.11
     },
     {
-     "asOf": "2026-12-07T17:11:00+05:30",
+     "asOf": "2026-12-07T17:41:00+05:30",
      "qib": 237.95,
      "nii": 66.13,
      "bnii": 77.62,
@@ -137427,7 +137422,7 @@
   },
   "2332": {
    "name": "Tmc Transformers (India)",
-   "fetchedAt": "2026-12-07T17:38:23+05:30",
+   "fetchedAt": "2026-12-07T18:14:19+05:30",
    "about": [
     "TMC Transformers (India) Limited is an Indian manufacturer specializing in the design, production and supply of power and distribution transformers across various voltage ranges. Its product portfolio includes oil-filled transformers with capacities of up to 160 MVA / 220 kV, dry-type transformers up to 20 MVA / 36 kV, and compact substations up to 3 MVA / 36 kV. These products serve a diverse customer base across sectors such as railways, renewable energy, metro rail, power utilities, industrial applications and electricity distribution. The company follows an integrated, engineering-oriented manufacturing approach, with dedicated in-house facilities for product design, engineering, testing and certification. TMC Transformers holds a distinctive position in the Indian market as the only transformer manufacturer certified by RDSO across all transformer categories required for 2×25 kV traction substations. It is also one of only two domestic manufacturers approved to produce 100 MVA / 220 kV Scott-connected traction transformers for Indian Railways. The company has reported robust revenue growth compared with industry peers while maintaining strong gross profit margins. Supported by an experienced management team with extensive knowledge of the transformer industry, TMC Transformers emphasizes technological innovation, product customization and stringent quality standards. Its business strategy focuses on developing specialized transformer solutions for sectors characterized by demanding technical requirements and high entry barriers. As of March 31, 2026, the company employed 192 permanent employees across various functions, including manufacturing, engineering and design, quality control, procurement, sales, finance, administration, legal and senior management. Strengths Diversified transformer manufacturing capabilities covering high-capacity and high-voltage product categories. Strong positioning in the railway segment, backed by extensive RDSO certifications and approvals. End-to-end in-house capabilities encompassing design, engineering, manufacturing, testing and certification. Consistent business growth, healthy profitability and a strong order book supporting future"
    ],
@@ -137738,9 +137733,9 @@
    "gmpHistory": [
     {
      "date": "2026-12-07",
-     "gmp": 30.0,
-     "est": 672.0,
-     "pct": 4.67,
+     "gmp": 28.0,
+     "est": 670.0,
+     "pct": 4.36,
      "kostakSauda": "500/7000"
     },
     {
@@ -137820,7 +137815,7 @@
   },
   "1797": {
    "name": "Shreyas Fabtech",
-   "fetchedAt": "2026-12-07T17:38:23+05:30",
+   "fetchedAt": "2026-12-07T18:14:19+05:30",
    "about": [
     "Shreyas Fabtech is engaged in the manufacturing of a wide range of fabricated and precision-engineered components. Its product portfolio includes hot-dip galvanized components, sub-assemblies, aluminium extrusion parts, structural fabrication components, deep-drawn components for pneumatic actuators, and panel mounting brackets. The company also manufactures and supplies various fabricated and pressed components for applications such as telecommunications, diesel engines, diesel engine brackets, weighbridges, and other industrial requirements. Its products serve multiple sectors, including telecommunications, automotive-related applications, and infrastructure. Operating under a B2B business model, the company supplies its products across various states in India and international markets, including the USA. It operates through two manufacturing facilities located in Nashik, Maharashtra. Shreyas Fabtech caters to a diverse customer base comprising domestic and overseas clients. In India, it primarily supplies products to Original Equipment Manufacturers (OEMs) and fabricators. Its export operations mainly include hot-dip galvanized telecom assemblies supplied to customers in the USA and European countries. Strengths In-house Tooling and Fixturing Capabilities: Enables flexible production processes and customization to meet varied customer requirements. Quality Assurance and Certification: Follows established quality standards and holds ISO 9001 certification. Strong Customer Relationships: Benefits from long-standing client associations, repeat business, and relatively high entry barriers. Diversified Industry Presence: Serves multiple industry segments, reducing dependence on any single sector and supporting business stability."
    ],
@@ -138093,7 +138088,7 @@
    ],
    "bidding": [
     {
-     "asOf": "2026-12-07T17:12:00+05:30",
+     "asOf": "2026-12-07T17:42:00+05:30",
      "qib": 3.52,
      "nii": 5.13,
      "bnii": 7.28,
@@ -138112,7 +138107,7 @@
   },
   "2065": {
    "name": "Travelstack Tech",
-   "fetchedAt": "2026-12-07T17:38:23+05:30",
+   "fetchedAt": "2026-12-07T18:14:19+05:30",
    "about": [
     "Travelstack Tech Ltd is a technology-oriented company engaged in developing digital solutions for businesses operating in the travel and tourism sector. It aims to streamline travel-related processes by offering scalable and user-friendly technology platforms that address the evolving needs of the industry. The company's product and service portfolio includes technology solutions for booking management, travel inventory distribution and customer relationship management. These offerings enable travel agencies, tour operators and other travel enterprises to automate business processes, improve operational efficiency and enhance interactions with customers. Travelstack Tech Ltd focuses on innovation, automation and the effective use of data to improve business operations. By adopting modern technology, the company seeks to help travel industry participants respond to changing customer expectations, optimize workflows and provide more convenient and seamless travel services. Competitive Strengths: Established corporate travel platform with a strong focus on hotel-related services, operational efficiency and service quality. Extensive industry knowledge and operational capabilities developed through its background in the hospitality sector. Strong customer relationships and retention supported by integration into clients' day-to-day business operations. Recognized brand presence with established credibility among corporate customers across multiple industries. End-to-end technology platform designed to address the complex travel management requirements of large enterprises."
    ],
@@ -139699,7 +139694,7 @@
   },
   "2237": {
    "name": "Gujarat Victory Forging",
-   "fetchedAt": "2026-12-07T17:38:23+05:30",
+   "fetchedAt": "2026-12-07T18:14:19+05:30",
    "about": [
     "Established in September 1990, Gujarat Victory Forgings Limited is engaged in the production of non-ferrous metal products, with its operations primarily focused on metal scrap processing and recycling. The company converts recycled metal materials into finished products for various industrial applications. Its product range primarily consists of high-purity copper cathodes, containing copper purity levels ranging from 99.96% to 99.99%, along with several value-added copper products. These include copper tubes, pipes, ingots, busbars, rods and specialised master alloys such as copper arsenic, phosphorus, nickel, chromium zirconium and silicon alloys. Its products serve a wide range of end-use sectors, including electricity and power infrastructure, electric mobility, construction, renewable energy and energy storage. Gujarat Victory Forgings Limited operates three manufacturing facilities in Gujarat. Of these, one unit is situated in Panchmahals, while the remaining two facilities are located in Vadodara, providing the company with an established manufacturing presence within the state. As of August 31, 2026, the company had a workforce of 48 permanent employees and did not engage any contractual employees. Competitive Strengths: Established financial performance supported by a consistent record of profitability in a specialised manufacturing segment with significant entry barriers. Diversified business operations across products, customers, suppliers, industries and geographical locations, offering operational flexibility. Established customer relationships and an efficient procurement network for sourcing essential raw materials. Access to renewable energy infrastructure that supports environmentally responsible operations and helps improve manufacturing cost efficiency. Experienced promoters and a management team with relevant industry expertise and operational understanding."
    ],
@@ -139985,7 +139980,7 @@
   },
   "2300": {
    "name": "Cloud Interiors",
-   "fetchedAt": "2026-12-07T17:38:23+05:30",
+   "fetchedAt": "2026-12-07T18:14:19+05:30",
    "about": [
     "Cloud Interiors Limited is engaged in providing end-to-end interior fit-out solutions for corporate and commercial spaces, including offices, hospitals, laboratories, retail outlets and lounges. Its services include interior works, HVAC, electrical installations, furniture, joinery and finishing. The company also operates an in-house manufacturing facility for customized furniture and upholstery, helping ensure quality and timely project execution. As of February 28, 2026, it had completed 50+ projects, with 12 ongoing projects worth ₹42.27 crore. Key Strengths: Expertise in corporate and commercial interior fit-outs. End-to-end project execution capabilities. In-house furniture and upholstery manufacturing. Track record of 50+ completed projects. Healthy order book with 12 ongoing projects. ISO 9001:2015 certified quality management system. Experienced promoters and management team."
    ],
@@ -140231,7 +140226,7 @@
   },
   "2258": {
    "name": "Yogiraj Powertech",
-   "fetchedAt": "2026-12-07T17:38:23+05:30",
+   "fetchedAt": "2026-12-07T18:14:19+05:30",
    "about": [
     "Yogiraj Powertech Limited operates in the engineering and power infrastructure industry, offering products and services that support electrical transmission and distribution networks. The company is involved in supplying equipment and executing infrastructure-related works required for the development and maintenance of power systems. Its business activities include the manufacture and supply of electrical products such as conductors, transmission line accessories, hardware fittings and other components used in power infrastructure projects. The company serves a diverse clientele, including government departments, public sector utilities, electricity distribution companies and infrastructure project developers. Yogiraj Powertech Limited participates in different segments of the power infrastructure sector, contributing to the development, installation and upkeep of electrical networks. Its operations are focused on delivering engineering solutions and products in accordance with applicable technical specifications, quality requirements and project standards. Services Offered: Engineering, Procurement and Construction (EPC) and project commissioning activities. Execution of internal and external electrical installation works. Cable laying, networking and associated electrical infrastructure works. Installation and execution of power transmission and distribution line projects. Operation and Maintenance (O&M) services for electrical infrastructure. Competitive Strengths: Track record of undertaking infrastructure projects for government and public sector organisations. Capability to handle EPC assignments involving multiple engineering and electrical disciplines. Established network of suppliers, contractors and execution partners supporting project delivery. Experience in participating in tender-driven projects and managing competitive bidding requirements. Business presence in essential power and electrical infrastructure segments. Ability to provide ongoing operation and maintenance services in addition to project execution activities."
    ],
@@ -140469,15 +140464,15 @@
    ],
    "bidding": [
     {
-     "asOf": "2026-12-07T17:11:00+05:30",
+     "asOf": "2026-12-07T17:41:00+05:30",
      "qib": 0.0,
      "nii": 0.01,
      "bnii": 0.0,
      "snii": 0.0,
      "retail": 0.09,
      "total": 0.05,
-     "bidCr": 2.28,
-     "retailBidCr": 2.15
+     "bidCr": 2.31,
+     "retailBidCr": 2.18
     }
    ],
    "company": {
@@ -140488,7 +140483,7 @@
   },
   "2386": {
    "name": "Shree Balajee Tapes & Packaging",
-   "fetchedAt": "2026-12-07T17:38:23+05:30",
+   "fetchedAt": "2026-12-07T18:14:19+05:30",
    "about": [
     "Shree Balajee Tapes and Packaging Limited is engaged in manufacturing and supplying BOPP tapes, paper tubes, paper cores, paper cones, HM-HDPE bags, sleeves, box strapping products and other packaging materials. Its products cater to industries such as FMCG, textiles, pharmaceuticals, printing, manufacturing and packaging, with customised solutions based on customer requirements. The Company primarily serves North-Eastern India and is expanding its domestic and international presence, including exports to Bhutan. Its manufacturing operations follow an ISO 9001:2015 certified quality management system. Key Strengths: Diversified Product Portfolio | Integrated Manufacturing Operations | ISO 9001:2015 Certified Quality System | Growing Domestic and International Presence"
    ],
@@ -140721,15 +140716,15 @@
      "retailBidCr": 3.04
     },
     {
-     "asOf": "2026-12-07T17:11:00+05:30",
+     "asOf": "2026-12-07T17:41:00+05:30",
      "qib": 0.0,
      "nii": 0.06,
      "bnii": 0.0,
      "snii": 0.0,
-     "retail": 0.7,
-     "total": 0.38,
-     "bidCr": 6.03,
-     "retailBidCr": 5.53
+     "retail": 0.71,
+     "total": 0.39,
+     "bidCr": 6.09,
+     "retailBidCr": 5.58
     }
    ],
    "company": {
@@ -143318,7 +143313,7 @@
   ]
  },
  "tape": {
-  "asOf": "2026-12-07T15:22:01+05:30",
+  "asOf": "2026-12-07T18:14:56+05:30",
   "dates": [
    "2026-03-05",
    "2026-03-06",
