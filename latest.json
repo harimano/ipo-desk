@@ -1,6 +1,6 @@
 {
  "meta": {
-  "asOf": "2026-12-11T22:00:30+05:30",
+  "asOf": "2026-12-12T02:13:07+05:30",
   "awaitingData": [
    "ILJIN Electronics",
    "SJVN Green Energy",
@@ -18,7 +18,7 @@
    "Bajaj Energy",
    "Gretex Share Broking"
   ],
-  "label": "11 Dec 2026, 22:00 IST",
+  "label": "12 Dec 2026, 02:13 IST",
   "marketNotes": [
    "9 Sep refresh: Trendlyne MCP attached (7 calls — 8 parent prices at the 8 Sep close, SAST logs for RELIANCE, COALINDIA, EDELWEISS, HEROMOTOCO). Collector feed still unconfigured. Superinvestor move prices and the quota pipeline are carried from 8 Sep.",
    "Six mainboard issues opened today (ARCIL, LCC Projects, Karamtara, Rentomojo, Manipal Payment, Steamhouse) plus SME Amtech Esters, Vinod Texworld and Infrax Renewable. Pranav Constructions and Apana Logistics close today; Qualiance International closed 8 Sep and lists 11 Sep.",
@@ -39,10 +39,10 @@
   ],
   "quotaSourceNote": "Quota pipeline fully re-verified 7 Sep 2026 (Monday sweep: every approved/DRHP/awaited row, last-10-day search, plus a new-filing search for listed-parent subsidiaries) against dated reports (Business Standard, Business Today, Moneycontrol, ET, Upstox, SEBI/BSE filings); source links on each row.",
   "unresolved": [
+   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics",
    "[gmp] gmp: no grey-market print found for open issue Veritas Finance",
    "[gmp] gmp: no grey-market print found for open issue Oravel Stays",
-   "[details] no InvestorGain record matched (name + opening date): Oravel Stays",
-   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics"
+   "[details] no InvestorGain record matched (name + opening date): Oravel Stays"
   ]
  },
  "expected": [
@@ -1978,7 +1978,7 @@
    "bandLow": 625.0,
    "bandHigh": 657.0,
    "lotSize": 22,
-   "issueSizeCr": 2830.0,
+   "issueSizeCr": 2830.79,
    "freshCr": null,
    "ofsCr": 2830.0,
    "gmp": 213.0,
@@ -2740,8 +2740,8 @@
    "issueSizeCr": 153.24,
    "freshCr": 153.24,
    "ofsCr": null,
-   "gmp": 22.0,
-   "gmpPct": 9.17,
+   "gmp": 24.0,
+   "gmpPct": 10.0,
    "gmpTrend": "up",
    "sub": {
     "qib": 65.14,
@@ -2899,9 +2899,9 @@
    "issueSizeCr": 975.0,
    "freshCr": 800.0,
    "ofsCr": 175.0,
-   "gmp": 1.0,
-   "gmpPct": 0.45,
-   "gmpTrend": "flat",
+   "gmp": 0.5,
+   "gmpPct": 0.23,
+   "gmpTrend": "down",
    "sub": {
     "qib": 2.72,
     "nii": 0.29,
@@ -3190,7 +3190,7 @@
      "received": 145313,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-11T21:56:28+05:30"
+    "asOf": "2026-12-12T02:12:46+05:30"
    }
   },
   {
@@ -3335,7 +3335,7 @@
      "received": 33465,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-11T21:56:29+05:30"
+    "asOf": "2026-12-12T02:12:52+05:30"
    }
   },
   {
@@ -3353,8 +3353,8 @@
    "issueSizeCr": 967.0,
    "freshCr": 680.0,
    "ofsCr": 287.0,
-   "gmp": 84.0,
-   "gmpPct": 19.91,
+   "gmp": 80.0,
+   "gmpPct": 18.96,
    "gmpTrend": "down",
    "sub": {
     "qib": 0.07,
@@ -3367,7 +3367,7 @@
    "shareholderQuota": {
     "flag": false,
     "src": "ig",
-    "at": "2026-12-11"
+    "at": "2026-12-12"
    },
    "listingPrice": null,
    "listingGainPct": null,
@@ -3380,7 +3380,7 @@
    "igId": "1929",
    "bseIpoNo": "8134",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-11T21:55:39+05:30",
+   "igFetchedAt": "2026-12-12T02:12:27+05:30",
    "refund": "2026-12-16",
    "sector": "Industrial Products",
    "anchorShares": 6874405,
@@ -3443,9 +3443,9 @@
      "lots": 68
     }
    },
-   "gmpAsOf": "2026-12-11T21:37:00+05:30",
-   "gmpEve": 84.0,
-   "gmpEveAsOf": "2026-12-11T21:37:00+05:30",
+   "gmpAsOf": "2026-12-11T23:37:00+05:30",
+   "gmpEve": 80.0,
+   "gmpEveAsOf": "2026-12-11T23:37:00+05:30",
    "gmpSrc": "investorgain",
    "gmpWitness": {
     "src": "ipowatch",
@@ -3484,7 +3484,7 @@
      "received": 407553,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-11T21:56:30+05:30"
+    "asOf": "2026-12-12T02:12:58+05:30"
    }
   },
   {
@@ -3504,7 +3504,7 @@
    "ofsCr": 668.39,
    "gmp": 4.0,
    "gmpPct": 2.23,
-   "gmpTrend": "up",
+   "gmpTrend": "flat",
    "sub": {
     "qib": 1.2,
     "nii": 0.05,
@@ -3517,7 +3517,7 @@
    "shareholderQuota": {
     "flag": false,
     "src": "ig",
-    "at": "2026-12-11"
+    "at": "2026-12-12"
    },
    "listingPrice": null,
    "listingGainPct": null,
@@ -3530,7 +3530,7 @@
    "igId": "2319",
    "bseIpoNo": "8135",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-11T21:55:39+05:30",
+   "igFetchedAt": "2026-12-12T02:12:27+05:30",
    "refund": "2026-12-16",
    "sector": "Non Banking Financial Company (NBFC)",
    "anchorShares": 23704912,
@@ -3595,9 +3595,9 @@
      "offered": 246914
     }
    },
-   "gmpAsOf": "2026-12-11T21:37:00+05:30",
+   "gmpAsOf": "2026-12-11T23:37:00+05:30",
    "gmpEve": 4.0,
-   "gmpEveAsOf": "2026-12-11T21:37:00+05:30",
+   "gmpEveAsOf": "2026-12-11T23:37:00+05:30",
    "gmpSrc": "investorgain",
    "gmpWitness": {
     "src": "ipowatch",
@@ -3641,7 +3641,7 @@
      "received": 17307,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-11T21:56:30+05:30"
+    "asOf": "2026-12-12T02:13:04+05:30"
    }
   },
   {
@@ -3659,9 +3659,9 @@
    "issueSizeCr": 1329.57,
    "freshCr": 425.0,
    "ofsCr": 904.57,
-   "gmp": 52.0,
-   "gmpPct": 40.94,
-   "gmpTrend": "up",
+   "gmp": 50.0,
+   "gmpPct": 39.37,
+   "gmpTrend": "down",
    "sub": {
     "qib": 0.66,
     "nii": 2.74,
@@ -3674,7 +3674,7 @@
    "shareholderQuota": {
     "flag": false,
     "src": "ig",
-    "at": "2026-12-11"
+    "at": "2026-12-12"
    },
    "listingPrice": null,
    "listingGainPct": null,
@@ -3687,7 +3687,7 @@
    "igId": "2381",
    "bseIpoNo": "8138",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-11T21:55:39+05:30",
+   "igFetchedAt": "2026-12-12T02:12:27+05:30",
    "refund": "2026-12-17",
    "sector": "Consumer Electronics",
    "anchorShares": 46961517,
@@ -3758,9 +3758,9 @@
      "offered": 338983
     }
    },
-   "gmpAsOf": "2026-12-11T21:37:00+05:30",
-   "gmpEve": 52.0,
-   "gmpEveAsOf": "2026-12-11T21:37:00+05:30",
+   "gmpAsOf": "2026-12-11T23:37:00+05:30",
+   "gmpEve": 50.0,
+   "gmpEveAsOf": "2026-12-11T23:37:00+05:30",
    "apps": {
     "qib": {
      "reserved": 31301913,
@@ -3797,7 +3797,7 @@
      "received": 352434,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-11T21:56:31+05:30"
+    "asOf": "2026-12-12T02:13:05+05:30"
    }
   },
   {
@@ -3875,7 +3875,7 @@
      "received": 79531,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-11T21:56:32+05:30"
+    "asOf": "2026-12-12T02:13:05+05:30"
    },
    "gmpSrc": "ipowatch",
    "gmpWitness": {
@@ -3902,7 +3902,7 @@
    "ofsCr": null,
    "gmp": 0.45,
    "gmpPct": 3.46,
-   "gmpTrend": "up",
+   "gmpTrend": "flat",
    "sub": {
     "qib": 0.51,
     "nii": 0.14,
@@ -3915,7 +3915,7 @@
    "shareholderQuota": {
     "flag": false,
     "src": "ig",
-    "at": "2026-12-11"
+    "at": "2026-12-12"
    },
    "listingPrice": null,
    "listingGainPct": null,
@@ -3930,7 +3930,7 @@
    "bseScripCode": null,
    "gmpSrc": "investorgain",
    "gmpWitness": null,
-   "igFetchedAt": "2026-12-11T21:55:39+05:30",
+   "igFetchedAt": "2026-12-12T02:12:27+05:30",
    "refund": "2026-12-17",
    "sector": "Hotels & Resorts",
    "anchorShares": 1159269231,
@@ -3959,9 +3959,9 @@
      "offered": 833333
     }
    },
-   "gmpAsOf": "2026-12-11T21:37:00+05:30",
+   "gmpAsOf": "2026-12-11T23:32:00+05:30",
    "gmpEve": 0.45,
-   "gmpEveAsOf": "2026-12-11T21:37:00+05:30",
+   "gmpEveAsOf": "2026-12-11T23:32:00+05:30",
    "facts": {
     "sector": "Hotels & Resorts",
     "listingAt": "BSE, NSE",
@@ -4040,7 +4040,7 @@
      "received": 79531,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-11T21:56:32+05:30"
+    "asOf": "2026-12-12T02:13:06+05:30"
    }
   },
   {
@@ -4060,12 +4060,12 @@
    "ofsCr": 169.2,
    "gmp": 10.0,
    "gmpPct": 13.89,
-   "gmpTrend": "up",
+   "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
     "flag": false,
     "src": "ig",
-    "at": "2026-12-11"
+    "at": "2026-12-12"
    },
    "listingPrice": null,
    "listingGainPct": null,
@@ -4078,7 +4078,7 @@
    "igId": "1814",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-11T18:14:20+05:30",
+   "igFetchedAt": "2026-12-12T02:12:27+05:30",
    "refund": "2026-12-22",
    "sector": "Paper & Paper Products",
    "anchorShares": 0,
@@ -4100,9 +4100,9 @@
      "lots": 67
     }
    },
-   "gmpAsOf": "2026-12-11T17:34:00+05:30",
-   "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-11T17:34:00+05:30",
+   "gmpAsOf": "2026-12-11T23:37:00+05:30",
+   "gmpEve": 10.0,
+   "gmpEveAsOf": "2026-12-11T23:37:00+05:30",
    "facts": {
     "sector": "Paper & Paper Products",
     "listingAt": "BSE, NSE",
@@ -4153,12 +4153,12 @@
    "ofsCr": 750.0,
    "gmp": 6.0,
    "gmpPct": 5.45,
-   "gmpTrend": "up",
+   "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
     "flag": false,
     "src": "ig",
-    "at": "2026-12-11"
+    "at": "2026-12-12"
    },
    "listingPrice": null,
    "listingGainPct": null,
@@ -4171,7 +4171,7 @@
    "igId": "2374",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-11T13:08:30+05:30",
+   "igFetchedAt": "2026-12-12T02:12:27+05:30",
    "sector": "Microfinance Institutions",
    "anchorShares": 0,
    "logo": "svatantra-microfin-limited-logo.png",
@@ -4202,9 +4202,9 @@
     ],
     "docs": {
      "drhp": "https://nsearchives.nseindia.com/corporate/Registration_13082026231409_DRHP.pdf",
-     "rhp": "https://www.svatantramicrofin.com/uploads/Red_Herring_Prospectus_RHP_15646a2967.pdf"
+     "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html"
     },
-    "asOf": "2026-12-11T11:24:00+05:30"
+    "asOf": "2026-12-11T14:52:00+05:30"
    },
    "refund": "2026-12-22",
    "apply": {
@@ -4224,9 +4224,9 @@
      "lots": 67
     }
    },
-   "gmpAsOf": "2026-12-11T12:32:00+05:30",
-   "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-11T12:32:00+05:30",
+   "gmpAsOf": "2026-12-11T23:37:00+05:30",
+   "gmpEve": 6.0,
+   "gmpEveAsOf": "2026-12-11T23:37:00+05:30",
    "gmpSrc": "investorgain",
    "gmpWitness": null
   },
@@ -4252,7 +4252,7 @@
    "shareholderQuota": {
     "flag": false,
     "src": "ig",
-    "at": "2026-12-11"
+    "at": "2026-12-12"
    },
    "listingPrice": null,
    "listingGainPct": null,
@@ -4265,7 +4265,7 @@
    "igId": "1913",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-11T18:14:20+05:30",
+   "igFetchedAt": "2026-12-12T02:12:27+05:30",
    "refund": "2026-12-23",
    "sector": "Industrial Products",
    "anchorShares": 0,
@@ -4287,9 +4287,9 @@
      "lots": 68
     }
    },
-   "gmpAsOf": "2026-12-11T17:28:00+05:30",
+   "gmpAsOf": "2026-12-11T23:32:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-11T17:28:00+05:30",
+   "gmpEveAsOf": "2026-12-11T23:32:00+05:30",
    "facts": {
     "sector": "Industrial Products",
     "listingAt": "BSE, NSE",
@@ -4344,7 +4344,7 @@
    "shareholderQuota": {
     "flag": false,
     "src": "ig",
-    "at": "2026-12-11"
+    "at": "2026-12-12"
    },
    "listingPrice": null,
    "listingGainPct": null,
@@ -4357,7 +4357,7 @@
    "igId": "2040",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-11T18:14:20+05:30",
+   "igFetchedAt": "2026-12-12T02:12:27+05:30",
    "refund": "2026-12-24",
    "sector": "Gems, Jewellery And Watches",
    "anchorShares": 0,
@@ -4409,7 +4409,7 @@
    "shareholderQuota": {
     "flag": false,
     "src": "ig",
-    "at": "2026-12-11"
+    "at": "2026-12-12"
    },
    "listingPrice": null,
    "listingGainPct": null,
@@ -4422,7 +4422,7 @@
    "igId": "2390",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-11T18:14:20+05:30",
+   "igFetchedAt": "2026-12-12T02:12:27+05:30",
    "refund": "2026-12-24",
    "sector": "Residential, Commercial Projects",
    "anchorShares": 0,
@@ -4468,7 +4468,7 @@
    "shareholderQuota": {
     "flag": false,
     "src": "ig",
-    "at": "2026-12-11"
+    "at": "2026-12-12"
    },
    "listingPrice": null,
    "listingGainPct": null,
@@ -4481,7 +4481,7 @@
    "igId": "1918",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-11T18:14:20+05:30",
+   "igFetchedAt": "2026-12-12T02:12:27+05:30",
    "sector": "Hotels & Resorts",
    "anchorShares": 0,
    "logo": "hotel-polo-towers-logo.png",
@@ -5119,7 +5119,7 @@
    "bandLow": 85.0,
    "bandHigh": 90.0,
    "lotSize": 1600,
-   "issueSizeCr": 24.48,
+   "issueSizeCr": 25.78,
    "freshCr": 24.48,
    "ofsCr": null,
    "gmp": 2.5,
@@ -5508,7 +5508,7 @@
    "bandLow": 66.0,
    "bandHigh": 70.0,
    "lotSize": 2000,
-   "issueSizeCr": 38.37,
+   "issueSizeCr": 40.4,
    "freshCr": 38.37,
    "ofsCr": null,
    "gmp": 2.0,
@@ -5645,7 +5645,7 @@
    "bandLow": 81.0,
    "bandHigh": 81.0,
    "lotSize": 1600,
-   "issueSizeCr": 50.03,
+   "issueSizeCr": 52.73,
    "freshCr": 50.03,
    "ofsCr": null,
    "gmp": 1.0,
@@ -5903,7 +5903,7 @@
    "bandLow": 101.0,
    "bandHigh": 106.0,
    "lotSize": 1200,
-   "issueSizeCr": 52.28,
+   "issueSizeCr": 55.08,
    "freshCr": 52.28,
    "ofsCr": null,
    "gmp": 0.5,
@@ -5916,7 +5916,7 @@
     "snii": 0.69,
     "retail": 0.84,
     "total": 1.49,
-    "asOf": "2026-12-11T21:56:33+05:30",
+    "asOf": "2026-12-12T02:13:06+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -6022,7 +6022,7 @@
      "received": 1120,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-11T21:56:33+05:30"
+    "asOf": "2026-12-12T02:13:06+05:30"
    },
    "gmpSrc": "investorgain",
    "gmpWitness": {
@@ -6044,7 +6044,7 @@
    "bandLow": null,
    "bandHigh": 81.0,
    "lotSize": 1600,
-   "issueSizeCr": 26.39,
+   "issueSizeCr": 27.8,
    "freshCr": 26.39,
    "ofsCr": null,
    "gmp": 1.0,
@@ -6054,7 +6054,7 @@
     "other": 0.45,
     "retail": 2.54,
     "total": 1.5,
-    "asOf": "2026-12-11T21:56:33+05:30",
+    "asOf": "2026-12-12T02:13:06+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -6144,7 +6144,7 @@
      "received": 1375,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-11T21:56:33+05:30"
+    "asOf": "2026-12-12T02:13:06+05:30"
    },
    "gmpSrc": "investorgain",
    "gmpWitness": {
@@ -6179,13 +6179,13 @@
     "snii": 0.94,
     "retail": 0.02,
     "total": 0.3,
-    "asOf": "2026-12-11T21:56:33+05:30",
+    "asOf": "2026-12-12T02:13:07+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
     "flag": false,
     "src": "ig",
-    "at": "2026-12-11"
+    "at": "2026-12-12"
    },
    "listingPrice": null,
    "listingGainPct": null,
@@ -6198,7 +6198,7 @@
    "igId": "2002",
    "bseIpoNo": "8137",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-11T21:55:39+05:30",
+   "igFetchedAt": "2026-12-12T02:12:27+05:30",
    "refund": "2026-12-17",
    "sector": "Other Food Products",
    "anchorShares": 0,
@@ -6220,9 +6220,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-11T21:37:00+05:30",
+   "gmpAsOf": "2026-12-11T23:37:00+05:30",
    "gmpEve": 20.0,
-   "gmpEveAsOf": "2026-12-11T21:37:00+05:30",
+   "gmpEveAsOf": "2026-12-11T23:37:00+05:30",
    "facts": {
     "sector": "Other Food Products",
     "listingAt": "BSE SME",
@@ -6291,7 +6291,7 @@
      "received": 89,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-11T21:56:33+05:30"
+    "asOf": "2026-12-12T02:13:07+05:30"
    }
   },
   {
@@ -6588,7 +6588,7 @@
    "shareholderQuota": {
     "flag": false,
     "src": "ig",
-    "at": "2026-12-11"
+    "at": "2026-12-12"
    },
    "listingPrice": null,
    "listingGainPct": null,
@@ -6601,7 +6601,7 @@
    "igId": "2404",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-11T18:14:20+05:30",
+   "igFetchedAt": "2026-12-12T02:12:27+05:30",
    "refund": "2026-12-21",
    "sector": "Paper & Paper Products",
    "anchorShares": 0,
@@ -6623,9 +6623,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-11T17:29:00+05:30",
+   "gmpAsOf": "2026-12-11T23:35:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-11T17:29:00+05:30",
+   "gmpEveAsOf": "2026-12-11T23:35:00+05:30",
    "facts": {
     "sector": "Paper & Paper Products",
     "listingAt": "BSE SME",
@@ -99223,8 +99223,41 @@
   ]
  },
  "integrity": {
-  "asOf": "2026-12-11T22:00:30+05:30",
+  "asOf": "2026-12-12T02:13:07+05:30",
   "checks": [
+   {
+    "area": "gmp",
+    "method": "investorgain:ok, ipowatch:ok",
+    "status": "ok",
+    "asOf": "9-Dec 9:37",
+    "elapsed": 1.81,
+    "calls": 2,
+    "note": "gmp: 21 board rows patched via investorgain; 20 active, 10 of them matched; gmp: second site — 9 agree (within 2% of the issue price), 3 differ, 2 quoted by one site only; gmp: 7 GMP-site names not on the board: A J Packaging (₹13, investorgain); Foodlink F&B Holdings (₹1.5, investorgain); Matangi Rubber (₹13, investorgain); Monomark Engineering (₹12.75, investorgain); Shree Siddhivinayak Greentech Industries (₹1, investorgain); Swara Baby Products (₹1.3, investorgain); Watrana Rentals (₹23, investorgain)",
+    "lastOk": "2026-12-12T02:13:07+05:30",
+    "dueBy": "2026-12-12T07:28:00+05:30"
+   },
+   {
+    "area": "details",
+    "method": "investorgain-list:ok, investorgain:ok",
+    "status": "ok",
+    "asOf": "2026-12-12T02:12:27+05:30",
+    "elapsed": 12.12,
+    "calls": 13,
+    "note": "12 records fetched for 32 identified listings (1 without an id); 0 anchor books updated, 125 on file",
+    "lastOk": "2026-12-12T02:13:07+05:30",
+    "dueBy": "2026-12-12T07:28:00+05:30"
+   },
+   {
+    "area": "subscription",
+    "method": "narada+nse:ok",
+    "status": "ok",
+    "asOf": "2026-12-12T02:13:07+05:30",
+    "elapsed": 27.76,
+    "calls": 18,
+    "note": "10/10 rows patched via narada, nse",
+    "lastOk": "2026-12-12T02:13:07+05:30",
+    "dueBy": "2026-12-12T07:28:00+05:30"
+   },
    {
     "area": "calendar",
     "method": "investorgain:ok",
@@ -99234,40 +99267,8 @@
     "calls": 5,
     "note": "investorgain list=26 carried=7 +nse=9 +bse=7 exchange-only=0: 20 mainboard, 13 sme; 10 open, 10 upcoming",
     "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
-   },
-   {
-    "area": "gmp",
-    "method": "investorgain:ok, ipowatch:ok",
-    "status": "ok",
-    "asOf": "9-Dec 9:37",
-    "elapsed": 1.92,
-    "calls": 2,
-    "note": "gmp: 21 board rows patched via investorgain; 20 active, 10 of them matched; gmp: second site — 9 agree (within 2% of the issue price), 3 differ, 2 quoted by one site only; gmp: 7 GMP-site names not on the board: A J Packaging (₹13, investorgain); Foodlink F&B Holdings (₹1.5, investorgain); Matangi Rubber (₹13, investorgain); Monomark Engineering (₹12.75, investorgain); Shree Siddhivinayak Greentech Industries (₹1, investorgain); Swara Baby Products (₹1.3, investorgain); Watrana Rentals (₹23, investorgain)",
-    "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
-   },
-   {
-    "area": "details",
-    "method": "investorgain-list:ok, investorgain:ok",
-    "status": "ok",
-    "asOf": "2026-12-11T21:55:39+05:30",
-    "elapsed": 44.11,
-    "calls": 26,
-    "note": "25 records fetched for 32 identified listings (1 without an id); 3 anchor books updated, 125 on file; 1 left for the next run (cap 25)",
-    "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
-   },
-   {
-    "area": "subscription",
-    "method": "narada+nse:ok",
-    "status": "ok",
-    "asOf": "2026-12-11T21:56:33+05:30",
-    "elapsed": 10.0,
-    "calls": 22,
-    "note": "13/13 rows patched via narada, nse",
-    "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
+    "dueBy": "2026-12-12T07:28:00+05:30",
+    "carried": true
    },
    {
     "area": "listings",
@@ -99278,7 +99279,8 @@
     "calls": 0,
     "note": "11 names priced, 1 moved to recent, 0 history points",
     "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
+    "dueBy": "2026-12-12T07:28:00+05:30",
+    "carried": true
    },
    {
     "area": "history",
@@ -99289,7 +99291,8 @@
     "calls": 2,
     "note": "1428 listings since 2022 (1005 SME); fetched 2026: 325; QIB on file for 124 of 423 mainboard issues; shareholder-quota books frozen for 1",
     "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
+    "dueBy": "2026-12-12T07:28:00+05:30",
+    "carried": true
    },
    {
     "area": "tape",
@@ -99300,7 +99303,8 @@
     "calls": 2,
     "note": "229 listings with an NSE symbol; 1 NSE file(s) read, 171 closes added; 188 trading days on file, 0 still to fill · 96 BSE-only listings; 1 BSE file(s) read, 77 closes added, 188 days on file",
     "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
+    "dueBy": "2026-12-12T07:28:00+05:30",
+    "carried": true
    },
    {
     "area": "anchorbook",
@@ -99311,7 +99315,8 @@
     "calls": 0,
     "note": "0 anchor books read (0 without an anchor table, 0 failed); 936 on file, 589 partial (feed gave only the first names); 0 of 1428 listings still to fetch",
     "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
+    "dueBy": "2026-12-12T07:28:00+05:30",
+    "carried": true
    },
    {
     "area": "evidence",
@@ -99322,7 +99327,8 @@
     "calls": 0,
     "note": "track records: 936 of 936 anchor books have an outcome; 939 of 1539 investors with 2+; 1428 listings; windows: mainboard 131, SME 228; 4 warnings",
     "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
+    "dueBy": "2026-12-12T07:28:00+05:30",
+    "carried": true
    },
    {
     "area": "players",
@@ -99333,7 +99339,8 @@
     "calls": 54,
     "note": "53 of 2838 anchor investors read (0 failed); names found for 4 of 26 unlisted issues",
     "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
+    "dueBy": "2026-12-12T07:28:00+05:30",
+    "carried": true
    },
    {
     "area": "parents",
@@ -99344,7 +99351,8 @@
     "calls": 0,
     "note": "5/5 parent prices; 31/35 investor stocks priced",
     "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
+    "dueBy": "2026-12-12T07:28:00+05:30",
+    "carried": true
    },
    {
     "area": "filings",
@@ -99355,7 +99363,8 @@
     "calls": 7,
     "note": "bse_ann: feed of 10841 announcements today, 4/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: 2381 announcements scanned, 1 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 41 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 14 leads held; 18 rows patched, 15 kept previous stage",
     "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
+    "dueBy": "2026-12-12T07:28:00+05:30",
+    "carried": true
    },
    {
     "area": "planner",
@@ -99366,7 +99375,8 @@
     "calls": 4,
     "note": "273 events 2026-12-04..2027-01-25, 26 issues with terms, 5 from the report only",
     "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
+    "dueBy": "2026-12-12T07:28:00+05:30",
+    "carried": true
    },
    {
     "area": "offers",
@@ -99377,7 +99387,8 @@
     "calls": 3,
     "note": "bse rows=27: 11 rights, 20 buybacks, 2 ofs, 4 ncd; 26 refreshed, 1 new, 0 closed windows dropped",
     "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
+    "dueBy": "2026-12-12T07:28:00+05:30",
+    "carried": true
    },
    {
     "area": "flows",
@@ -99388,7 +99399,8 @@
     "calls": 4,
     "note": "2026-12-11 already in history; nsdl to 2026-12-11: 12 months, 12 years; FII -444 / DII +1,272 Cr",
     "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
+    "dueBy": "2026-12-12T07:28:00+05:30",
+    "carried": true
    },
    {
     "area": "deals",
@@ -99399,7 +99411,8 @@
     "calls": 4,
     "note": "bulk.csv: 141 deals; block.csv: 3 deals; 1 tracked-investor deals of 144; 13 patterns; BSE bulk: 65 deals, 11 in this year's listings; BSE block: 56 deals, 0 in this year's listings; listing deals: 23 of today's 144 deals are in this year's listings (9 stocks); 1498 kept over 60 days; 228 of 325 listings have an NSE symbol; 251 with a BSE code",
     "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
+    "dueBy": "2026-12-12T07:28:00+05:30",
+    "carried": true
    },
    {
     "area": "news",
@@ -99410,7 +99423,8 @@
     "calls": 3,
     "note": "business-standard: 10/35 primary-market items; economic-times: 8/50 primary-market items; moneycontrol-ipo: 0/4 primary-market items; 18 fresh, 25 kept",
     "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
+    "dueBy": "2026-12-12T07:28:00+05:30",
+    "carried": true
    },
    {
     "area": "logos",
@@ -99421,7 +99435,8 @@
     "calls": 0,
     "note": "111 logos on file; none to fetch",
     "lastOk": "2026-12-11T22:00:30+05:30",
-    "dueBy": "2026-12-12T07:28:00+05:30"
+    "dueBy": "2026-12-12T07:28:00+05:30",
+    "carried": true
    },
    {
     "area": "research layer",
@@ -99433,7 +99448,7 @@
     "area": "run",
     "method": "collector",
     "status": "ok",
-    "note": "298s, 138 calls, 18/18 modules ok"
+    "note": "42s, 33 calls, 3/3 modules ok"
    }
   ],
   "discrepancies": [
@@ -125859,754 +125874,6 @@
     "daysSinceListing": 81,
     "issuePrice": 424.0,
     "vsIssuePct": 49.4
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "MOMSBELIEF",
-    "stock": "Rays of Belief",
-    "client": "VINEY GROWTH FUND",
-    "side": "SELL",
-    "qty": 313813.0,
-    "price": 211.8,
-    "valueCr": 6.65,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-08",
-    "daysSinceListing": 34,
-    "issuePrice": 239.0,
-    "vsIssuePct": -11.4
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "MOMSBELIEF",
-    "stock": "Rays of Belief",
-    "client": "SHAH SANJAY  JAYKANT",
-    "side": "BUY",
-    "qty": 240000.0,
-    "price": 212.07,
-    "valueCr": 5.09,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-08",
-    "daysSinceListing": 34,
-    "issuePrice": 239.0,
-    "vsIssuePct": -11.3
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "RKFAL",
-    "stock": "R.K.Fashion Accessories",
-    "client": "ASHMIT KABRA",
-    "side": "BUY",
-    "qty": 120000.0,
-    "price": 80.0,
-    "valueCr": 0.96,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": true,
-    "listedOn": "2026-10-12",
-    "daysSinceListing": 0,
-    "issuePrice": 82.0,
-    "vsIssuePct": -2.4
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "RKFAL",
-    "stock": "R.K.Fashion Accessories",
-    "client": "B K SHAH TRADEX LLP",
-    "side": "BUY",
-    "qty": 121600.0,
-    "price": 80.0,
-    "valueCr": 0.97,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": true,
-    "listedOn": "2026-10-12",
-    "daysSinceListing": 0,
-    "issuePrice": 82.0,
-    "vsIssuePct": -2.4
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "RKFAL",
-    "stock": "R.K.Fashion Accessories",
-    "client": "GIRIRAJ STOCK BROKING PRIVATE LIMITED",
-    "side": "BUY",
-    "qty": 121600.0,
-    "price": 80.0,
-    "valueCr": 0.97,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": true,
-    "listedOn": "2026-10-12",
-    "daysSinceListing": 0,
-    "issuePrice": 82.0,
-    "vsIssuePct": -2.4
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "KALYANARANGAN EMBAR SRIRANGAN",
-    "side": "SELL",
-    "qty": 90810.0,
-    "price": 339.28,
-    "valueCr": 3.08,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 69.6
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "MARWADI SHARES AND FINANCE LTD.",
-    "side": "SELL",
-    "qty": 98243.0,
-    "price": 364.61,
-    "valueCr": 3.58,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 82.3
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "VINSUL MAKARDI LTD",
-    "side": "SELL",
-    "qty": 106523.0,
-    "price": 366.95,
-    "valueCr": 3.91,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 83.5
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "SILVERLEAF CAPITAL SERVICES PRIVATE LIMITED",
-    "side": "SELL",
-    "qty": 139453.0,
-    "price": 360.61,
-    "valueCr": 5.03,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 80.3
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "J4S FINANCIAL SOLUTIONS LLP",
-    "side": "SELL",
-    "qty": 148058.0,
-    "price": 363.72,
-    "valueCr": 5.39,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 81.9
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "HRTI PRIVATE LIMITED",
-    "side": "SELL",
-    "qty": 174126.0,
-    "price": 358.28,
-    "valueCr": 6.24,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 79.1
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "IRAGE BROKING SERVICES LLP",
-    "side": "SELL",
-    "qty": 177574.0,
-    "price": 361.73,
-    "valueCr": 6.42,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 80.9
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "QE SECURITIES LLP",
-    "side": "SELL",
-    "qty": 210704.0,
-    "price": 356.5,
-    "valueCr": 7.51,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 78.2
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-    "side": "SELL",
-    "qty": 224661.0,
-    "price": 366.96,
-    "valueCr": 8.24,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 83.5
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "MICROCURVES TRADING PRIVATE LIMITED",
-    "side": "SELL",
-    "qty": 324009.0,
-    "price": 367.62,
-    "valueCr": 11.91,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 83.8
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-    "side": "SELL",
-    "qty": 484226.0,
-    "price": 364.43,
-    "valueCr": 17.65,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 82.2
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "MARWADI SHARES AND FINANCE LTD.",
-    "side": "BUY",
-    "qty": 98243.0,
-    "price": 364.52,
-    "valueCr": 3.58,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 82.3
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "VINSUL MAKARDI LTD",
-    "side": "BUY",
-    "qty": 106523.0,
-    "price": 366.65,
-    "valueCr": 3.91,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 83.3
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "SILVERLEAF CAPITAL SERVICES PRIVATE LIMITED",
-    "side": "BUY",
-    "qty": 139453.0,
-    "price": 359.99,
-    "valueCr": 5.02,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 80.0
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "IRAGE BROKING SERVICES LLP",
-    "side": "BUY",
-    "qty": 138378.0,
-    "price": 365.18,
-    "valueCr": 5.05,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 82.6
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "J4S FINANCIAL SOLUTIONS LLP",
-    "side": "BUY",
-    "qty": 148058.0,
-    "price": 363.48,
-    "valueCr": 5.38,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 81.7
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "HRTI PRIVATE LIMITED",
-    "side": "BUY",
-    "qty": 157008.0,
-    "price": 358.5,
-    "valueCr": 5.63,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 79.2
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "QE SECURITIES LLP",
-    "side": "BUY",
-    "qty": 210846.0,
-    "price": 358.1,
-    "valueCr": 7.55,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 79.1
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-    "side": "BUY",
-    "qty": 224661.0,
-    "price": 366.65,
-    "valueCr": 8.24,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 83.3
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "MICROCURVES TRADING PRIVATE LIMITED",
-    "side": "BUY",
-    "qty": 324009.0,
-    "price": 367.22,
-    "valueCr": 11.9,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 83.6
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "PRIORITY",
-    "stock": "Priority Jewels",
-    "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-    "side": "BUY",
-    "qty": 483062.0,
-    "price": 364.04,
-    "valueCr": 17.59,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-04",
-    "daysSinceListing": 38,
-    "issuePrice": 200.0,
-    "vsIssuePct": 82.0
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "MONEYVIEW",
-    "stock": "Moneyview",
-    "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-    "side": "SELL",
-    "qty": 9645325.0,
-    "price": 63.29,
-    "valueCr": 61.05,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-10-01",
-    "daysSinceListing": 11,
-    "issuePrice": 34.0,
-    "vsIssuePct": 86.1
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "MONEYVIEW",
-    "stock": "Moneyview",
-    "client": "ALPHAGREP SECURITIES PRIVATE LIMITED",
-    "side": "SELL",
-    "qty": 10399542.0,
-    "price": 63.33,
-    "valueCr": 65.86,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-10-01",
-    "daysSinceListing": 11,
-    "issuePrice": 34.0,
-    "vsIssuePct": 86.3
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "MONEYVIEW",
-    "stock": "Moneyview",
-    "client": "PLUTUS WEALTH MANAGEMENT LLP",
-    "side": "SELL",
-    "qty": 16718101.0,
-    "price": 63.33,
-    "valueCr": 105.88,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-10-01",
-    "daysSinceListing": 11,
-    "issuePrice": 34.0,
-    "vsIssuePct": 86.3
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "MONEYVIEW",
-    "stock": "Moneyview",
-    "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-    "side": "BUY",
-    "qty": 9645325.0,
-    "price": 63.27,
-    "valueCr": 61.03,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-10-01",
-    "daysSinceListing": 11,
-    "issuePrice": 34.0,
-    "vsIssuePct": 86.1
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "MONEYVIEW",
-    "stock": "Moneyview",
-    "client": "ALPHAGREP SECURITIES PRIVATE LIMITED",
-    "side": "BUY",
-    "qty": 10399542.0,
-    "price": 63.28,
-    "valueCr": 65.81,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-10-01",
-    "daysSinceListing": 11,
-    "issuePrice": 34.0,
-    "vsIssuePct": 86.1
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "MONEYVIEW",
-    "stock": "Moneyview",
-    "client": "PLUTUS WEALTH MANAGEMENT LLP",
-    "side": "BUY",
-    "qty": 16718101.0,
-    "price": 63.31,
-    "valueCr": 105.84,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-10-01",
-    "daysSinceListing": 11,
-    "issuePrice": 34.0,
-    "vsIssuePct": 86.2
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "KANOHAR",
-    "stock": "Kanohar Electricals",
-    "client": "HRTI PRIVATE LIMITED",
-    "side": "SELL",
-    "qty": 400231.0,
-    "price": 1155.49,
-    "valueCr": 46.25,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-16",
-    "daysSinceListing": 26,
-    "issuePrice": 632.0,
-    "vsIssuePct": 82.8
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "KANOHAR",
-    "stock": "Kanohar Electricals",
-    "client": "QE SECURITIES LLP",
-    "side": "SELL",
-    "qty": 508270.0,
-    "price": 1156.42,
-    "valueCr": 58.78,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-16",
-    "daysSinceListing": 26,
-    "issuePrice": 632.0,
-    "vsIssuePct": 83.0
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "KANOHAR",
-    "stock": "Kanohar Electricals",
-    "client": "HRTI PRIVATE LIMITED",
-    "side": "BUY",
-    "qty": 469434.0,
-    "price": 1148.6,
-    "valueCr": 53.92,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-16",
-    "daysSinceListing": 26,
-    "issuePrice": 632.0,
-    "vsIssuePct": 81.7
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "KANOHAR",
-    "stock": "Kanohar Electricals",
-    "client": "QE SECURITIES LLP",
-    "side": "BUY",
-    "qty": 508709.0,
-    "price": 1153.87,
-    "valueCr": 58.7,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-16",
-    "daysSinceListing": 26,
-    "issuePrice": 632.0,
-    "vsIssuePct": 82.6
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "HIMALAYAN",
-    "stock": "Himalayan Solar",
-    "client": "STITCHED TEXTILES LIMITED",
-    "side": "SELL",
-    "qty": 120000.0,
-    "price": 84.5,
-    "valueCr": 1.01,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": true,
-    "listedOn": "2026-10-05",
-    "daysSinceListing": 7,
-    "issuePrice": 103.0,
-    "vsIssuePct": -18.0
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "HIMALAYAN",
-    "stock": "Himalayan Solar",
-    "client": "GRIP ASSETS MANAGEMENT PRIVATE LIMITED",
-    "side": "BUY",
-    "qty": 174000.0,
-    "price": 84.5,
-    "valueCr": 1.47,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": true,
-    "listedOn": "2026-10-05",
-    "daysSinceListing": 7,
-    "issuePrice": 103.0,
-    "vsIssuePct": -18.0
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "DEEPA",
-    "stock": "Deepa Jewellers",
-    "client": "QE SECURITIES LLP",
-    "side": "SELL",
-    "qty": 631017.0,
-    "price": 252.93,
-    "valueCr": 15.96,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-08",
-    "daysSinceListing": 34,
-    "issuePrice": 177.0,
-    "vsIssuePct": 42.9
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "DEEPA",
-    "stock": "Deepa Jewellers",
-    "client": "QE SECURITIES LLP",
-    "side": "BUY",
-    "qty": 595086.0,
-    "price": 253.03,
-    "valueCr": 15.06,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-08",
-    "daysSinceListing": 34,
-    "issuePrice": 177.0,
-    "vsIssuePct": 43.0
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "ADROITIND",
-    "stock": "Adroit Industries",
-    "client": "SETU SECURITIES PVT LTD",
-    "side": "SELL",
-    "qty": 50131.0,
-    "price": 192.79,
-    "valueCr": 0.97,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-30",
-    "daysSinceListing": 12,
-    "issuePrice": 134.0,
-    "vsIssuePct": 43.9
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "ADROITIND",
-    "stock": "Adroit Industries",
-    "client": "PRIJAL TRADEFIN LLP",
-    "side": "SELL",
-    "qty": 232598.0,
-    "price": 194.56,
-    "valueCr": 4.53,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-30",
-    "daysSinceListing": 12,
-    "issuePrice": 134.0,
-    "vsIssuePct": 45.2
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "ADROITIND",
-    "stock": "Adroit Industries",
-    "client": "PRIJAL TRADEFIN LLP",
-    "side": "BUY",
-    "qty": 10162.0,
-    "price": 196.24,
-    "valueCr": 0.2,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-30",
-    "daysSinceListing": 12,
-    "issuePrice": 134.0,
-    "vsIssuePct": 46.4
-   },
-   {
-    "date": "2026-10-12",
-    "symbol": "ADROITIND",
-    "stock": "Adroit Industries",
-    "client": "SETU SECURITIES PVT LTD",
-    "side": "BUY",
-    "qty": 327457.0,
-    "price": 192.77,
-    "valueCr": 6.31,
-    "exchange": "NSE",
-    "kind": "bulk",
-    "sme": false,
-    "listedOn": "2026-09-30",
-    "daysSinceListing": 12,
-    "issuePrice": 134.0,
-    "vsIssuePct": 43.9
    }
   ],
   "listingSymbols": {
@@ -143909,7 +143176,7 @@
   },
   "2319": {
    "name": "Social Worth Technologies",
-   "fetchedAt": "2026-12-11T21:55:39+05:30",
+   "fetchedAt": "2026-12-12T02:12:27+05:30",
    "about": [
     "Social Worth Technologies Limited, operating under the brand name Fibe , is a digital lending and financial technology company catering to the credit requirements of India's growing middle-income population. The company provides a wide range of consumer financing products, including personal loans and purpose-specific financing for education, healthcare, insurance, travel, rooftop solar, e-commerce and other lifestyle needs. Fibe operates through a technology-enabled lending platform that integrates artificial intelligence (AI), machine learning (ML) and data analytics into various business functions, including customer acquisition, credit assessment, loan underwriting, fraud prevention, risk monitoring and collections. Its digital-first approach enables customers to access convenient, paperless and quick credit facilities. The company has established a merchant network spanning more than 10,387 touchpoints across India, facilitating financing at the point of purchase through partnerships with merchants across multiple industries. As of March 31, 2026, Fibe reported Assets Under Management (AUM) of ₹8,602.74 crore, placing it among the five largest digital consumer lending platforms in India by AUM. Its operations are supported by an asset-light business structure, an integrated mobile application for loan origination and servicing, diversified funding arrangements and a structured credit risk management framework. As of September 30, 2026, Social Worth Technologies Limited had 121 permanent employees, while its subsidiary employed 1,241 permanent employees. The workforce comprises specialists in technology, data analytics, product development, customer support, collections, sales, marketing, business development, finance, legal, treasury and other operational functions. Competitive Strengths Diversified Lending Products: Offers personal loans and purpose-driven financing across education, healthcare, travel, insurance, solar energy, e-commerce and other consumer segments. Advanced Technology Infrastructure: Utilises AI, ML and data analytics to improve loan processing, customer onboarding, credit evaluation and operational efficiency. Extensive Merchant Ecosystem: Maintains a broad merchant network that supports embedded lending and provides financing solutions at the point of purchase. Robust Credit and Risk Management: Follows structured underwriting, fraud monitoring, risk assessment and collection practices to manage its lending portfolio. Strong Customer Engagement: Benefits from customer loyalty and repeat borrowing, supporting long-term relationships and business growth. Diversified Funding Structure: Accesses multiple funding channels to support lending operations and maintain financial flexibility. Scalable Digital Lending Platform: Provides an end-to-end digital lending experience, covering loan applications, processing, disbursement and servicing. Experienced Leadership: Supported by an established management team with experience in financial services, technology and digital lending, along with a track record of profitable growth."
    ],
@@ -144246,7 +143513,7 @@
   },
   "1929": {
    "name": "Lalbaba Engineering",
-   "fetchedAt": "2026-12-11T21:55:39+05:30",
+   "fetchedAt": "2026-12-12T02:12:27+05:30",
    "about": [
     "Lalbaba Engineering Limited is an engineering solutions provider engaged in manufacturing high-performance seamless tubes, precision-forged components and integrated railway systems. The company combines advanced metallurgical expertise, precision manufacturing technologies and engineering capabilities to serve critical industries, including railways, automotive, energy and industrial infrastructure. According to the CRISIL Report, as of June 30, 2026, the company is India's largest manufacturer of cold-finished seamless tubes and the second-largest manufacturer of cold-finished steel tubes overall, in terms of installed capacity. Business Structure The company's business operations are divided into three major segments: 1. Tubular Solutions: The company manufactures cold-finished seamless tubes in carbon steel, alloy steel and stainless steel grades. These products cater to various applications, including steering columns and front forks in automobiles, air brake pipes in railways, boiler tubes in the energy sector, and hydraulic tubes and drill rods for industrial applications. 2. Forging Solutions: This segment focuses on manufacturing precision-forged components for demanding applications that require high strength, durability and performance. These components serve industries where engineering precision and product reliability are essential. 3. Railway Systems: The company manufactures integrated railway assemblies, including bogie and braking system components. It also undertakes turnkey railway projects, such as coach conversions and wagon rebuilding, through its Rail Solutions-as-a-Service (RSaaS) business model. Customer Base and Export Presence Lalbaba Engineering has developed long-standing business relationships with reputed customers across its target industries. Its customer base includes leading Indian wagon manufacturers such as Jupiter Wagons and Texmaco, automotive Tier-1 suppliers such as Sona Comstar, and various public sector undertakings. Between April 1, 2023, and June 30, 2026, the company exported its products to more than 21 countries, including the USA, Germany, Canada, Turkey, the UAE, Italy, France and Spain, reflecting its presence in international markets. Manufacturing Facilities and Installed Capacity The company operates four manufacturing facilities across West Bengal and Maharashtra. These facilities are located in Haldia, Uluberia and Ghusuri in West Bengal, and Ahilyanagar in Maharashtra. As of June 30, 2026, the company's installed manufacturing capacity was as follows: Seamless Tubes: 85,000 metric tonnes per annum (MTPA). Forging Components: 8,400 metric tonnes per annum (MTPA). Competitive Strengths Diversified Engineering Portfolio: Provides an integrated range of engineering products and solutions across tubular products, precision forgings and railway systems. Established Customer Relationships: Maintains long-standing associations with reputed customers across the railway, automotive and industrial sectors. Strong Market Position: Holds a leading position in India's cold-finished seamless tube manufacturing industry, supported by operational flexibility to cater to multiple sectors. Efficient Manufacturing Capabilities: Uses specialized manufacturing processes for cold-drawn seamless tubes, supporting production efficiency, consistency and scalability. Focus on Research and Development: Leverages R&D initiatives to improve existing products, strengthen manufacturing capabilities and develop new engineering solutions. Consistent Financial Performance: Has demonstrated a track record of financial growth, supported by its operational capabilities and return metrics."
    ],
@@ -144530,10 +143797,10 @@
    "gmpHistory": [
     {
      "date": "2026-12-11",
-     "gmp": 84.0,
-     "est": 506.0,
-     "pct": 19.91,
-     "kostakSauda": "2200/30800"
+     "gmp": 80.0,
+     "est": 502.0,
+     "pct": 18.96,
+     "kostakSauda": "2100/29400"
     },
     {
      "date": "2026-12-10",
@@ -144596,7 +143863,7 @@
   },
   "2381": {
    "name": "Atomberg Technologies",
-   "fetchedAt": "2026-12-11T21:55:39+05:30",
+   "fetchedAt": "2026-12-12T02:12:27+05:30",
    "about": [
     "Atomberg Technologies Limited is a consumer appliance manufacturer operating under the Atomberg brand. The company also develops and supplies proprietary components, including motors and electronic controllers, to businesses across various industries through its subsidiary, Atomberg Innovation Private Limited. The company has an in-house technology platform covering motor design, power electronics, control systems, firmware, software, connectivity and product design. Its product portfolio includes ceiling fans, other types of fans, smart locks, mixer grinders, water purifiers and cold-pressed juicers. Atomberg focuses on energy efficiency, smart technology, modern designs and enhanced customer experience. Research and development is central to its business strategy. As of September 30, 2026, Atomberg had 415 R&D employees, accounting for 32.86% of its permanent workforce. In Financial Year 2026, it invested ₹867.89 million in R&D, representing 6.71% of revenue from operations. Its proprietary BLDC motor technology has strengthened its position in the premium fan market. According to the Redseer Report, the company held approximately 46.08% market share by cumulative sales value in this segment during Financial Year 2026. Atomberg operates integrated manufacturing facilities in Pune, Maharashtra. Its Chakan facility spans over 283,000 square feet, with an annual installed capacity of 6.24 million home appliance units as of September 30, 2026. It manufactures various fans and smart locks. The company also operates a components manufacturing facility at Chakan-Varale, covering approximately 159,000 square feet, supporting in-house production, quality control and operational efficiency. The company follows a digital-first sales model supported by a wide offline distribution and service network. As of September 30, 2026, its network comprised 621 distributors and direct dealers, 51,378 retail touchpoints and service coverage across more than 18,000 pin codes in India. Atomberg has demonstrated consistent revenue growth. Revenue from operations increased from ₹7,969.76 million in Financial Year 2024 to ₹12,937.67 million in Financial Year 2026, representing a CAGR of 27.41%. For the six months ended September 30, 2026, revenue stood at ₹9,636.10 million, compared with ₹6,518.55 million in the corresponding previous-year period, reflecting growth of 47.83%. Competitive Strengths Strong in-house R&D capabilities and proprietary technology supporting continuous product innovation. Integrated business model covering consumer appliances and component manufacturing. Established brand presence and leadership in India's premium fan segment. In-house manufacturing infrastructure enabling better quality control and operational efficiency. Extensive pan-India distribution, retail and after-sales service network. Experienced management, founder-led operations and strong institutional investor backing."
    ],
@@ -144793,10 +144060,10 @@
    "gmpHistory": [
     {
      "date": "2026-12-11",
-     "gmp": 52.0,
-     "est": 179.0,
-     "pct": 40.94,
-     "kostakSauda": "4700/65800"
+     "gmp": 50.0,
+     "est": 177.0,
+     "pct": 39.37,
+     "kostakSauda": "4500/63000"
     },
     {
      "date": "2026-12-10",
@@ -144842,7 +144109,7 @@
   },
   "2095": {
    "name": "Oyo",
-   "fetchedAt": "2026-12-11T21:55:39+05:30",
+   "fetchedAt": "2026-12-12T02:12:27+05:30",
    "about": [
     "OYO (OYO Hotels & Homes) — commonly known as OYO Rooms — is an Indian multinational hospitality company that operates a large network of leased and franchised hotels, vacation homes, and living spaces around the world. It’s one of India’s most well-known startup success stories in the travel and hospitality sector. It is a modern, technology-driven platform that supports and strengthens the highly fragmented global hospitality industry. The company offers various accommodation options, including OYO Rooms, OYO Townhouse, Oyo Homes & Vacation Homes, and SilverKey / Capital O / Palette, etc."
    ],
@@ -145130,7 +144397,7 @@
   },
   "2002": {
    "name": "Govindah Nutrition",
-   "fetchedAt": "2026-12-11T21:55:39+05:30",
+   "fetchedAt": "2026-12-12T02:12:27+05:30",
    "about": [
     "Govindah Nutrition Limited is engaged in the procurement, processing and marketing of packaged milk and dairy-based products under its brand name, “Govin”. The Company's product portfolio comprises six varieties of packaged milk, including Full Cream Milk, Cow Milk, Enriched Standard Milk, Daily Fresh Toned Milk and Double-Toned Milk, along with value-added dairy products such as curd (dahi), chaach, paneer and ghee. Its products and bulk milk supplies cater to individual consumers, institutional buyers and commercial establishments through multiple sales and distribution channels. The Company operates an automated dairy processing plant covering approximately 8 acres at Village Chayani, Kalapipal Tehsil, Shajapur district, Madhya Pradesh. The facility is equipped with a Supervisory Control and Data Acquisition (SCADA)-based control system and has an installed milk processing capacity of 1,00,000 litres per day, which can be increased to 2,00,000 litres per day within the existing building. Its additional manufacturing capacities include 8,000 kg of ghee, 2,000 kg of dahi, 1,500 kg of paneer and 3,000 litres of chaach per day. The plant incorporates automated processing and cleaning technologies, including machinery supplied by GEA and Alfa Laval, enabling efficient operations with limited manual intervention. The Company follows an integrated dairy business model encompassing milk procurement, processing, marketing and distribution. It procures raw milk directly from farmers through a network of more than 150 Village Level Collection Centres, providing access to over 4,000 farmers, supplemented by purchases from third-party suppliers. Its procurement infrastructure includes seven milk chilling centres, automated collection and testing facilities, and technology-driven monitoring systems. On the distribution front, the Company has established a network of over 90 distributors and agents across Madhya Pradesh, covering key urban and semi-urban markets. In addition to its distributor-led operations, the Company has developed a direct-to-consumer (D2C) subscription channel through its Govin Milk application. This model currently operates in Indore and Bhopal, serving more than 3,000 households through seven delivery hubs and a network of 45 delivery agents, enabling direct delivery of dairy products to consumers. Competitive Strengths Integrated milk procurement and supply chain connecting farmers directly with processing operations. Extensive village-level collection network supported by automated milk testing and chilling facilities. Strategically located dairy processing plant equipped with SCADA-based automation. Substantial installed processing capacity with the flexibility to expand production within the existing facility. Diversified product range comprising packaged milk and multiple value-added dairy products. Established distribution infrastructure with a presence across key markets in Madhya Pradesh. Technology-driven quality control, monitoring and traceability processes throughout the procurement and production chain. Direct-to-consumer subscription platform supported by dedicated delivery hubs and last-mile distribution capabilities."
    ],
@@ -145408,7 +144675,7 @@
   },
   "2374": {
    "name": "Svatantra Microfin",
-   "fetchedAt": "2026-12-11T13:08:30+05:30",
+   "fetchedAt": "2026-12-12T02:12:27+05:30",
    "about": [
     "Svatantra Microfin Limited is an NBFC-MFI focused on providing financial services to economically weaker and underserved borrowers across India, primarily through the Joint Liability Group (JLG) lending model, with a strong focus on women borrowers in rural and semi-urban areas. The Company also provides individual loans and operates a secured housing finance business through its subsidiary, SMHFCL. The Company has a geographically diversified pan-India network supported by a technology-enabled and phygital operating model covering borrower acquisition, credit assessment, loan disbursement and collections. Its borrower-centric approach, strong risk management practices, established lender relationships and competitive borrowing costs support its business operations and asset quality. Strengths Large-scale NBFC-MFI business with a geographically diversified network. Strong institutional investor backing and experienced management team. Focus on women borrowers and underserved rural and semi-urban markets. Robust asset quality supported by risk management and collection mechanisms. Competitive borrowing costs backed by strong credit ratings and lender relationships. Technology-enabled and scalable phygital operating model. Diversified lending portfolio, including individual loans and housing finance."
    ],
@@ -145598,10 +144865,10 @@
    "gmpHistory": [
     {
      "date": "2026-12-11",
-     "gmp": 0.0,
-     "est": 110.0,
-     "pct": 0.0,
-     "kostakSauda": "--"
+     "gmp": 6.0,
+     "est": 116.0,
+     "pct": 5.45,
+     "kostakSauda": "600/8400"
     }
    ],
    "company": {
@@ -146308,7 +145575,7 @@
   },
   "2040": {
    "name": "Anjali Labtech",
-   "fetchedAt": "2026-12-11T18:14:20+05:30",
+   "fetchedAt": "2026-12-12T02:12:27+05:30",
    "about": [
     "Incorporated in 2021, Anjali Labtech Ltd. is engaged in the manufacturing and supply of lab-grown diamonds, lab-grown diamond jewellery, diamond semiconductor materials and Microwave Plasma Chemical Vapour Deposition (MPCVD) systems. Headquartered in Surat, Gujarat, the company serves both B2B and B2C markets globally, offering sustainable, conflict-free diamond products and advanced manufacturing solutions. Its operations encompass the design, production and sale of high-quality lab-grown diamonds for jewellery applications, diamond semiconductor substrates for high-tech industries, and manufacturing of MPCVD equipment."
    ],
@@ -146458,7 +145725,7 @@
   },
   "2390": {
    "name": "NDR InvIT Trust InvIT",
-   "fetchedAt": "2026-12-11T18:14:20+05:30",
+   "fetchedAt": "2026-12-12T02:12:27+05:30",
    "about": [
     "NDR InvIT Trust, formerly known as NDR Warehousing and Industrial Parks InvIT, is an infrastructure investment trust established as India's first perpetual InvIT dedicated to warehousing and industrial parks. The Trust is engaged in the ownership, development and management of warehousing facilities and industrial parks across the country, with NDR Warehousing Private Limited serving as its Sponsor. As of June 30, 2026, the Trust's portfolio covered a total leasable area of 22.97 million sq. ft., including 21.58 million sq. ft. of developed space. Its nationwide presence comprises 97 warehouses and 40 industrial parks spread across 17 cities, covering key Tier-1, Tier-2 and Tier-3 locations. The Trust offers integrated logistics and industrial infrastructure facilities designed to support distribution networks, manufacturing activities and supply chain requirements, including first-mile and last-mile logistics. Its properties are leased to 132 Indian and international tenants operating across diverse industries, such as third-party logistics (3PL), retail, automotive, manufacturing, home appliances, e-commerce, FMCG, quick commerce and pharmaceuticals. The portfolio is supported by long-duration lease agreements and a diversified tenant mix. As of March 31, 2026, the Trust reported a weighted average lease expiry (WALE) of 11.30 years and an occupancy level of 98.25%, reflecting sustained demand for its warehousing and industrial infrastructure assets. The Group's experience encompasses conventional and bonded warehousing, Container Freight Stations (CFS), Private Freight Terminals (PFTs), temperature-controlled storage facilities and third-party logistics services. Competitive Strengths Pioneer position as India's first perpetual warehousing and industrial parks InvIT. Large-scale warehousing and industrial infrastructure platform with significant potential leasable area. Geographically diversified asset portfolio covering 17 cities across India. Broad tenant mix comprising established domestic and multinational companies from multiple industries. Strong occupancy levels supported by long-term lease arrangements and a favourable WALE. Experienced sponsor and management team with established industry knowledge. Integrated capabilities spanning warehousing, freight terminals, temperature-controlled storage and logistics services. Focus on sustainable infrastructure through energy, water and waste management initiatives."
    ],
@@ -146588,7 +145855,7 @@
   },
   "1913": {
    "name": "Appl Containers",
-   "fetchedAt": "2026-12-11T18:14:20+05:30",
+   "fetchedAt": "2026-12-12T02:12:27+05:30",
    "about": [
     "Appl Container is a container manufacturing company based in Bhavnagar, Gujarat, with a facility spread across 59,115 sq. mt. Its plant can produce up to 15,000 containers every year. In 2026, it has also started container leasing services, offering flexible options to meet customer needs. Further, through our subsidiary Aawadkrupa Plastomech Pvt. Ltd. (acquired in August 2025), it started manufacturing plastic extrusion plants and rope-making machinery. It manufactures a wide range of containers, including: ISO standard containers : 10ft, 20ft, 40ft (standard and high cube), open-top, diagonal/centre door, cement tank, and both-end open containers. Specialised containers : Coil containers, lashing bin containers, and BESS (Battery Energy Storage Systems) containers. The company has supplied products like 10ft and 20ft containers, flat rack lashing bins, and high cube containers, while prototypes for coil, cement tank, and BESS containers have been developed. Since starting in 2021, the company manufactured 13,101 containers (till March 31, 2025) and, as of August 31, 2025, the company has an order book of 802 containers worth about Rs 2,834.27 lakhs, along with service orders for 170 containers. Additionally, it provide container leasing services. Competitive Strengths Experienced promoters and professional management with domain knowledge Positioned to capitalize on high global and domestic demand Strategically located manufacturing facility and manufacturing efficiency Focus on product advancement and technology integration"
    ],
@@ -146793,7 +146060,7 @@
   },
   "1814": {
    "name": "Sillverton Industries",
-   "fetchedAt": "2026-12-11T18:14:20+05:30",
+   "fetchedAt": "2026-12-12T02:12:27+05:30",
    "about": [
     "Incorporated in 1995, Sillverton Industries Limited is engaged in the manufacturing and marketing of eco-friendly specialty paper, serving a diverse spectrum of end-use industries through integrated operations. The company’s comprehensive range of paper-based products comprises: Writing and printing paper Kraft paper Cupstock paper Other specialised grade papers As of December 31, 2024, the company has successfully manufactured and supplied over 265 active varieties of paper and related products during the period from April 1, 2021 to December 31, 2024, reflecting the adaptability of its product portfolio. The product offerings find applications across: Retail, corporate, educational, and government sectors Packaging, FMCG, and secondary packaging Food and beverage packaging, secondary and liquid packaging for quick service restaurants Label and stationery solutions Packaging for the pharmaceutical sector, among others The manufacturing facility is spread across 251,502 square meters (~58.92 acres) and is located at Muzaffarnagar, Uttar Pradesh. Sillverton Industries has a pan-India presence, with products being sold in 22 states including, not limited to, New Delhi, Uttar Pradesh, Punjab, Bihar, Madhya Pradesh, West Bengal, Maharashtra, and Gujarat. As of the date of this Draft Red Herring Prospectus, the company supplies products directly to 227 authorized dealers and distributors, who in turn sell to a broad spectrum of end-use customers. The distribution network includes a total of 191 dealers strategically located across key regions to ensure strong market penetration. As of May 31, 2025, Sillverton Industries employed 953 permanent employees. Competitive Strengths: Diversified and continuously expanding paper-based product portfolio with wide industry application A comprehensive distribution network enabling access to diverse industries Strategically located, integrated facilities resulting in quality products and cost and operational efficiencies Focus on sustainability and recycling capabilities Experienced promoters with a legacy of industry presence demonstrating execution capabilities Financially stable business model"
    ],
@@ -147034,10 +146301,10 @@
    "gmpHistory": [
     {
      "date": "2026-12-11",
-     "gmp": 0.0,
-     "est": 72.0,
-     "pct": 0.0,
-     "kostakSauda": "--"
+     "gmp": 10.0,
+     "est": 82.0,
+     "pct": 13.89,
+     "kostakSauda": "1600/22400"
     }
    ],
    "company": {
@@ -147048,7 +146315,7 @@
   },
   "2404": {
    "name": "Paptech Corp",
-   "fetchedAt": "2026-12-11T18:14:20+05:30",
+   "fetchedAt": "2026-12-12T02:12:27+05:30",
    "about": [
     "Paptech Corp Limited is engaged in paper processing and wholesale trading, specialising in the conversion of paper reels into precision-sized sheets and the distribution of paper reels and sheets. The Company offers customised paper and paperboard products tailored to customer specifications, including dimensions, paper grades and grammage (GSM). Its processing operations include converting large paper reels into accurately cut sheets and made-to-order sizes, while its trading segment supplies paper reels and finished paper sheets in wholesale quantities. The Company primarily caters to small and medium-sized enterprises (SMEs) that require flexible order quantities and customised paper dimensions, which may not be readily available through direct procurement from paper mills. It procures raw materials from a network of domestic paper manufacturers and international suppliers, providing access to a broad selection of paper grades and product specifications. Manufacturing and Warehousing Infrastructure The Company operates two paper processing facilities, each supported by an attached warehouse, located in Bhiwandi, Maharashtra, and Ahmedabad, Gujarat. In addition, it maintains three standalone warehouses, comprising one facility in Bhiwandi and two in Ahmedabad. The locations provide proximity to major packaging industry clusters in Western India, allowing the Company to keep inventory readily accessible to customers and facilitate timely order processing and delivery. Its operations are structured around two principal business segments: paper processing and wholesale trading. This integrated business model enables it to address diverse procurement needs, from large-volume paper reel supplies to smaller orders involving customised sheet sizes. For the three-month period ended June 30, 2026, wholesale trading accounted for 54.28% of revenue, while the processing segment contributed the remaining 45.72%. Technology and Customer Ordering Platform Paptech Corp Limited has developed an in-house digital platform available through a mobile application to streamline customer interactions and order management. Customers can use the application to specify their paper requirements, submit orders for standard products or customised sheet sizes, monitor order progress through processing and dispatch, and conveniently reorder products using specifications saved from earlier transactions. The platform facilitates a more organised ordering process and supports customer retention through simplified repeat purchasing. Competitive Strengths Established in-house capabilities for processing paper reels into precision-cut sheets. Dual-revenue business structure combining paper processing and wholesale distribution. Digital ordering platform supporting customer convenience and efficient order management. Processing facilities and warehouses positioned close to key packaging industry centres. Inventory management practices designed to support product availability and timely deliveries. Procurement relationships with domestic paper mills and international suppliers. Ability to fulfil customised paper requirements and flexible order volumes for SMEs."
    ],
@@ -147295,7 +146562,7 @@
   },
   "1918": {
    "name": "Hotel Polo Towers",
-   "fetchedAt": "2026-12-11T18:14:20+05:30",
+   "fetchedAt": "2026-12-12T02:12:27+05:30",
    "about": [
     "Incorporated in 1986, Hotel Polo Towers Ltd. develops, owns, operates, and manages a chain of upscale and midscale hotels and resorts in Northeast, East, and North India under the ‘Polo’ and ‘Max’ brands. As of August 31, 2025, the company’s hospitality portfolio includes nine operational hotels and resorts with a total of 425 keys, 17 on-premise cafés and restaurants, and two standalone cafés. It also operates 34 event and banquet spaces catering to meetings, incentives, conferences, and exhibitions (MICE). Food and beverage (F&B) services form a core part of the business, generating stable revenues by serving both in-house guests and local community demand for organized dining. The company is expanding its portfolio under two brand identities: the established “Polo” brand and the new “Chapter Hotels by Polo” brand, a boutique offering designed to deliver intimate, experiential stays. Upcoming properties include Polo Kohima and Polo Dimapur in Nagaland, Chapter Shillong, Chapter Nongkhlaw, Chapter Cherrapunjee (Sohra) in Meghalaya, and Polo Planters Lodge Resort in Dooars, West Bengal. Over the years, Hotel Polo Towers has expanded its presence with hotels in Tura, Meghalaya, and Agartala, Tripura, along with resorts in Cherrapunjee (Sohra), Meghalaya, and Agartala, Tripura. As of August 31, 2025, the company employed 630 permanent employees."
    ],
