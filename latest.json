@@ -1,6 +1,6 @@
 {
  "meta": {
-  "asOf": "2026-12-16T05:43:10+05:30",
+  "asOf": "2026-12-16T06:45:41+05:30",
   "awaitingData": [
    "ILJIN Electronics",
    "SJVN Green Energy",
@@ -18,7 +18,7 @@
    "Bajaj Energy",
    "Gretex Share Broking"
   ],
-  "label": "16 Dec 2026, 05:43 IST",
+  "label": "16 Dec 2026, 06:45 IST",
   "marketNotes": [
    "9 Sep refresh: Trendlyne MCP attached (7 calls — 8 parent prices at the 8 Sep close, SAST logs for RELIANCE, COALINDIA, EDELWEISS, HEROMOTOCO). Collector feed still unconfigured. Superinvestor move prices and the quota pipeline are carried from 8 Sep.",
    "Six mainboard issues opened today (ARCIL, LCC Projects, Karamtara, Rentomojo, Manipal Payment, Steamhouse) plus SME Amtech Esters, Vinod Texworld and Infrax Renewable. Pranav Constructions and Apana Logistics close today; Qualiance International closed 8 Sep and lists 11 Sep.",
@@ -39,11 +39,11 @@
   ],
   "quotaSourceNote": "Quota pipeline fully re-verified 7 Sep 2026 (Monday sweep: every approved/DRHP/awaited row, last-10-day search, plus a new-filing search for listed-parent subsidiaries) against dated reports (Business Standard, Business Today, Moneycontrol, ET, Upstox, SEBI/BSE filings); source links on each row.",
   "unresolved": [
-   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics",
    "[gmp] gmp: no grey-market print found for open issue Alps Digital Devices",
    "[gmp] gmp: no grey-market print found for open issue Paptech Corp",
    "[details] no InvestorGain record matched (name + opening date): Oravel Stays",
-   "[subscription] subscription missing for Sillverton Industries, Svatantra Microfin — check NSE/BSE ids on the row"
+   "[subscription] subscription missing for Sillverton Industries, Svatantra Microfin — check NSE/BSE ids on the row",
+   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics"
   ]
  },
  "expected": [
@@ -2288,7 +2288,7 @@
    "name": "InCred Holdings",
    "slug": "incred-holdings",
    "type": "Mainboard",
-   "status": "Closed",
+   "status": "Listed",
    "open": "2026-12-09",
    "close": "2026-12-11",
    "allotment": "2026-12-14",
@@ -2446,7 +2446,7 @@
    "name": "Veritas Finance",
    "slug": "veritas-finance",
    "type": "Mainboard",
-   "status": "Closed",
+   "status": "Listed",
    "open": "2026-12-09",
    "close": "2026-12-11",
    "allotment": "2026-12-14",
@@ -2599,9 +2599,9 @@
    "issueSizeCr": 967.0,
    "freshCr": 680.0,
    "ofsCr": 287.0,
-   "gmp": 97.0,
-   "gmpPct": 22.99,
-   "gmpTrend": "flat",
+   "gmp": 102.0,
+   "gmpPct": 24.17,
+   "gmpTrend": "up",
    "sub": {
     "qib": 148.87,
     "nii": 70.77,
@@ -2698,7 +2698,7 @@
     "src": "ipowatch",
     "gmp": 92.0,
     "gmpPct": 21.8,
-    "agree": true
+    "agree": false
    },
    "apps": {
     "qib": {
@@ -2911,13 +2911,15 @@
    "gmpPct": 44.88,
    "gmpTrend": "flat",
    "sub": {
-    "qib": 143.61,
-    "nii": 146.41,
+    "qib": 143.64,
+    "nii": 146.42,
+    "bnii": 160.69,
+    "snii": 117.89,
     "retail": 82.16,
-    "total": 132.55,
     "employee": 22.68,
-    "asOf": "2026-12-15T19:00:00+05:30",
-    "src": "nse"
+    "total": 132.57,
+    "asOf": "2026-12-16T06:44:14+05:30",
+    "src": "narada"
    },
    "shareholderQuota": {
     "flag": false,
@@ -3046,7 +3048,7 @@
      "received": 6224892,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T05:42:49+05:30"
+    "asOf": "2026-12-16T06:44:14+05:30"
    }
   },
   {
@@ -3068,13 +3070,15 @@
    "gmpPct": 3.85,
    "gmpTrend": "flat",
    "sub": {
-    "qib": 1.58,
-    "nii": 1.46,
-    "retail": 2.64,
-    "total": 1.74,
-    "employee": 13.11,
-    "asOf": "2026-12-15T19:00:00+05:30",
-    "src": "nse"
+    "qib": 1.71,
+    "nii": 1.58,
+    "bnii": 1.36,
+    "snii": 2.04,
+    "retail": 2.86,
+    "employee": 14.31,
+    "total": 1.89,
+    "asOf": "2026-12-16T06:44:15+05:30",
+    "src": "narada"
    },
    "shareholderQuota": null,
    "listingPrice": null,
@@ -3124,7 +3128,7 @@
      "received": 488677,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T05:42:55+05:30"
+    "asOf": "2026-12-16T06:44:15+05:30"
    },
    "gmpSrc": "ipowatch",
    "gmpWitness": {
@@ -3153,13 +3157,15 @@
    "gmpPct": 0.38,
    "gmpTrend": "flat",
    "sub": {
-    "qib": 1.58,
-    "nii": 1.46,
-    "retail": 2.64,
-    "total": 1.74,
-    "employee": 13.11,
-    "asOf": "2026-12-15T19:00:00+05:30",
-    "src": "nse"
+    "qib": 1.71,
+    "nii": 1.58,
+    "bnii": 1.36,
+    "snii": 2.04,
+    "retail": 2.86,
+    "employee": 14.31,
+    "total": 1.89,
+    "asOf": "2026-12-16T06:44:15+05:30",
+    "src": "narada"
    },
    "shareholderQuota": {
     "flag": false,
@@ -3289,7 +3295,7 @@
      "received": 488677,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T05:42:56+05:30"
+    "asOf": "2026-12-16T06:44:15+05:30"
    }
   },
   {
@@ -3327,7 +3333,7 @@
    "igId": "1814",
    "bseIpoNo": "8147",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-16T05:42:33+05:30",
+   "igFetchedAt": "2026-12-16T06:44:06+05:30",
    "refund": "2026-12-22",
    "sector": "Paper & Paper Products",
    "anchorShares": 0,
@@ -3349,9 +3355,9 @@
      "lots": 67
     }
    },
-   "gmpAsOf": "2026-12-15T23:37:00+05:30",
+   "gmpAsOf": "2026-12-16T06:02:00+05:30",
    "gmpEve": 10.0,
-   "gmpEveAsOf": "2026-12-15T23:37:00+05:30",
+   "gmpEveAsOf": "2026-12-16T06:02:00+05:30",
    "facts": {
     "sector": "Paper & Paper Products",
     "listingAt": "BSE, NSE",
@@ -3426,7 +3432,7 @@
    "igId": "2374",
    "bseIpoNo": "8148",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-16T05:42:33+05:30",
+   "igFetchedAt": "2026-12-16T06:44:06+05:30",
    "sector": "Microfinance Institutions",
    "anchorShares": 0,
    "logo": "svatantra-microfin-limited-logo.png",
@@ -3480,9 +3486,9 @@
      "lots": 67
     }
    },
-   "gmpAsOf": "2026-12-15T23:37:00+05:30",
+   "gmpAsOf": "2026-12-16T06:02:00+05:30",
    "gmpEve": 2.0,
-   "gmpEveAsOf": "2026-12-15T23:37:00+05:30",
+   "gmpEveAsOf": "2026-12-16T06:02:00+05:30",
    "gmpSrc": "investorgain",
    "gmpWitness": {
     "src": "ipowatch",
@@ -4840,7 +4846,7 @@
    "name": "Aditya Creative Ornaments",
    "slug": "aditya-creative-ornaments",
    "type": "NSE SME",
-   "status": "Closed",
+   "status": "Listed",
    "open": "2026-12-09",
    "close": "2026-12-11",
    "allotment": "2026-12-14",
@@ -5114,7 +5120,7 @@
     "snii": 2.53,
     "retail": 2.18,
     "total": 2.24,
-    "asOf": "2026-12-16T05:43:08+05:30",
+    "asOf": "2026-12-16T06:44:16+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5226,7 +5232,7 @@
      "received": 4205,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T05:43:08+05:30"
+    "asOf": "2026-12-16T06:44:16+05:30"
    }
   },
   {
@@ -5254,7 +5260,7 @@
     "snii": 0.1,
     "retail": 0.09,
     "total": 1.43,
-    "asOf": "2026-12-16T05:43:09+05:30",
+    "asOf": "2026-12-16T06:44:16+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5273,7 +5279,7 @@
    "igId": "2514",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-16T05:42:33+05:30",
+   "igFetchedAt": "2026-12-16T06:44:06+05:30",
    "refund": "2026-12-21",
    "sector": "Consumer Electronics",
    "anchorShares": 1364400,
@@ -5327,9 +5333,9 @@
     },
     "asOf": "2026-12-15T10:15:00+05:30"
    },
-   "gmpAsOf": "2026-12-15T23:31:00+05:30",
+   "gmpAsOf": "2026-12-16T05:58:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-15T23:31:00+05:30",
+   "gmpEveAsOf": "2026-12-16T05:58:00+05:30",
    "apps": {
     "qib": {
      "reserved": 762,
@@ -5361,7 +5367,7 @@
      "received": 72,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T05:43:09+05:30"
+    "asOf": "2026-12-16T06:44:16+05:30"
    }
   },
   {
@@ -5389,7 +5395,7 @@
     "snii": 0.96,
     "retail": 0.08,
     "total": 0.35,
-    "asOf": "2026-12-16T05:43:09+05:30",
+    "asOf": "2026-12-16T06:44:17+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5408,7 +5414,7 @@
    "igId": "1680",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-16T05:42:33+05:30",
+   "igFetchedAt": "2026-12-16T06:44:06+05:30",
    "refund": "2026-12-21",
    "sector": "Healthcare Service Provider",
    "anchorShares": 0,
@@ -5459,9 +5465,9 @@
     },
     "asOf": "2026-12-15T10:10:00+05:30"
    },
-   "gmpAsOf": "2026-12-15T23:37:00+05:30",
+   "gmpAsOf": "2026-12-16T06:02:00+05:30",
    "gmpEve": 25.0,
-   "gmpEveAsOf": "2026-12-15T23:37:00+05:30",
+   "gmpEveAsOf": "2026-12-16T06:02:00+05:30",
    "gmpSrc": "investorgain",
    "gmpWitness": {
     "src": "ipowatch",
@@ -5500,7 +5506,7 @@
      "received": 267,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T05:43:09+05:30"
+    "asOf": "2026-12-16T06:44:17+05:30"
    }
   },
   {
@@ -5525,7 +5531,7 @@
     "other": 1.45,
     "retail": 0.78,
     "total": 1.12,
-    "asOf": "2026-12-16T05:43:09+05:30",
+    "asOf": "2026-12-16T06:44:17+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5544,7 +5550,7 @@
    "igId": "2363",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-16T05:42:33+05:30",
+   "igFetchedAt": "2026-12-16T06:44:06+05:30",
    "refund": "2026-12-21",
    "sector": "Other Telecom Services",
    "anchorShares": 0,
@@ -5595,9 +5601,9 @@
     },
     "asOf": "2026-12-15T11:15:00+05:30"
    },
-   "gmpAsOf": "2026-12-15T23:37:00+05:30",
+   "gmpAsOf": "2026-12-16T06:02:00+05:30",
    "gmpEve": 8.0,
-   "gmpEveAsOf": "2026-12-15T23:37:00+05:30",
+   "gmpEveAsOf": "2026-12-16T06:02:00+05:30",
    "gmpSrc": "investorgain",
    "gmpWitness": null,
    "apps": {
@@ -5616,7 +5622,7 @@
      "received": 362,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T05:43:09+05:30"
+    "asOf": "2026-12-16T06:44:17+05:30"
    }
   },
   {
@@ -5644,7 +5650,7 @@
     "snii": 0.11,
     "retail": 0.14,
     "total": 0.68,
-    "asOf": "2026-12-16T05:43:10+05:30",
+    "asOf": "2026-12-16T06:44:18+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5663,7 +5669,7 @@
    "igId": "2404",
    "bseIpoNo": "8143",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-16T05:42:33+05:30",
+   "igFetchedAt": "2026-12-16T06:44:06+05:30",
    "refund": "2026-12-21",
    "sector": "Paper & Paper Products",
    "anchorShares": 0,
@@ -5685,9 +5691,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-15T23:34:00+05:30",
+   "gmpAsOf": "2026-12-16T05:56:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-15T23:34:00+05:30",
+   "gmpEveAsOf": "2026-12-16T05:56:00+05:30",
    "facts": {
     "sector": "Paper & Paper Products",
     "listingAt": "BSE SME",
@@ -5749,7 +5755,7 @@
      "received": 136,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T05:43:10+05:30"
+    "asOf": "2026-12-16T06:44:18+05:30"
    }
   },
   {
@@ -99321,208 +99327,194 @@
   ]
  },
  "integrity": {
-  "asOf": "2026-12-16T05:43:10+05:30",
+  "asOf": "2026-12-16T06:45:41+05:30",
   "checks": [
+   {
+    "area": "calendar",
+    "method": "investorgain:ok",
+    "status": "ok",
+    "asOf": "2026-12-16T06:44:04+05:30",
+    "elapsed": 3.83,
+    "calls": 6,
+    "note": "nse blocked (HTTP 403): symbols for new rows wait for the next run; investorgain list=20 carried=7 +nse=0 +bse=7 exchange-only=0: 17 mainboard, 10 sme; 6 open, 8 upcoming",
+    "lastOk": "2026-12-16T06:45:41+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
+   },
    {
     "area": "gmp",
     "method": "investorgain:ok, ipowatch:ok",
     "status": "ok",
     "asOf": "9-Dec 9:37",
-    "elapsed": 2.48,
+    "elapsed": 1.61,
     "calls": 2,
-    "note": "gmp: 19 board rows patched via investorgain; 14 active, 8 of them matched; gmp: second site — 6 agree (within 2% of the issue price), 5 differ, 1 quoted by one site only; gmp: 11 GMP-site names not on the board: A J Packaging (₹13, investorgain); Encube Ethicals (₹213, investorgain); Gujarat Victory Forging (₹0.5, investorgain); Integris Medtech (₹12, investorgain); Matangi Rubber (₹13, investorgain); Monomark Engineering (₹12.75, investorgain); Shreyas Fabtech (₹3, investorgain); Swara Baby Products (₹1.3, investorgain) …",
-    "lastOk": "2026-12-16T05:43:10+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30"
+    "note": "gmp: 19 board rows patched via investorgain; 14 active, 8 of them matched; gmp: second site — 5 agree (within 2% of the issue price), 6 differ, 1 quoted by one site only; gmp: 11 GMP-site names not on the board: A J Packaging (₹13, investorgain); Encube Ethicals (₹213, investorgain); Gujarat Victory Forging (₹0.5, investorgain); Integris Medtech (₹12, investorgain); Matangi Rubber (₹13, investorgain); Monomark Engineering (₹12.75, investorgain); Shreyas Fabtech (₹3, investorgain); Swara Baby Products (₹1.3, investorgain) …",
+    "lastOk": "2026-12-16T06:45:41+05:30",
+    "dueBy": "2026-12-16T10:22:00+05:30"
    },
    {
     "area": "details",
     "method": "investorgain-list:ok, investorgain:ok",
     "status": "ok",
-    "asOf": "2026-12-16T05:42:33+05:30",
-    "elapsed": 9.55,
-    "calls": 8,
-    "note": "7 records fetched for 26 identified listings (1 without an id); 0 anchor books updated, 129 on file",
-    "lastOk": "2026-12-16T05:43:10+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30"
+    "asOf": "2026-12-16T06:44:06+05:30",
+    "elapsed": 7.36,
+    "calls": 7,
+    "note": "6 records fetched for 26 identified listings (1 without an id); 0 anchor books updated, 129 on file",
+    "lastOk": "2026-12-16T06:45:41+05:30",
+    "dueBy": "2026-12-16T10:22:00+05:30"
    },
    {
     "area": "subscription",
-    "method": "narada+nse:ok",
+    "method": "narada:ok",
     "status": "ok",
-    "asOf": "2026-12-16T05:43:10+05:30",
-    "elapsed": 27.56,
-    "calls": 19,
-    "note": "8/10 rows patched via narada, nse; no subscription for: Sillverton Industries, Svatantra Microfin",
-    "lastOk": "2026-12-16T05:43:10+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30"
-   },
-   {
-    "area": "calendar",
-    "method": "investorgain:ok",
-    "status": "ok",
-    "asOf": "2026-12-16T01:50:51+05:30",
-    "elapsed": 3.65,
-    "calls": 5,
-    "note": "investorgain list=23 carried=8 +nse=8 +bse=7 exchange-only=0: 17 mainboard, 10 sme; 6 open, 8 upcoming",
-    "lastOk": "2026-12-16T01:53:13+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30",
-    "carried": true
+    "asOf": "2026-12-16T06:44:18+05:30",
+    "elapsed": 4.56,
+    "calls": 16,
+    "note": "8/10 rows patched via narada; no subscription for: Sillverton Industries, Svatantra Microfin; nse blocked; used fallbacks",
+    "lastOk": "2026-12-16T06:45:41+05:30",
+    "dueBy": "2026-12-16T10:22:00+05:30"
    },
    {
     "area": "listings",
     "method": "yahoo:ok",
     "status": "ok",
     "asOf": "2026-12-15",
-    "elapsed": 11.91,
+    "elapsed": 13.73,
     "calls": 0,
-    "note": "16 names priced, 3 moved to recent, 0 history points; mainboard: 1 patched names not on the board: Gujarat Victory Forging",
-    "lastOk": "2026-12-16T01:53:13+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30",
-    "carried": true
+    "note": "15 names priced, 2 moved to recent, 0 history points",
+    "lastOk": "2026-12-16T06:45:41+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "history",
     "method": "investorgain-566:ok, investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 3.36,
+    "elapsed": 2.92,
     "calls": 2,
     "note": "1435 listings since 2022 (1009 SME); fetched 2026: 332; QIB on file for 127 of 426 mainboard issues; shareholder-quota books frozen for 1",
-    "lastOk": "2026-12-16T01:53:13+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-16T06:45:41+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "tape",
     "method": "nsearchives:ok",
     "status": "ok",
     "asOf": "2026-12-15",
-    "elapsed": 1.45,
-    "calls": 2,
-    "note": "236 listings with an NSE symbol; 1 NSE file(s) read, 175 closes added; 185 trading days on file, 0 still to fill · 96 BSE-only listings; 1 BSE file(s) read, 81 closes added, 185 days on file",
-    "lastOk": "2026-12-16T01:53:13+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30",
-    "carried": true
+    "elapsed": 0.01,
+    "calls": 0,
+    "note": "239 listings with an NSE symbol; 0 NSE file(s) read, 0 closes added; 185 trading days on file, 0 still to fill · 96 BSE-only listings; 0 BSE file(s) read, 0 closes added, 185 days on file",
+    "lastOk": "2026-12-16T06:45:41+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "anchorbook",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 0.0,
-    "calls": 0,
-    "note": "0 anchor books read (0 without an anchor table, 0 failed); 941 on file, 589 partial (feed gave only the first names); 0 of 1435 listings still to fetch",
-    "lastOk": "2026-12-16T01:53:13+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30",
-    "carried": true
+    "elapsed": 3.19,
+    "calls": 3,
+    "note": "3 anchor books read (0 without an anchor table, 0 failed); 944 on file, 589 partial (feed gave only the first names); 0 of 1438 listings still to fetch",
+    "lastOk": "2026-12-16T06:45:41+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "evidence",
     "method": "computed:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 0.08,
+    "elapsed": 0.2,
     "calls": 0,
-    "note": "track records: 941 of 941 anchor books have an outcome; 942 of 1542 investors with 2+; 1435 listings; windows: mainboard 132, SME 224; 4 warnings",
-    "lastOk": "2026-12-16T01:53:13+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30",
-    "carried": true
+    "note": "track records: 941 of 944 anchor books have an outcome; 942 of 1542 investors with 2+; 1435 listings; windows: mainboard 132, SME 224; 4 warnings",
+    "lastOk": "2026-12-16T06:45:41+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "players",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 38.33,
+    "elapsed": 39.6,
     "calls": 54,
-    "note": "53 of 2838 anchor investors read (0 failed); names found for 6 of 23 unlisted issues",
-    "lastOk": "2026-12-16T01:53:13+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30",
-    "carried": true
+    "note": "53 of 2838 anchor investors read (0 failed); names found for 5 of 20 unlisted issues",
+    "lastOk": "2026-12-16T06:45:41+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "parents",
     "method": "yahoo:ok",
     "status": "ok",
     "asOf": "2026-12-14",
-    "elapsed": 7.92,
+    "elapsed": 9.48,
     "calls": 0,
     "note": "5/5 parent prices; 31/35 investor stocks priced",
-    "lastOk": "2026-12-16T01:53:13+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-16T06:45:41+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "filings",
-    "method": "bse_ann:ok, sebi:ok, nse_ann:ok",
+    "method": "bse_ann:ok, sebi:ok, nse_ann:blocked",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 5.65,
+    "elapsed": 3.81,
     "calls": 7,
-    "note": "bse_ann: feed of 0 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: 1085 announcements scanned, 0 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 40 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 13 leads held; 18 rows patched, 15 kept previous stage",
-    "lastOk": "2026-12-16T01:53:13+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30",
-    "carried": true
+    "note": "bse_ann: feed of 4 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: NSE equity lists unavailable (HTTP 403); name flags and parent symbols carried forward; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 40 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 13 leads held; 18 rows patched, 15 kept previous stage",
+    "lastOk": "2026-12-16T06:45:41+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "planner",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 3.17,
+    "elapsed": 2.88,
     "calls": 3,
-    "note": "274 events 2026-12-09..2027-01-30, 23 issues with terms, 12 from the report only",
-    "lastOk": "2026-12-16T01:53:13+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30",
-    "carried": true
+    "note": "274 events 2026-12-09..2027-01-30, 20 issues with terms, 12 from the report only",
+    "lastOk": "2026-12-16T06:45:41+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "offers",
     "method": "bse:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 1.99,
+    "elapsed": 5.2,
     "calls": 3,
-    "note": "bse rows=23: 9 rights, 20 buybacks, 2 ofs, 3 ncd; 20 refreshed, 3 new, 0 closed windows dropped",
-    "lastOk": "2026-12-16T01:53:13+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30",
-    "carried": true
+    "note": "bse rows=23: 9 rights, 20 buybacks, 2 ofs, 3 ncd; 23 refreshed, 0 new, 0 closed windows dropped",
+    "lastOk": "2026-12-16T06:45:41+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "flows",
-    "method": "nse:ok",
-    "status": "ok",
-    "asOf": "2026-12-15",
-    "elapsed": 4.14,
-    "calls": 4,
-    "note": "2026-12-15 already in history; nsdl to 2026-12-15: 12 months, 12 years; FII +1,068 / DII -2,476 Cr",
+    "method": "nse:blocked, nse:blocked",
+    "status": "blocked",
+    "asOf": null,
+    "elapsed": 0.78,
+    "calls": 3,
+    "note": "flows: NSE fiidiiTradeReact is the only source; no fallback exists; kept previous — HTTP 403",
     "lastOk": "2026-12-16T01:53:13+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30",
-    "carried": true
+    "dueBy": null
    },
    {
     "area": "deals",
-    "method": "nsearchives:ok",
-    "status": "ok",
-    "asOf": "2026-12-15",
-    "elapsed": 2.11,
-    "calls": 4,
-    "note": "bulk.csv: 178 deals; block.csv: NO RECORDS; 2 tracked-investor deals of 178; 13 patterns; BSE bulk: 77 deals, 18 in this year's listings; BSE block: 28 deals, 0 in this year's listings; listing deals: 27 of today's 178 deals are in this year's listings (9 stocks); 1295 kept over 60 days; 235 of 332 listings have an NSE symbol; 256 with a BSE code",
+    "method": "nsearchives:blocked, nsearchives:blocked",
+    "status": "blocked",
+    "asOf": null,
+    "elapsed": 0.48,
+    "calls": 2,
+    "note": "bulk.csv: blocked — HTTP 403; block.csv: blocked — HTTP 403; kept previous — HTTP 403",
     "lastOk": "2026-12-16T01:53:13+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30",
-    "carried": true
+    "dueBy": null
    },
    {
     "area": "news",
     "method": "rss:ok",
     "status": "ok",
     "asOf": "2026-12-15T22:53:00+05:30",
-    "elapsed": 0.37,
+    "elapsed": 0.23,
     "calls": 3,
-    "note": "business-standard: 11/35 primary-market items; economic-times: 11/50 primary-market items; moneycontrol-ipo: blocked — HTTP 403; 22 fresh, 25 kept",
-    "lastOk": "2026-12-16T01:53:13+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30",
-    "carried": true
+    "note": "business-standard: 11/35 primary-market items; economic-times: 10/50 primary-market items; moneycontrol-ipo: blocked — HTTP 403; 21 fresh, 25 kept",
+    "lastOk": "2026-12-16T06:45:41+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "logos",
@@ -99532,9 +99524,8 @@
     "elapsed": 0.0,
     "calls": 0,
     "note": "115 logos on file; none to fetch",
-    "lastOk": "2026-12-16T01:53:13+05:30",
-    "dueBy": "2026-12-16T07:28:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-16T06:45:41+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "research layer",
@@ -99546,7 +99537,7 @@
     "area": "run",
     "method": "collector",
     "status": "ok",
-    "note": "40s, 29 calls, 3/3 modules ok"
+    "note": "101s, 111 calls, 16/18 modules ok"
    }
   ],
   "discrepancies": [
@@ -101262,8 +101253,8 @@
    },
    "Sahajanand Medical Technologies (upcoming)": {
     "symbol": "SMT",
-    "value": 515.0,
-    "asOf": "2026-12-15"
+    "value": 495.75,
+    "asOf": "2026-12-14"
    },
    "Indo SMC": {
     "symbol": null,
@@ -139245,7 +139236,7 @@
   },
   "2374": {
    "name": "Svatantra Microfin",
-   "fetchedAt": "2026-12-16T05:42:33+05:30",
+   "fetchedAt": "2026-12-16T06:44:06+05:30",
    "about": [
     "Svatantra Microfin Limited is an NBFC-MFI focused on providing financial services to economically weaker and underserved borrowers across India, primarily through the Joint Liability Group (JLG) lending model, with a strong focus on women borrowers in rural and semi-urban areas. The Company also provides individual loans and operates a secured housing finance business through its subsidiary, SMHFCL. The Company has a geographically diversified pan-India network supported by a technology-enabled and phygital operating model covering borrower acquisition, credit assessment, loan disbursement and collections. Its borrower-centric approach, strong risk management practices, established lender relationships and competitive borrowing costs support its business operations and asset quality. Strengths Large-scale NBFC-MFI business with a geographically diversified network. Strong institutional investor backing and experienced management team. Focus on women borrowers and underserved rural and semi-urban markets. Robust asset quality supported by risk management and collection mechanisms. Competitive borrowing costs backed by strong credit ratings and lender relationships. Technology-enabled and scalable phygital operating model. Diversified lending portfolio, including individual loans and housing finance."
    ],
@@ -139434,6 +139425,13 @@
    },
    "gmpHistory": [
     {
+     "date": "2026-12-16",
+     "gmp": 2.0,
+     "est": 112.0,
+     "pct": 1.82,
+     "kostakSauda": "200/2800"
+    },
+    {
      "date": "2026-12-15",
      "gmp": 2.0,
      "est": 112.0,
@@ -139477,7 +139475,7 @@
   },
   "2514": {
    "name": "Alps Digital Devices",
-   "fetchedAt": "2026-12-16T05:42:33+05:30",
+   "fetchedAt": "2026-12-16T06:44:06+05:30",
    "about": [
     "Alps Digital Devices Limited is engaged in the distribution and wholesale supply of digital devices and accessories across Kerala, Tamil Nadu and the Union Territory of Puducherry. The Company operates as a regional distributor and stockist of a leading global digital device manufacturer, offering a comprehensive range of products, including smartphones, laptops, computers, tablets, smartwatches, earphones, headphones, charging and connectivity accessories, and other related products. It also provides extended warranty and service packages. Its distribution business primarily caters to the general trade segment, serving independent retailers, mobile phone stores, consumer electronics dealers and traditional retail outlets. The Company has progressively expanded its geographical presence across its designated markets. Initially commencing operations in select districts of Kerala, it subsequently established a wider distribution network across the state. In 2023, the Company entered Tamil Nadu, initially covering districts such as Coimbatore, Madurai and Tiruppur, followed by further expansion into other districts of Tamil Nadu and Puducherry in 2024. As of March 31, 2026, its operations were supported by a registered office in Kochi, Kerala, and seven branch offices, serving approximately 1,100 active customers across 54 districts. The Company operates through an asset-light distribution model, leveraging established procurement arrangements and an extensive multi-tier retail network. Its B2B distribution operations enable it to supply products to retailers across Tier I to Tier V cities within its authorised territories. The Company has also received various recognitions from its Principal for its contribution to smartphone distribution, including the 'JAZBAA' Champion Award, 'Experience Champion' recognition in 2024 and the 'JIGAR' Revenue Champ Award in 2026. As of March 31, 2026, the Company employed 87 personnel across various business and operational functions. Its business is supported by experienced Promoters, key managerial personnel, established distribution rights and a well-developed network of retailers across its operating regions. Competitive Strengths Asset-light business model supported by an established distribution framework. Consistent financial performance and business growth. Established procurement arrangements with its Principal. Extensive retailer network and strong market reach. Geographical presence across Kerala, Tamil Nadu and Puducherry. Established distribution rights supported by a multi-tier distribution network."
    ],
@@ -139698,7 +139696,7 @@
    },
    "gmpHistory": [
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "gmp": 0.0,
      "est": 118.0,
      "pct": 0.0,
@@ -139726,7 +139724,7 @@
   },
   "1680": {
    "name": "Dasra Healthcare",
-   "fetchedAt": "2026-12-16T05:42:33+05:30",
+   "fetchedAt": "2026-12-16T06:44:06+05:30",
    "about": [
     "Incorporated on March 27, 2024, as Dasra Healthcare Limited, the Company is engaged in providing multi-speciality healthcare services through its hospital units operating under the name “Krishna Hospital” in Bhilwara and Shahpura, Rajasthan. The Company operates a 150-bed multi-speciality hospital in Bhilwara, offering a range of inpatient, outpatient, diagnostic, surgical, imaging and emergency healthcare services. Its medical specialties include general medicine, emergency medicine, orthopaedics, gynaecology and obstetrics, paediatrics, urology, cardiology, nephrology, neurology, oncology, gastro-intestinal surgery, plastic surgery and joint replacement, among others. The hospital is equipped with advanced medical infrastructure, including a Cath Lab with Live Stent Booster, CT scan, MRI-related diagnostic facilities, echocardiography, colour Doppler, endoscopy, lithotripsy and dialysis facilities, along with SICU, MICU, CCU, NICU and PICU units. It also has an in-house oxygen plant, power backup generators and a 170 KVA rooftop solar power plant. The Company has also established a 50-bed secondary-care hospital at Shahpura, Bhilwara, as a spoke unit of its Krishna Hospital network. The facility provides services across general medicine, obstetrics and gynaecology, orthopaedics, paediatrics, ENT, general surgery, urology and ophthalmology, serving Shahpura and surrounding rural areas. This hub-and-spoke model is intended to improve access to organised healthcare and provide patients with treatment closer to their locations. The Company provides 24-hour emergency care, radiology, laboratory, pharmacy and ambulance services. It is associated with government healthcare schemes and institutions, including the Employees’ State Insurance Corporation (ESIC), Mukhyamantri Ayushmaan Arogya Yojana (MAA) and Rajasthan Government Health Scheme (RGHS), and is empanelled with insurance companies and third-party administrators (TPAs). The Company has applied for accreditation from the National Accreditation Board for Hospitals and Healthcare Providers (NABH). As of the date of the Red Herring Prospectus, the Company had 39 doctors, including 36 full-time and 3 visiting doctors, along with approximately 83 full-time employees and 192 trainees supporting operations across its two hospital units. Competitive Strengths Multi-Speciality Healthcare Services. Advanced Medical Infrastructure and Equipment. Expanding Hospital Network. Hub-and-Spoke Healthcare Model. Ability to Attract and Retain Qualified Medical Professionals. Empanelment with Government Healthcare Schemes and Insurance Providers. Focus on Affordable and Accessible Healthcare."
    ],
@@ -139974,6 +139972,13 @@
    },
    "gmpHistory": [
     {
+     "date": "2026-12-16",
+     "gmp": 25.0,
+     "est": 219.0,
+     "pct": 12.89,
+     "kostakSauda": "11400"
+    },
+    {
      "date": "2026-12-15",
      "gmp": 25.0,
      "est": 219.0,
@@ -140009,7 +140014,7 @@
   },
   "2363": {
    "name": "Meta Tech Ventures",
-   "fetchedAt": "2026-12-16T05:42:33+05:30",
+   "fetchedAt": "2026-12-16T06:44:06+05:30",
    "about": [
     "Meta Tech Ventures Limited operates in the EdTech and Communication Technology sectors through two divisions: Study At Home and LeminAi . Study At Home provides online courses, recorded lectures, e-books, digital study materials, mock tests and professional skill development programs. LeminAi offers SaaS-based communication solutions, including WhatsApp Business API, RCS messaging, chatbots, workflow automation and AI-powered customer engagement services. The company operates through B2C and B2B business models, serving students, businesses and institutions through digital platforms, websites and mobile applications. Strengths Presence across EdTech and Communication Technology segments. Diversified B2C and B2B business model. AI-powered communication and automation solutions. Digital platforms supporting scalable service delivery. Recognised for innovation, including the National Startup Award 2021."
    ],
@@ -140202,6 +140207,13 @@
     "sharesPost": 7953604.0
    },
    "gmpHistory": [
+    {
+     "date": "2026-12-16",
+     "gmp": 8.0,
+     "est": 85.0,
+     "pct": 10.39,
+     "kostakSauda": "9700"
+    },
     {
      "date": "2026-12-15",
      "gmp": 8.0,
@@ -140801,7 +140813,7 @@
   },
   "1814": {
    "name": "Sillverton Industries",
-   "fetchedAt": "2026-12-16T05:42:33+05:30",
+   "fetchedAt": "2026-12-16T06:44:06+05:30",
    "about": [
     "Incorporated in 1995, Sillverton Industries Limited is engaged in the manufacturing and marketing of eco-friendly specialty paper, serving a diverse spectrum of end-use industries through integrated operations. The company’s comprehensive range of paper-based products comprises: Writing and printing paper Kraft paper Cupstock paper Other specialised grade papers As of December 31, 2024, the company has successfully manufactured and supplied over 265 active varieties of paper and related products during the period from April 1, 2021 to December 31, 2024, reflecting the adaptability of its product portfolio. The product offerings find applications across: Retail, corporate, educational, and government sectors Packaging, FMCG, and secondary packaging Food and beverage packaging, secondary and liquid packaging for quick service restaurants Label and stationery solutions Packaging for the pharmaceutical sector, among others The manufacturing facility is spread across 251,502 square meters (~58.92 acres) and is located at Muzaffarnagar, Uttar Pradesh. Sillverton Industries has a pan-India presence, with products being sold in 22 states including, not limited to, New Delhi, Uttar Pradesh, Punjab, Bihar, Madhya Pradesh, West Bengal, Maharashtra, and Gujarat. As of the date of this Draft Red Herring Prospectus, the company supplies products directly to 227 authorized dealers and distributors, who in turn sell to a broad spectrum of end-use customers. The distribution network includes a total of 191 dealers strategically located across key regions to ensure strong market penetration. As of May 31, 2025, Sillverton Industries employed 953 permanent employees. Competitive Strengths: Diversified and continuously expanding paper-based product portfolio with wide industry application A comprehensive distribution network enabling access to diverse industries Strategically located, integrated facilities resulting in quality products and cost and operational efficiencies Focus on sustainability and recycling capabilities Experienced promoters with a legacy of industry presence demonstrating execution capabilities Financially stable business model"
    ],
@@ -141041,6 +141053,13 @@
    },
    "gmpHistory": [
     {
+     "date": "2026-12-16",
+     "gmp": 10.0,
+     "est": 82.0,
+     "pct": 13.89,
+     "kostakSauda": "1600/22400"
+    },
+    {
      "date": "2026-12-15",
      "gmp": 10.0,
      "est": 82.0,
@@ -141084,7 +141103,7 @@
   },
   "2404": {
    "name": "Paptech Corp",
-   "fetchedAt": "2026-12-16T05:42:33+05:30",
+   "fetchedAt": "2026-12-16T06:44:06+05:30",
    "about": [
     "Paptech Corp Limited is engaged in paper processing and wholesale trading, specialising in the conversion of paper reels into precision-sized sheets and the distribution of paper reels and sheets. The Company offers customised paper and paperboard products tailored to customer specifications, including dimensions, paper grades and grammage (GSM). Its processing operations include converting large paper reels into accurately cut sheets and made-to-order sizes, while its trading segment supplies paper reels and finished paper sheets in wholesale quantities. The Company primarily caters to small and medium-sized enterprises (SMEs) that require flexible order quantities and customised paper dimensions, which may not be readily available through direct procurement from paper mills. It procures raw materials from a network of domestic paper manufacturers and international suppliers, providing access to a broad selection of paper grades and product specifications. Manufacturing and Warehousing Infrastructure The Company operates two paper processing facilities, each supported by an attached warehouse, located in Bhiwandi, Maharashtra, and Ahmedabad, Gujarat. In addition, it maintains three standalone warehouses, comprising one facility in Bhiwandi and two in Ahmedabad. The locations provide proximity to major packaging industry clusters in Western India, allowing the Company to keep inventory readily accessible to customers and facilitate timely order processing and delivery. Its operations are structured around two principal business segments: paper processing and wholesale trading. This integrated business model enables it to address diverse procurement needs, from large-volume paper reel supplies to smaller orders involving customised sheet sizes. For the three-month period ended June 30, 2026, wholesale trading accounted for 54.28% of revenue, while the processing segment contributed the remaining 45.72%. Technology and Customer Ordering Platform Paptech Corp Limited has developed an in-house digital platform available through a mobile application to streamline customer interactions and order management. Customers can use the application to specify their paper requirements, submit orders for standard products or customised sheet sizes, monitor order progress through processing and dispatch, and conveniently reorder products using specifications saved from earlier transactions. The platform facilitates a more organised ordering process and supports customer retention through simplified repeat purchasing. Competitive Strengths Established in-house capabilities for processing paper reels into precision-cut sheets. Dual-revenue business structure combining paper processing and wholesale distribution. Digital ordering platform supporting customer convenience and efficient order management. Processing facilities and warehouses positioned close to key packaging industry centres. Inventory management practices designed to support product availability and timely deliveries. Procurement relationships with domestic paper mills and international suppliers. Ability to fulfil customised paper requirements and flexible order volumes for SMEs."
    ],
@@ -141316,7 +141335,7 @@
    },
    "gmpHistory": [
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "gmp": 0.0,
      "est": 100.0,
      "pct": 0.0,
@@ -142524,6 +142543,13 @@
      "ticketCr": 28.04
     },
     {
+     "id": "9654",
+     "name": "SOCIETE GENERALE-ODI",
+     "ipos": 165,
+     "investedCr": 2876.43,
+     "ticketCr": 17.43
+    },
+    {
      "id": "15758",
      "name": "ADITYA BIRLA SUN LIFE INSURANCE CO.LTD.",
      "ipos": 127,
@@ -142668,15 +142694,6 @@
      "ticketCr": 12.78
     }
    ],
-   "2051": [
-    {
-     "id": "4394",
-     "name": "GOLDMAN SACHS BANK EUROPE SE-ODI",
-     "ipos": 15,
-     "investedCr": 1168.57,
-     "ticketCr": 77.9
-    }
-   ],
    "2514": [
     {
      "id": "6933",
@@ -142706,7 +142723,6 @@
    "2374": "Svatantra Microfin",
    "2319": "Social Worth Technologies",
    "2381": "Atomberg Technologies",
-   "2051": "InCred Holdings",
    "2514": "Alps Digital Devices"
   },
   "frozen": {
@@ -143801,10 +143817,38 @@
     "of": 53,
     "names": [],
     "frozenOn": "2026-12-15"
+   },
+   "2051": {
+    "name": "InCred Holdings",
+    "sme": false,
+    "listedOn": "2026-12-16",
+    "large": 1,
+    "of": 53,
+    "names": [
+     "GOLDMAN SACHS BANK EUROPE SE-ODI"
+    ],
+    "frozenOn": "2026-12-16"
+   },
+   "2391": {
+    "name": "Aditya Creative Ornaments",
+    "sme": true,
+    "listedOn": "2026-12-16",
+    "large": 0,
+    "of": 53,
+    "names": [],
+    "frozenOn": "2026-12-16"
+   },
+   "1614": {
+    "name": "Veritas Finance",
+    "sme": false,
+    "listedOn": "2026-12-16",
+    "large": 0,
+    "of": 53,
+    "names": [],
+    "frozenOn": "2026-12-16"
    }
   },
   "covered": [
-   "1614",
    "1680",
    "1814",
    "1913",
@@ -143813,7 +143857,6 @@
    "1976",
    "2002",
    "2040",
-   "2051",
    "2095",
    "2221",
    "2308",
@@ -143824,7 +143867,6 @@
    "2374",
    "2381",
    "2390",
-   "2391",
    "2404",
    "2514"
   ],
@@ -144007,7 +144049,7 @@
   ]
  },
  "tape": {
-  "asOf": "2026-12-16T01:52:06+05:30",
+  "asOf": "2026-12-16T06:44:34+05:30",
   "dates": [
    "2026-03-16",
    "2026-03-17",
@@ -144212,7 +144254,10 @@
   "names": {
    "Mehta Hitech": "MEHTAHITEC",
    "Milestone Gears": "MILEGEARS",
+   "InCred Holdings": "INCRDFIN",
+   "Veritas Finance": "VERITASFIN",
    "Mother Agri Food": "MOTHERAGRI",
+   "Aditya Creative Ornaments": "ACOL",
    "Cloud Interiors": "CLOUD",
    "Yogiraj Powertech": "YOGIRAJ",
    "Gujarat Victory Forging": "GUJVICTORY",
@@ -144447,7 +144492,7 @@
    "Victory Electric Vehicles": "VICTORYEV",
    "E to E Transportation Infrastructure": "E2ERAIL"
   },
-  "n": 236,
+  "n": 239,
   "bse": {
    "dates": [
     "2026-03-16",
@@ -144753,7 +144798,7 @@
  },
  "anchorBooks": {
   "asOf": "2026-12-16",
-  "n": 941,
+  "n": 944,
   "books": {
    "1782": {
     "name": "Shakti Polytarp",
@@ -210269,6 +210314,371 @@
     ],
     "complete": true,
     "fetchedOn": "2026-12-15"
+   },
+   "2051": {
+    "name": "InCred Holdings",
+    "sme": false,
+    "listedOn": "2026-12-16",
+    "bidDate": "2026-12-08",
+    "price": 130.0,
+    "pctQib": 60.35,
+    "locked30": 17123645.0,
+    "locked90": 17123646.0,
+    "totalShares": 34247291.0,
+    "rows": [
+     {
+      "name": "SBI CHILDREN'S FUND-INVESTMENT PLAN",
+      "shares": 5961600.0,
+      "amtCr": 77.5,
+      "pctAlloc": 17.41,
+      "pctIssue": 5.19,
+      "key": "SBI CHILDREN S FUND INVESTMENT PLAN"
+     },
+     {
+      "name": "QSIF ACTIVE ASSET ALLOCATOR LONG-SHORT FUND",
+      "shares": 4615410.0,
+      "amtCr": 60.0,
+      "pctAlloc": 13.48,
+      "pctIssue": 4.02,
+      "key": "QSIF ACTIVE ASSET ALLOCATOR LONG SHORT FUND"
+     },
+     {
+      "name": "BLACKROCK GLOBAL FUNDS-INDIA FUND",
+      "shares": 2339330.0,
+      "amtCr": 30.41,
+      "pctAlloc": 6.83,
+      "pctIssue": 2.04,
+      "key": "BLACKROCK GLOBAL FUNDS INDIA FUND"
+     },
+     {
+      "name": "BLACKROCK EMERGING FRONTIERS MASTER FUND LTD.",
+      "shares": 2044815.0,
+      "amtCr": 26.58,
+      "pctAlloc": 5.97,
+      "pctIssue": 1.78,
+      "key": "BLACKROCK EMERGING FRONTIERS MASTER FUND"
+     },
+     {
+      "name": "BNP PARIBAS FINANCIAL MARKETS-ODI",
+      "shares": 1192895.0,
+      "amtCr": 15.51,
+      "pctAlloc": 3.48,
+      "pctIssue": 1.04,
+      "key": "BNP PARIBAS FINANCIAL MARKETS ODI"
+     },
+     {
+      "name": "SOCIETE GENERALE-ODI",
+      "shares": 3076940.0,
+      "amtCr": 40.0,
+      "pctAlloc": 8.98,
+      "pctIssue": 2.68,
+      "key": "SOCIETE GENERALE ODI"
+     },
+     {
+      "name": "SBI LIFE INSURANCE CO.LTD.",
+      "shares": 1923145.0,
+      "amtCr": 25.0,
+      "pctAlloc": 5.62,
+      "pctIssue": 1.67,
+      "key": "SBI LIFE INSURANCE"
+     },
+     {
+      "name": "GOVERNMENT PENSION FUND GLOBAL",
+      "shares": 1538470.0,
+      "amtCr": 20.0,
+      "pctAlloc": 4.49,
+      "pctIssue": 1.34,
+      "key": "GOVERNMENT PENSION FUND GLOBAL"
+     },
+     {
+      "name": "3P INDIA EQUITY FUND I M",
+      "shares": 1538470.0,
+      "amtCr": 20.0,
+      "pctAlloc": 4.49,
+      "pctIssue": 1.34,
+      "key": "3P INDIA EQUITY FUND I M"
+     },
+     {
+      "name": "ICICI PRUDENTIAL LIFE INSURANCE CO.LTD.",
+      "shares": 1538470.0,
+      "amtCr": 20.0,
+      "pctAlloc": 4.49,
+      "pctIssue": 1.34,
+      "key": "ICICI PRUDENTIAL LIFE INSURANCE"
+     },
+     {
+      "name": "ABU DHABI INVESTMENT AUTHORITY-MONSOON",
+      "shares": 1153910.0,
+      "amtCr": 15.0,
+      "pctAlloc": 3.37,
+      "pctIssue": 1.0,
+      "key": "ABU DHABI INVESTMENT AUTHORITY MONSOON"
+     },
+     {
+      "name": "EDELWEISS RECENTLY LISTED IPO FUND",
+      "shares": 1153910.0,
+      "amtCr": 15.0,
+      "pctAlloc": 3.37,
+      "pctIssue": 1.0,
+      "key": "EDELWEISS RECENTLY LISTED IPO FUND"
+     },
+     {
+      "name": "KOTAK MAHINDRA LIFE INSURANCE CO.LTD.",
+      "shares": 1153910.0,
+      "amtCr": 15.0,
+      "pctAlloc": 3.37,
+      "pctIssue": 1.0,
+      "key": "KOTAK MAHINDRA LIFE INSURANCE"
+     },
+     {
+      "name": "ABAKKUS FLEXI EDGE FUND 1",
+      "shares": 1153910.0,
+      "amtCr": 15.0,
+      "pctAlloc": 3.37,
+      "pctIssue": 1.0,
+      "key": "ABAKKUS FLEXI EDGE FUND 1"
+     },
+     {
+      "name": "BARODA BNP PARIBAS LARGE & MID CAP FUND",
+      "shares": 1153910.0,
+      "amtCr": 15.0,
+      "pctAlloc": 3.37,
+      "pctIssue": 1.0,
+      "key": "BARODA BNP PARIBAS LARGE MID CAP FUND"
+     },
+     {
+      "name": "FLORIDA RETIREMENT SYSTEM-ALLSPRING GLOBAL INVESTMENTS,LLC (EMSC)",
+      "shares": 769235.0,
+      "amtCr": 10.0,
+      "pctAlloc": 2.25,
+      "pctIssue": 0.67,
+      "key": "FLORIDA RETIREMENT SYSTEM ALLSPRING GLOBAL INVESTMENTS LLC"
+     },
+     {
+      "name": "OPTIMIX WHOLESALE GLOBAL EMERGING MARKETS SHARE TRUST",
+      "shares": 769235.0,
+      "amtCr": 10.0,
+      "pctAlloc": 2.25,
+      "pctIssue": 0.67,
+      "key": "OPTIMIX WHOLESALE GLOBAL EMERGING MARKETS SHARE TRUST"
+     },
+     {
+      "name": "GOLDMAN SACHS BANK EUROPE SE-ODI",
+      "shares": 769235.0,
+      "amtCr": 10.0,
+      "pctAlloc": 2.25,
+      "pctIssue": 0.67,
+      "key": "GOLDMAN SACHS BANK EUROPE SE ODI"
+     },
+     {
+      "name": "TRUST MF MULTI CAP FUND",
+      "shares": 400491.0,
+      "amtCr": 5.21,
+      "pctAlloc": 1.17,
+      "pctIssue": 0.35,
+      "key": "TRUST MF MULTI CAP FUND"
+     }
+    ],
+    "complete": true,
+    "fetchedOn": "2026-12-16"
+   },
+   "1614": {
+    "name": "Veritas Finance",
+    "sme": false,
+    "listedOn": "2026-12-16",
+    "bidDate": "2026-12-08",
+    "price": 351.0,
+    "pctQib": 60.0,
+    "locked30": 5057998.0,
+    "locked90": 5057999.0,
+    "totalShares": 10115997.0,
+    "rows": [
+     {
+      "name": "ICICI PRUDENTIAL SMALLCAP FUND",
+      "shares": 1424514.0,
+      "amtCr": 50.0,
+      "pctAlloc": 14.08,
+      "pctIssue": 4.22,
+      "key": "ICICI PRUDENTIAL SMALLCAP FUND"
+     },
+     {
+      "name": "AXIS SMALL CAP FUND",
+      "shares": 1424514.0,
+      "amtCr": 50.0,
+      "pctAlloc": 14.08,
+      "pctIssue": 4.22,
+      "key": "AXIS SMALL CAP FUND"
+     },
+     {
+      "name": "WHITEOAK CAPITAL FLEXI CAP FUND",
+      "shares": 551208.0,
+      "amtCr": 19.35,
+      "pctAlloc": 5.45,
+      "pctIssue": 1.63,
+      "key": "WHITEOAK CAPITAL FLEXI CAP FUND"
+     },
+     {
+      "name": "WHITEOAK CAPITAL MID CAP FUND",
+      "shares": 449526.0,
+      "amtCr": 15.78,
+      "pctAlloc": 4.44,
+      "pctIssue": 1.33,
+      "key": "WHITEOAK CAPITAL MID CAP FUND"
+     },
+     {
+      "name": "WHITEOAK CAPITAL MULTI CAP FUND",
+      "shares": 252336.0,
+      "amtCr": 8.86,
+      "pctAlloc": 2.49,
+      "pctIssue": 0.75,
+      "key": "WHITEOAK CAPITAL MULTI CAP FUND"
+     },
+     {
+      "name": "WHITEOAK CAPITAL EQUITY FUND-II",
+      "shares": 142464.0,
+      "amtCr": 5.0,
+      "pctAlloc": 1.41,
+      "pctIssue": 0.42,
+      "key": "WHITEOAK CAPITAL EQUITY FUND II"
+     },
+     {
+      "name": "WHITEOAK CAPITAL AGGRESSIVE HYBRID FUND",
+      "shares": 28980.0,
+      "amtCr": 1.02,
+      "pctAlloc": 0.29,
+      "pctIssue": 0.09,
+      "key": "WHITEOAK CAPITAL AGGRESSIVE HYBRID FUND"
+     },
+     {
+      "name": "360 ONE BEST IN CLASS",
+      "shares": 984357.0,
+      "amtCr": 34.55,
+      "pctAlloc": 9.73,
+      "pctIssue": 2.92,
+      "key": "360 ONE BEST IN CLASS"
+     },
+     {
+      "name": "MIRAE ASSET BANKING & FINANCIAL SERVICES FUND",
+      "shares": 854700.0,
+      "amtCr": 30.0,
+      "pctAlloc": 8.45,
+      "pctIssue": 2.53,
+      "key": "MIRAE ASSET BANKING FINANCIAL SERVICES FUND"
+     },
+     {
+      "name": "QSIF EQUITY EX-TOP 100 LONG-SHORT FUND",
+      "shares": 854700.0,
+      "amtCr": 30.0,
+      "pctAlloc": 8.45,
+      "pctIssue": 2.53,
+      "key": "QSIF EQUITY EX TOP 100 LONG SHORT FUND"
+     },
+     {
+      "name": "ABAKKUS FOUR2EIGHT OPPORTUNITIES FUND",
+      "shares": 712236.0,
+      "amtCr": 25.0,
+      "pctAlloc": 7.04,
+      "pctIssue": 2.11,
+      "key": "ABAKKUS FOUR2EIGHT OPPORTUNITIES FUND"
+     },
+     {
+      "name": "ICICI PRUDENTIAL LIFE INSURANCE CO.LTD.",
+      "shares": 626808.0,
+      "amtCr": 22.0,
+      "pctAlloc": 6.2,
+      "pctIssue": 1.86,
+      "key": "ICICI PRUDENTIAL LIFE INSURANCE"
+     },
+     {
+      "name": "BANDHAN FINANCIAL SERVICES FUND",
+      "shares": 316554.0,
+      "amtCr": 11.11,
+      "pctAlloc": 3.13,
+      "pctIssue": 0.94,
+      "key": "BANDHAN FINANCIAL SERVICES FUND"
+     },
+     {
+      "name": "BANDHAN BUSINESS CYCLE FUND",
+      "shares": 110796.0,
+      "amtCr": 3.89,
+      "pctAlloc": 1.1,
+      "pctIssue": 0.33,
+      "key": "BANDHAN BUSINESS CYCLE FUND"
+     },
+     {
+      "name": "EDELWEISS RECENTLY LISTED IPO FUND",
+      "shares": 385140.0,
+      "amtCr": 13.52,
+      "pctAlloc": 3.81,
+      "pctIssue": 1.14,
+      "key": "EDELWEISS RECENTLY LISTED IPO FUND"
+     },
+     {
+      "name": "SINGULARITY LARGE VALUE FUND III",
+      "shares": 427350.0,
+      "amtCr": 15.0,
+      "pctAlloc": 4.22,
+      "pctIssue": 1.27,
+      "key": "SINGULARITY LARGE VALUE FUND III"
+     },
+     {
+      "name": "SPARK MIDAS INVESTMENT FUND I",
+      "shares": 427350.0,
+      "amtCr": 15.0,
+      "pctAlloc": 4.22,
+      "pctIssue": 1.27,
+      "key": "SPARK MIDAS INVESTMENT FUND I"
+     },
+     {
+      "name": "SOCIETE GENERALE-ODI",
+      "shares": 142464.0,
+      "amtCr": 5.0,
+      "pctAlloc": 1.41,
+      "pctIssue": 0.42,
+      "key": "SOCIETE GENERALE ODI"
+     }
+    ],
+    "complete": true,
+    "fetchedOn": "2026-12-16"
+   },
+   "2391": {
+    "name": "Aditya Creative Ornaments",
+    "sme": true,
+    "listedOn": "2026-12-16",
+    "bidDate": "2026-12-08",
+    "price": 106.0,
+    "pctQib": 59.98,
+    "locked30": 295800.0,
+    "locked90": 295800.0,
+    "totalShares": 591600.0,
+    "rows": [
+     {
+      "name": "MD MULTITRADE SCHEME I",
+      "shares": 189600.0,
+      "amtCr": 2.01,
+      "pctAlloc": 32.05,
+      "pctIssue": 3.65,
+      "key": "MD MULTITRADE SCHEME I"
+     },
+     {
+      "name": "KRUSHNAM NEXUS CAPITAL TRUST-KRUSHNAM NEXUS CAPITAL SCHEME 1",
+      "shares": 189600.0,
+      "amtCr": 2.01,
+      "pctAlloc": 32.05,
+      "pctIssue": 3.65,
+      "key": "KRUSHNAM NEXUS CAPITAL TRUST KRUSHNAM NEXUS CAPITAL SCHEME 1"
+     },
+     {
+      "name": "ZEAL GLOBAL OPPORTUNITIES FUND",
+      "shares": 212400.0,
+      "amtCr": 2.25,
+      "pctAlloc": 35.9,
+      "pctIssue": 4.09,
+      "key": "ZEAL GLOBAL OPPORTUNITIES FUND"
+     }
+    ],
+    "complete": true,
+    "fetchedOn": "2026-12-16"
    }
   },
   "none": {
@@ -210770,7 +211180,7 @@
  },
  "trackRecords": {
   "asOf": "2026-12-16",
-  "booksOn": 941,
+  "booksOn": 944,
   "withOutcome": 941,
   "investors": 1542,
   "minRows": 2,
@@ -318102,82 +318512,6 @@
    }
   ],
   "issues": {
-   "2051": {
-    "name": "InCred Holdings",
-    "sme": false,
-    "status": "Closed",
-    "open": "2026-12-09",
-    "close": "2026-12-11",
-    "allotment": "2026-12-14",
-    "refund": "2026-12-15",
-    "listing": "2026-12-16",
-    "blocks": {
-     "retail": {
-      "amount": 14950,
-      "shares": 115,
-      "lots": 1
-     },
-     "snii": {
-      "amount": 209300,
-      "shares": 1610,
-      "lots": 14
-     },
-     "bnii": {
-      "amount": 1001650,
-      "shares": 7705,
-      "lots": 67
-     },
-     "employee": {
-      "amount": 14950,
-      "shares": 115,
-      "lots": 1,
-      "offered": 847458
-     }
-    },
-    "releaseDate": "2026-12-15",
-    "releaseSrc": "refund",
-    "blockedDays": 4,
-    "fundReuse": [],
-    "lockIn30": "2027-01-13",
-    "lockIn90": "2027-03-14",
-    "retailSlots": 347436,
-    "retailSizeCr": 520.0
-   },
-   "1614": {
-    "name": "Veritas Finance",
-    "sme": false,
-    "status": "Closed",
-    "open": "2026-12-09",
-    "close": "2026-12-11",
-    "allotment": "2026-12-14",
-    "refund": "2026-12-15",
-    "listing": "2026-12-16",
-    "blocks": {
-     "retail": {
-      "amount": 14742,
-      "shares": 42,
-      "lots": 1
-     },
-     "snii": {
-      "amount": 206388,
-      "shares": 588,
-      "lots": 14
-     },
-     "bnii": {
-      "amount": 1002456,
-      "shares": 2856,
-      "lots": 68
-     }
-    },
-    "releaseDate": "2026-12-15",
-    "releaseSrc": "refund",
-    "blockedDays": 4,
-    "fundReuse": [],
-    "lockIn30": "2027-01-13",
-    "lockIn90": "2027-03-14",
-    "retailSlots": 280999,
-    "retailSizeCr": 415.0
-   },
    "1929": {
     "name": "Lalbaba Engineering",
     "sme": false,
@@ -318631,39 +318965,6 @@
      "2374"
     ]
    },
-   "2391": {
-    "name": "Aditya Creative Ornaments",
-    "sme": true,
-    "status": "Closed",
-    "open": "2026-12-09",
-    "close": "2026-12-11",
-    "allotment": "2026-12-14",
-    "refund": "2026-12-15",
-    "listing": "2026-12-16",
-    "blocks": {
-     "retail": {
-      "amount": 254400,
-      "shares": 2400,
-      "lots": 2
-     },
-     "snii": {
-      "amount": 254400,
-      "shares": 3600,
-      "lots": 3
-     },
-     "bnii": {
-      "amount": 1017600,
-      "shares": 3600,
-      "lots": 3
-     }
-    },
-    "releaseDate": "2026-12-15",
-    "releaseSrc": "refund",
-    "blockedDays": 4,
-    "fundReuse": [],
-    "lockIn30": "2027-01-13",
-    "lockIn90": "2027-03-14"
-   },
    "1976": {
     "name": "Sobo Films Holdings",
     "sme": true,
@@ -319038,7 +319339,7 @@
    },
    "ig607": {
     "rows": 14,
-    "matched": 14
+    "matched": 12
    }
   }
  },
