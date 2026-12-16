@@ -1,6 +1,6 @@
 {
  "meta": {
-  "asOf": "2026-12-16T17:38:57+05:30",
+  "asOf": "2026-12-16T17:57:28+05:30",
   "awaitingData": [
    "ILJIN Electronics",
    "SJVN Green Energy",
@@ -18,7 +18,7 @@
    "Bajaj Energy",
    "Gretex Share Broking"
   ],
-  "label": "16 Dec 2026, 17:38 IST",
+  "label": "16 Dec 2026, 17:57 IST",
   "marketNotes": [
    "9 Sep refresh: Trendlyne MCP attached (7 calls — 8 parent prices at the 8 Sep close, SAST logs for RELIANCE, COALINDIA, EDELWEISS, HEROMOTOCO). Collector feed still unconfigured. Superinvestor move prices and the quota pipeline are carried from 8 Sep.",
    "Six mainboard issues opened today (ARCIL, LCC Projects, Karamtara, Rentomojo, Manipal Payment, Steamhouse) plus SME Amtech Esters, Vinod Texworld and Infrax Renewable. Pranav Constructions and Apana Logistics close today; Qualiance International closed 8 Sep and lists 11 Sep.",
@@ -39,10 +39,10 @@
   ],
   "quotaSourceNote": "Quota pipeline fully re-verified 7 Sep 2026 (Monday sweep: every approved/DRHP/awaited row, last-10-day search, plus a new-filing search for listed-parent subsidiaries) against dated reports (Business Standard, Business Today, Moneycontrol, ET, Upstox, SEBI/BSE filings); source links on each row.",
   "unresolved": [
-   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics",
    "[gmp] gmp: no grey-market print found for open issue Alps Digital Devices",
    "[gmp] gmp: no grey-market print found for open issue Paptech Corp",
-   "[details] no InvestorGain record matched (name + opening date): Oravel Stays"
+   "[details] no InvestorGain record matched (name + opening date): Oravel Stays",
+   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics"
   ]
  },
  "expected": [
@@ -1978,6 +1978,16 @@
    "shares": 103,
    "price": 145.0,
    "listDate": "2026-12-31"
+  },
+  "Neptune Holidays": {
+   "shares": 1600,
+   "price": 72.0,
+   "listDate": "2026-12-29"
+  },
+  "Ecofuel Systems India": {
+   "shares": 1200,
+   "price": 108.0,
+   "listDate": "2026-12-29"
   }
  },
  "mainboard": [
@@ -2014,7 +2024,7 @@
    },
    "listingPrice": 264.0,
    "listingGainPct": 10.0,
-   "currentPrice": 256.5,
+   "currentPrice": 256.43,
    "sources": [
     "InvestorGain IPO list"
    ],
@@ -2170,7 +2180,7 @@
    },
    "listingPrice": 228.01,
    "listingGainPct": 2.71,
-   "currentPrice": 225.18,
+   "currentPrice": 222.81,
    "sources": [
     "InvestorGain IPO list"
    ],
@@ -2318,7 +2328,7 @@
    },
    "listingPrice": 129.8,
    "listingGainPct": -0.15,
-   "currentPrice": 130.4,
+   "currentPrice": 141.09,
    "sources": [
     "InvestorGain IPO list"
    ],
@@ -2476,7 +2486,7 @@
    },
    "listingPrice": 325.0,
    "listingGainPct": -7.41,
-   "currentPrice": 335.9,
+   "currentPrice": 312.8,
    "sources": [
     "InvestorGain IPO list"
    ],
@@ -2911,15 +2921,17 @@
    "ofsCr": 904.57,
    "gmp": 47.0,
    "gmpPct": 37.01,
-   "gmpTrend": "down",
+   "gmpTrend": "flat",
    "sub": {
-    "qib": 143.61,
-    "nii": 146.41,
+    "qib": 143.64,
+    "nii": 146.42,
+    "bnii": 160.69,
+    "snii": 117.89,
     "retail": 82.16,
-    "total": 132.55,
     "employee": 22.68,
-    "asOf": "2026-12-15T19:00:00+05:30",
-    "src": "nse"
+    "total": 132.57,
+    "asOf": "2026-12-16T17:55:46+05:30",
+    "src": "narada"
    },
    "shareholderQuota": {
     "flag": false,
@@ -3049,7 +3061,7 @@
      "received": 6224892,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T17:38:47+05:30"
+    "asOf": "2026-12-16T17:55:46+05:30"
    }
   },
   {
@@ -3067,17 +3079,19 @@
    "issueSizeCr": 3629.27,
    "freshCr": null,
    "ofsCr": null,
-   "gmp": 0.5,
-   "gmpPct": 3.85,
-   "gmpTrend": "flat",
+   "gmp": 0.3,
+   "gmpPct": 2.31,
+   "gmpTrend": "down",
    "sub": {
-    "qib": 1.58,
-    "nii": 1.46,
-    "retail": 2.64,
-    "total": 1.74,
-    "employee": 13.11,
-    "asOf": "2026-12-15T19:00:00+05:30",
-    "src": "nse"
+    "qib": 1.71,
+    "nii": 1.58,
+    "bnii": 1.36,
+    "snii": 2.04,
+    "retail": 2.86,
+    "employee": 14.31,
+    "total": 1.89,
+    "asOf": "2026-12-16T17:55:46+05:30",
+    "src": "narada"
    },
    "shareholderQuota": null,
    "listingPrice": null,
@@ -3127,15 +3141,10 @@
      "received": 488677,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T17:38:53+05:30"
+    "asOf": "2026-12-16T17:55:46+05:30"
    },
    "gmpSrc": "ipowatch",
-   "gmpWitness": {
-    "src": "ipowatch",
-    "gmp": 0.3,
-    "gmpPct": 2.31,
-    "agree": null
-   }
+   "gmpWitness": null
   },
   {
    "name": "Oyo",
@@ -3156,13 +3165,15 @@
    "gmpPct": 0.0,
    "gmpTrend": "down",
    "sub": {
-    "qib": 1.58,
-    "nii": 1.46,
-    "retail": 2.64,
-    "total": 1.74,
-    "employee": 13.11,
-    "asOf": "2026-12-15T19:00:00+05:30",
-    "src": "nse"
+    "qib": 1.71,
+    "nii": 1.58,
+    "bnii": 1.36,
+    "snii": 2.04,
+    "retail": 2.86,
+    "employee": 14.31,
+    "total": 1.89,
+    "asOf": "2026-12-16T17:55:46+05:30",
+    "src": "narada"
    },
    "shareholderQuota": {
     "flag": false,
@@ -3292,7 +3303,7 @@
      "received": 488677,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T17:38:54+05:30"
+    "asOf": "2026-12-16T17:55:46+05:30"
    }
   },
   {
@@ -3315,11 +3326,13 @@
    "gmpTrend": "flat",
    "sub": {
     "qib": 0.75,
-    "nii": 2.47,
-    "retail": 0.62,
-    "total": 1.06,
-    "asOf": "2026-12-16T17:00:00+05:30",
-    "src": "nse"
+    "nii": 2.56,
+    "bnii": 3.37,
+    "snii": 0.93,
+    "retail": 0.64,
+    "total": 1.09,
+    "asOf": "2026-12-16T17:55:47+05:30",
+    "src": "narada"
    },
    "shareholderQuota": {
     "flag": false,
@@ -3337,7 +3350,7 @@
    "igId": "1814",
    "bseIpoNo": "8147",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-16T17:38:29+05:30",
+   "igFetchedAt": "2026-12-16T17:55:32+05:30",
    "refund": "2026-12-22",
    "sector": "Paper & Paper Products",
    "anchorShares": 17708332,
@@ -3359,9 +3372,9 @@
      "lots": 67
     }
    },
-   "gmpAsOf": "2026-12-16T17:02:00+05:30",
+   "gmpAsOf": "2026-12-16T17:37:00+05:30",
    "gmpEve": 6.0,
-   "gmpEveAsOf": "2026-12-16T17:02:00+05:30",
+   "gmpEveAsOf": "2026-12-16T17:37:00+05:30",
    "facts": {
     "sector": "Paper & Paper Products",
     "listingAt": "BSE, NSE",
@@ -3431,7 +3444,7 @@
      "received": 57093,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T17:38:55+05:30"
+    "asOf": "2026-12-16T17:55:47+05:30"
    }
   },
   {
@@ -3453,13 +3466,15 @@
    "gmpPct": 0.91,
    "gmpTrend": "flat",
    "sub": {
-    "qib": 1.07,
+    "qib": 1.13,
     "nii": 0.05,
-    "retail": 0.11,
-    "total": 0.37,
-    "employee": 0.37,
-    "asOf": "2026-12-16T17:00:00+05:30",
-    "src": "nse"
+    "bnii": 0.03,
+    "snii": 0.1,
+    "retail": 0.12,
+    "employee": 0.39,
+    "total": 0.39,
+    "asOf": "2026-12-16T17:55:47+05:30",
+    "src": "narada"
    },
    "shareholderQuota": {
     "flag": false,
@@ -3477,7 +3492,7 @@
    "igId": "2374",
    "bseIpoNo": "8148",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-16T17:38:29+05:30",
+   "igFetchedAt": "2026-12-16T17:55:32+05:30",
    "sector": "Microfinance Institutions",
    "anchorShares": 57351817,
    "logo": "svatantra-microfin-limited-logo.png",
@@ -3538,9 +3553,9 @@
      "offered": 1210000
     }
    },
-   "gmpAsOf": "2026-12-16T17:02:00+05:30",
+   "gmpAsOf": "2026-12-16T17:37:00+05:30",
    "gmpEve": 1.0,
-   "gmpEveAsOf": "2026-12-16T17:02:00+05:30",
+   "gmpEveAsOf": "2026-12-16T17:37:00+05:30",
    "gmpSrc": "investorgain",
    "gmpWitness": {
     "src": "ipowatch",
@@ -3584,7 +3599,7 @@
      "received": 37068,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T17:38:55+05:30"
+    "asOf": "2026-12-16T17:55:47+05:30"
    }
   },
   {
@@ -3698,7 +3713,7 @@
    "ofsCr": 3672.8,
    "gmp": 90.0,
    "gmpPct": 21.18,
-   "gmpTrend": "up",
+   "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
     "flag": false,
@@ -4151,6 +4166,205 @@
    "gmpAsOf": "2026-12-16T15:28:00+05:30",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-12-16T15:28:00+05:30"
+  },
+  {
+   "name": "Krishna Buildspace",
+   "slug": "krishna-buildspace",
+   "type": "Mainboard",
+   "status": "Upcoming",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "allotment": "2026-12-28",
+   "listing": "2026-12-30",
+   "bandLow": null,
+   "bandHigh": null,
+   "lotSize": null,
+   "issueSizeCr": 0.99,
+   "freshCr": null,
+   "ofsCr": null,
+   "gmp": null,
+   "gmpPct": null,
+   "gmpTrend": null,
+   "sub": null,
+   "shareholderQuota": {
+    "flag": false,
+    "src": "ig",
+    "at": "2026-12-16"
+   },
+   "listingPrice": null,
+   "listingGainPct": null,
+   "currentPrice": null,
+   "sources": [
+    "InvestorGain IPO list"
+   ],
+   "symbol": null,
+   "series": null,
+   "igId": "2091",
+   "bseIpoNo": null,
+   "bseScripCode": null,
+   "igFetchedAt": "2026-12-16T17:55:32+05:30",
+   "refund": "2026-12-29",
+   "sector": "Real Estate related services",
+   "anchorShares": 0,
+   "logo": "krishna-buildspace-logo.png",
+   "facts": {
+    "sector": "Real Estate related services",
+    "listingAt": "BSE, NSE",
+    "kpis": {
+     "asOf": "2026-09-30",
+     "roe": 15.81,
+     "roce": 13.85,
+     "debtEquity": 0.94,
+     "ronw": 14.67,
+     "patMargin": 8.8,
+     "ebitdaMargin": 15.88,
+     "eps": 8.24,
+     "epsPost": 7.1,
+     "promoterPre": 95.24,
+     "promoterPost": 71.23
+    },
+    "registrar": "MUFG Intime India Pvt.Ltd.",
+    "leadManagers": [
+     "Mefcom Capital Markets Ltd."
+    ],
+    "docs": {
+     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_31122025203549_KrishnaBuildspaceLimitedDRHP.pdf",
+     "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-rhp_106295.html"
+    },
+    "asOf": "2026-12-16T15:45:00+05:30"
+   }
+  },
+  {
+   "name": "Supreet Chemicals",
+   "slug": "supreet-chemicals",
+   "type": "Mainboard",
+   "status": "Upcoming",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "allotment": "2026-12-28",
+   "listing": "2026-12-30",
+   "bandLow": null,
+   "bandHigh": null,
+   "lotSize": null,
+   "issueSizeCr": 400.0,
+   "freshCr": 400.0,
+   "ofsCr": null,
+   "gmp": null,
+   "gmpPct": null,
+   "gmpTrend": null,
+   "sub": null,
+   "shareholderQuota": {
+    "flag": false,
+    "src": "ig",
+    "at": "2026-12-16"
+   },
+   "listingPrice": null,
+   "listingGainPct": null,
+   "currentPrice": null,
+   "sources": [
+    "InvestorGain IPO list"
+   ],
+   "symbol": null,
+   "series": null,
+   "igId": "1882",
+   "bseIpoNo": null,
+   "bseScripCode": null,
+   "igFetchedAt": "2026-12-16T17:55:32+05:30",
+   "refund": "2026-12-29",
+   "sector": "Specialty Chemicals",
+   "anchorShares": 0,
+   "logo": "logo-supreet.png",
+   "facts": {
+    "sector": "Specialty Chemicals",
+    "listingAt": "BSE, NSE",
+    "kpis": {
+     "asOf": "2026-06-30",
+     "roe": 8.23,
+     "roce": 5.44,
+     "debtEquity": 0.45,
+     "ronw": 8.23,
+     "patMargin": 23.65,
+     "ebitdaMargin": 24.44,
+     "eps": 8.26,
+     "promoterPre": 73.22
+    },
+    "registrar": "MUFG Intime India Pvt.Ltd.",
+    "leadManagers": [
+     "IIFL Capital Services Ltd."
+    ],
+    "docs": {
+     "drhp": "https://www.bseindia.com/corporates/download/381273/IPO%20Prior/SupreetChemicalsLimitedDRHP_20250905160106.pdf",
+     "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html"
+    },
+    "asOf": "2026-12-16T16:47:00+05:30"
+   }
+  },
+  {
+   "name": "Transline Technologies",
+   "slug": "transline-technologies",
+   "type": "Mainboard",
+   "status": "Upcoming",
+   "open": null,
+   "close": null,
+   "allotment": null,
+   "listing": null,
+   "bandLow": null,
+   "bandHigh": null,
+   "lotSize": null,
+   "issueSizeCr": 1.62,
+   "freshCr": null,
+   "ofsCr": null,
+   "gmp": 7.0,
+   "gmpPct": 0.0,
+   "gmpTrend": "flat",
+   "sub": null,
+   "shareholderQuota": {
+    "flag": false,
+    "src": "ig",
+    "at": "2026-12-16"
+   },
+   "listingPrice": null,
+   "listingGainPct": null,
+   "currentPrice": null,
+   "sources": [
+    "InvestorGain IPO list"
+   ],
+   "symbol": null,
+   "series": null,
+   "igId": "1863",
+   "bseIpoNo": null,
+   "bseScripCode": null,
+   "gmpSrc": "investorgain",
+   "gmpWitness": null,
+   "igFetchedAt": "2026-12-16T17:55:32+05:30",
+   "sector": "Software Products",
+   "anchorShares": 0,
+   "logo": "transline-technologies-logo.png",
+   "gmpAsOf": "2026-12-16T17:37:00+05:30",
+   "facts": {
+    "sector": "Software Products",
+    "listingAt": "BSE, NSE",
+    "kpis": {
+     "asOf": "2025-03-31",
+     "roe": 36.86,
+     "roce": 53.37,
+     "debtEquity": 0.48,
+     "ronw": 36.86,
+     "patMargin": 13.0,
+     "ebitdaMargin": 21.39,
+     "eps": 5.39,
+     "epsPost": 5.39,
+     "promoterPre": 70.81
+    },
+    "registrar": "Bigshare Services Pvt.Ltd.",
+    "leadManagers": [
+     "Motilal Oswal Investment Advisors Ltd."
+    ],
+    "docs": {
+     "drhp": "https://www.sebi.gov.in/filings/public-issues/aug-2025/transline-technologies-limited_96056.html"
+    },
+    "asOf": "2026-12-16T12:07:00+05:30"
+   }
   }
  ],
  "offers": {
@@ -4622,8 +4836,8 @@
    "issuePrice": 240.0,
    "listingPrice": 264.0,
    "gainPct": 10.0,
-   "closeDay1": 256.5,
-   "closeDay1GainPct": 6.88,
+   "closeDay1": 256.43,
+   "closeDay1GainPct": 6.85,
    "sources": [
     "InvestorGain IPO list"
    ],
@@ -4636,8 +4850,8 @@
    "issuePrice": 222.0,
    "listingPrice": 228.01,
    "gainPct": 2.71,
-   "closeDay1": 225.18,
-   "closeDay1GainPct": 1.43,
+   "closeDay1": 222.81,
+   "closeDay1GainPct": 0.36,
    "sources": [
     "InvestorGain IPO list"
    ],
@@ -5213,7 +5427,7 @@
     "snii": 2.53,
     "retail": 2.18,
     "total": 2.24,
-    "asOf": "2026-12-16T17:38:56+05:30",
+    "asOf": "2026-12-16T17:55:47+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5326,7 +5540,7 @@
      "received": 4205,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T17:38:56+05:30"
+    "asOf": "2026-12-16T17:55:47+05:30"
    }
   },
   {
@@ -5354,7 +5568,7 @@
     "snii": 0.2,
     "retail": 0.32,
     "total": 1.57,
-    "asOf": "2026-12-16T17:38:56+05:30",
+    "asOf": "2026-12-16T17:55:48+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5373,7 +5587,7 @@
    "igId": "2514",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-16T17:38:29+05:30",
+   "igFetchedAt": "2026-12-16T17:55:32+05:30",
    "refund": "2026-12-21",
    "sector": "Consumer Electronics",
    "anchorShares": 1364400,
@@ -5427,9 +5641,9 @@
     },
     "asOf": "2026-12-16T16:20:00+05:30"
    },
-   "gmpAsOf": "2026-12-16T16:55:00+05:30",
+   "gmpAsOf": "2026-12-16T17:31:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-16T16:55:00+05:30",
+   "gmpEveAsOf": "2026-12-16T17:31:00+05:30",
    "apps": {
     "qib": {
      "reserved": 762,
@@ -5461,7 +5675,7 @@
      "received": 235,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T17:38:56+05:30"
+    "asOf": "2026-12-16T17:55:48+05:30"
    }
   },
   {
@@ -5489,7 +5703,7 @@
     "snii": 1.1,
     "retail": 0.23,
     "total": 0.48,
-    "asOf": "2026-12-16T17:38:56+05:30",
+    "asOf": "2026-12-16T17:55:48+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5508,7 +5722,7 @@
    "igId": "1680",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-16T17:38:29+05:30",
+   "igFetchedAt": "2026-12-16T17:55:32+05:30",
    "refund": "2026-12-21",
    "sector": "Healthcare Service Provider",
    "anchorShares": 0,
@@ -5559,9 +5773,9 @@
     },
     "asOf": "2026-12-15T10:10:00+05:30"
    },
-   "gmpAsOf": "2026-12-16T17:02:00+05:30",
+   "gmpAsOf": "2026-12-16T17:37:00+05:30",
    "gmpEve": 25.0,
-   "gmpEveAsOf": "2026-12-16T17:02:00+05:30",
+   "gmpEveAsOf": "2026-12-16T17:37:00+05:30",
    "gmpSrc": "investorgain",
    "gmpWitness": {
     "src": "ipowatch",
@@ -5600,7 +5814,7 @@
      "received": 625,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T17:38:56+05:30"
+    "asOf": "2026-12-16T17:55:48+05:30"
    }
   },
   {
@@ -5625,7 +5839,7 @@
     "other": 5.39,
     "retail": 4.08,
     "total": 4.73,
-    "asOf": "2026-12-16T17:38:57+05:30",
+    "asOf": "2026-12-16T17:55:50+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5644,7 +5858,7 @@
    "igId": "2363",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-16T17:38:29+05:30",
+   "igFetchedAt": "2026-12-16T17:55:32+05:30",
    "refund": "2026-12-21",
    "sector": "Other Telecom Services",
    "anchorShares": 0,
@@ -5695,9 +5909,9 @@
     },
     "asOf": "2026-12-15T11:15:00+05:30"
    },
-   "gmpAsOf": "2026-12-16T17:02:00+05:30",
+   "gmpAsOf": "2026-12-16T17:37:00+05:30",
    "gmpEve": 8.0,
-   "gmpEveAsOf": "2026-12-16T17:02:00+05:30",
+   "gmpEveAsOf": "2026-12-16T17:37:00+05:30",
    "gmpSrc": "investorgain",
    "gmpWitness": {
     "src": "ipowatch",
@@ -5721,7 +5935,7 @@
      "received": 2083,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T17:38:57+05:30"
+    "asOf": "2026-12-16T17:55:50+05:30"
    }
   },
   {
@@ -5749,7 +5963,7 @@
     "snii": 0.15,
     "retail": 0.16,
     "total": 0.96,
-    "asOf": "2026-12-16T17:38:57+05:30",
+    "asOf": "2026-12-16T17:55:51+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5768,7 +5982,7 @@
    "igId": "2404",
    "bseIpoNo": "8143",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-16T17:38:29+05:30",
+   "igFetchedAt": "2026-12-16T17:55:32+05:30",
    "refund": "2026-12-21",
    "sector": "Paper & Paper Products",
    "anchorShares": 0,
@@ -5790,9 +6004,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-16T16:59:00+05:30",
+   "gmpAsOf": "2026-12-16T17:36:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-16T16:59:00+05:30",
+   "gmpEveAsOf": "2026-12-16T17:36:00+05:30",
    "facts": {
     "sector": "Paper & Paper Products",
     "listingAt": "BSE SME",
@@ -5854,7 +6068,7 @@
      "received": 171,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-16T17:38:57+05:30"
+    "asOf": "2026-12-16T17:55:51+05:30"
    }
   },
   {
@@ -40128,6 +40342,21 @@
  ],
  "news": [
   {
+   "title": "How Sebi is rewriting market rules to attract foreign investors",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-sebi-is-rewriting-market-rules-to-attract-foreign-investors/slideshow/136790084.cms",
+   "date": "2026-12-16T17:25:35+05:30"
+  },
+  {
+   "title": "Carlsberg India IPO: Is this beer stock worth a toast?",
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-ipo-is-this-beer-stock-worth-a-toast/videoshow/136785118.cms",
+   "date": "2026-12-16T15:11:01+05:30"
+  },
+  {
+   "title": "Sebi likely to allow private stock lending deals to aid short selling",
+   "url": "https://www.business-standard.com/markets/news/sebi-likely-to-allow-private-stock-lending-deals-to-aid-short-selling-126121600567_1.html",
+   "date": "2026-12-16T13:56:57+05:30"
+  },
+  {
    "title": "InCred Holdings debuts on a tepid note; lists at 0.8% discount to IPO price",
    "url": "https://www.business-standard.com/markets/news/incred-holdings-debuts-on-a-tepid-note-lists-at-0-8-discount-to-ipo-price-126121600258_1.html",
    "date": "2026-12-16T10:36:39+05:30"
@@ -40236,21 +40465,6 @@
    "title": "Carlsberg India bets on youth, premiumisation ahead of ₹3,673 crore IPO",
    "url": "https://www.business-standard.com/markets/ipo/carlsberg-india-bets-on-youth-premiumisation-ahead-of-3-673-crore-ipo-126121401258_1.html",
    "date": "2026-12-14T20:09:34+05:30"
-  },
-  {
-   "title": "Sebi looks to ease friction in MF distribution, widen scope of products",
-   "url": "https://www.business-standard.com/markets/news/sebi-looks-to-ease-friction-in-mf-distribution-widen-scope-of-products-126121401206_1.html",
-   "date": "2026-12-14T19:41:12+05:30"
-  },
-  {
-   "title": "Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms",
-   "date": "2026-12-14T18:25:07+05:30"
-  },
-  {
-   "title": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing",
-   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/articleshow/136729115.cms",
-   "date": "2026-12-14T18:23:15+05:30"
   }
  ],
  "priceHistory": {
@@ -99758,76 +99972,73 @@
   ]
  },
  "integrity": {
-  "asOf": "2026-12-16T17:38:57+05:30",
+  "asOf": "2026-12-16T17:57:28+05:30",
   "checks": [
+   {
+    "area": "calendar",
+    "method": "investorgain:ok",
+    "status": "ok",
+    "asOf": "2026-12-16T17:55:29+05:30",
+    "elapsed": 4.99,
+    "calls": 6,
+    "note": "nse blocked (HTTP 403): symbols for new rows wait for the next run; investorgain list=24 carried=8 +nse=0 +bse=7 exchange-only=0: 20 mainboard, 12 sme; 6 open, 13 upcoming",
+    "lastOk": "2026-12-16T17:57:28+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
+   },
    {
     "area": "gmp",
     "method": "investorgain:ok, ipowatch:ok",
     "status": "ok",
     "asOf": "16-Dec 9:37",
-    "elapsed": 2.48,
+    "elapsed": 3.41,
     "calls": 2,
-    "note": "gmp: 17 board rows patched via investorgain; 16 active, 8 of them matched; gmp: second site — 7 agree (within 2% of the issue price), 2 differ, 1 quoted by one site only; gmp: 7 GMP-site names not on the board: Encube Ethicals (₹213, investorgain); Gujarat Victory Forging (₹0.5, investorgain); Integris Medtech (₹12, investorgain); Shreyas Fabtech (₹3, investorgain); Tmc Transformers (India) (₹14, investorgain); Transline Technologies (₹7, investorgain); Yogiraj Powertech (₹1, investorgain)",
-    "lastOk": "2026-12-16T17:38:57+05:30",
+    "note": "gmp: 18 board rows patched via investorgain+ipowatch; 19 active, 9 of them matched; gmp: second site — 7 agree (within 2% of the issue price), 2 differ, 0 quoted by one site only; gmp: 6 GMP-site names not on the board: Encube Ethicals (₹213, investorgain); Gujarat Victory Forging (₹0.5, investorgain); Integris Medtech (₹12, investorgain); Shreyas Fabtech (₹3, investorgain); Tmc Transformers (India) (₹14, investorgain); Yogiraj Powertech (₹1, investorgain)",
+    "lastOk": "2026-12-16T17:57:28+05:30",
     "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "details",
     "method": "investorgain-list:ok, investorgain:ok",
     "status": "ok",
-    "asOf": "2026-12-16T17:38:29+05:30",
-    "elapsed": 11.05,
-    "calls": 9,
-    "note": "8 records fetched for 28 identified listings (1 without an id); 0 anchor books updated, 129 on file",
-    "lastOk": "2026-12-16T17:38:57+05:30",
+    "asOf": "2026-12-16T17:55:32+05:30",
+    "elapsed": 11.87,
+    "calls": 10,
+    "note": "9 records fetched for 31 identified listings (1 without an id); 2 anchor books updated, 131 on file; 3 first records fetched for upcoming issues",
+    "lastOk": "2026-12-16T17:57:28+05:30",
     "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "subscription",
-    "method": "narada+nse:ok",
+    "method": "narada:ok",
     "status": "ok",
-    "asOf": "2026-12-16T17:38:57+05:30",
-    "elapsed": 16.75,
-    "calls": 16,
-    "note": "10/10 rows patched via narada, nse",
-    "lastOk": "2026-12-16T17:38:57+05:30",
+    "asOf": "2026-12-16T17:55:51+05:30",
+    "elapsed": 6.84,
+    "calls": 13,
+    "note": "10/10 rows patched via narada; nse blocked; used fallbacks",
+    "lastOk": "2026-12-16T17:57:28+05:30",
     "dueBy": "2026-12-16T18:58:00+05:30"
-   },
-   {
-    "area": "calendar",
-    "method": "investorgain:ok",
-    "status": "ok",
-    "asOf": "2026-12-16T11:38:21+05:30",
-    "elapsed": 5.46,
-    "calls": 5,
-    "note": "investorgain list=21 carried=8 +nse=8 +bse=7 exchange-only=0: 17 mainboard, 12 sme; 6 open, 10 upcoming",
-    "lastOk": "2026-12-16T11:40:13+05:30",
-    "dueBy": "2026-12-16T18:58:00+05:30",
-    "carried": true
    },
    {
     "area": "listings",
     "method": "yahoo:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 12.59,
+    "elapsed": 10.66,
     "calls": 0,
-    "note": "17 names priced, 2 moved to recent, 15 history points",
-    "lastOk": "2026-12-16T11:40:13+05:30",
-    "dueBy": "2026-12-16T18:58:00+05:30",
-    "carried": true
+    "note": "17 names priced, 2 moved to recent, 0 history points",
+    "lastOk": "2026-12-16T17:57:28+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "history",
     "method": "investorgain-566:ok, investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 3.11,
+    "elapsed": 3.27,
     "calls": 2,
     "note": "1438 listings since 2022 (1010 SME); fetched 2026: 335; QIB on file for 129 of 428 mainboard issues; shareholder-quota books frozen for 1",
-    "lastOk": "2026-12-16T11:40:13+05:30",
-    "dueBy": "2026-12-16T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-16T17:57:28+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "tape",
@@ -99837,141 +100048,129 @@
     "elapsed": 0.01,
     "calls": 0,
     "note": "240 listings with an NSE symbol; 0 NSE file(s) read, 0 closes added; 185 trading days on file, 0 still to fill · 96 BSE-only listings; 0 BSE file(s) read, 0 closes added, 185 days on file",
-    "lastOk": "2026-12-16T11:40:13+05:30",
-    "dueBy": "2026-12-16T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-16T17:57:28+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "anchorbook",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 1.13,
-    "calls": 1,
-    "note": "0 anchor books read (1 without an anchor table, 0 failed); 944 on file, 589 partial (feed gave only the first names); 0 of 1439 listings still to fetch",
-    "lastOk": "2026-12-16T11:40:13+05:30",
-    "dueBy": "2026-12-16T18:58:00+05:30",
-    "carried": true
+    "elapsed": 0.0,
+    "calls": 0,
+    "note": "0 anchor books read (0 without an anchor table, 0 failed); 944 on file, 589 partial (feed gave only the first names); 0 of 1439 listings still to fetch",
+    "lastOk": "2026-12-16T17:57:28+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "evidence",
     "method": "computed:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 0.11,
+    "elapsed": 0.21,
     "calls": 0,
     "note": "track records: 944 of 944 anchor books have an outcome; 945 of 1544 investors with 2+; 1438 listings; windows: mainboard 134, SME 225; 4 warnings",
-    "lastOk": "2026-12-16T11:40:13+05:30",
-    "dueBy": "2026-12-16T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-16T17:57:28+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "players",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 41.27,
+    "elapsed": 58.61,
     "calls": 54,
-    "note": "53 of 2838 anchor investors read (0 failed); names found for 5 of 21 unlisted issues",
-    "lastOk": "2026-12-16T11:40:13+05:30",
-    "dueBy": "2026-12-16T18:58:00+05:30",
-    "carried": true
+    "note": "53 of 2838 anchor investors read (0 failed); names found for 5 of 24 unlisted issues",
+    "lastOk": "2026-12-16T17:57:28+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "parents",
     "method": "yahoo:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 8.92,
+    "elapsed": 7.78,
     "calls": 0,
     "note": "5/5 parent prices; 31/35 investor stocks priced",
-    "lastOk": "2026-12-16T11:40:13+05:30",
-    "dueBy": "2026-12-16T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-16T17:57:28+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "filings",
-    "method": "bse_ann:ok, sebi:ok, nse_ann:ok",
+    "method": "bse_ann:ok, sebi:ok, nse_ann:blocked",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 4.16,
+    "elapsed": 4.33,
     "calls": 7,
-    "note": "bse_ann: feed of 4162 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: 1142 announcements scanned, 0 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 40 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 13 leads held; 18 rows patched, 15 kept previous stage",
-    "lastOk": "2026-12-16T11:40:13+05:30",
-    "dueBy": "2026-12-16T18:58:00+05:30",
-    "carried": true
+    "note": "bse_ann: feed of 9084 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: NSE equity lists unavailable (HTTP 403); name flags and parent symbols carried forward; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 40 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 13 leads held; 18 rows patched, 15 kept previous stage",
+    "lastOk": "2026-12-16T17:57:28+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "planner",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 2.79,
+    "elapsed": 3.11,
     "calls": 3,
-    "note": "284 events 2026-12-09..2027-01-30, 21 issues with terms, 12 from the report only",
-    "lastOk": "2026-12-16T11:40:13+05:30",
-    "dueBy": "2026-12-16T18:58:00+05:30",
-    "carried": true
+    "note": "296 events 2026-12-09..2027-01-30, 24 issues with terms, 12 from the report only",
+    "lastOk": "2026-12-16T17:57:28+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "offers",
     "method": "bse:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 7.57,
+    "elapsed": 4.81,
     "calls": 3,
     "note": "bse rows=23: 9 rights, 20 buybacks, 2 ofs, 3 ncd; 23 refreshed, 0 new, 0 closed windows dropped",
-    "lastOk": "2026-12-16T11:40:13+05:30",
-    "dueBy": "2026-12-16T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-16T17:57:28+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "flows",
-    "method": "nse:ok",
-    "status": "ok",
-    "asOf": "2026-12-15",
-    "elapsed": 3.96,
-    "calls": 4,
-    "note": "2026-12-15 already in history; nsdl to 2026-12-15: 12 months, 12 years; FII +1,068 / DII -2,476 Cr",
+    "method": "nse:blocked, nse:blocked",
+    "status": "blocked",
+    "asOf": null,
+    "elapsed": 0.74,
+    "calls": 3,
+    "note": "flows: NSE fiidiiTradeReact is the only source; no fallback exists; kept previous — HTTP 403",
     "lastOk": "2026-12-16T11:40:13+05:30",
-    "dueBy": "2026-12-16T18:58:00+05:30",
-    "carried": true
+    "dueBy": null
    },
    {
     "area": "deals",
-    "method": "nsearchives:ok",
-    "status": "ok",
-    "asOf": "2026-12-15",
-    "elapsed": 2.1,
-    "calls": 4,
-    "note": "bulk.csv: 178 deals; block.csv: NO RECORDS; 2 tracked-investor deals of 178; 13 patterns; BSE bulk: 77 deals, 18 in this year's listings; BSE block: 28 deals, 0 in this year's listings; listing deals: 27 of today's 178 deals are in this year's listings (9 stocks); 1295 kept over 60 days; 239 of 336 listings have an NSE symbol; 258 with a BSE code",
+    "method": "nsearchives:blocked, nsearchives:blocked",
+    "status": "blocked",
+    "asOf": null,
+    "elapsed": 0.47,
+    "calls": 2,
+    "note": "bulk.csv: blocked — HTTP 403; block.csv: blocked — HTTP 403; kept previous — HTTP 403",
     "lastOk": "2026-12-16T11:40:13+05:30",
-    "dueBy": "2026-12-16T18:58:00+05:30",
-    "carried": true
+    "dueBy": null
    },
    {
     "area": "news",
     "method": "rss:ok",
     "status": "ok",
-    "asOf": "2026-12-16T10:36:39+05:30",
-    "elapsed": 0.2,
+    "asOf": "2026-12-16T17:25:35+05:30",
+    "elapsed": 0.77,
     "calls": 3,
-    "note": "business-standard: 9/35 primary-market items; economic-times: 7/50 primary-market items; moneycontrol-ipo: 0/4 primary-market items; 16 fresh, 25 kept",
-    "lastOk": "2026-12-16T11:40:13+05:30",
-    "dueBy": "2026-12-16T18:58:00+05:30",
-    "carried": true
+    "note": "business-standard: 9/35 primary-market items; economic-times: 8/50 primary-market items; moneycontrol-ipo: 0/4 primary-market items; 17 fresh, 25 kept",
+    "lastOk": "2026-12-16T17:57:28+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "logos",
     "method": "chittorgarh.net:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 0.42,
-    "calls": 2,
-    "note": "2 logos made, 0 missing, 0 errors; 0 left; 117 on file",
-    "lastOk": "2026-12-16T11:40:13+05:30",
-    "dueBy": "2026-12-16T18:58:00+05:30",
-    "carried": true
+    "elapsed": 1.26,
+    "calls": 3,
+    "note": "3 logos made, 0 missing, 0 errors; 0 left; 120 on file",
+    "lastOk": "2026-12-16T17:57:28+05:30",
+    "dueBy": "2026-12-16T18:58:00+05:30"
    },
    {
     "area": "research layer",
@@ -99983,7 +100182,7 @@
     "area": "run",
     "method": "collector",
     "status": "ok",
-    "note": "31s, 27 calls, 3/3 modules ok"
+    "note": "124s, 111 calls, 16/18 modules ok"
    }
   ],
   "discrepancies": [
@@ -101539,27 +101738,27 @@
   "prices": {
    "IEX": {
     "symbol": "IEX",
-    "value": 108.81,
+    "value": 111.5,
     "asOf": "2026-12-16"
    },
    "NLC India": {
     "symbol": "NLCINDIA",
-    "value": 222.32,
+    "value": 220.07,
     "asOf": "2026-12-16"
    },
    "Coal India": {
     "symbol": "COALINDIA",
-    "value": 386.8,
+    "value": 382.2,
     "asOf": "2026-12-16"
    },
    "Amber Enterprises": {
     "symbol": "AMBER",
-    "value": 6685.0,
+    "value": 6702.0,
     "asOf": "2026-12-16"
    },
    "SJVN": {
     "symbol": "SJVN",
-    "value": 53.76,
+    "value": 53.41,
     "asOf": "2026-12-16"
    },
    "Tata Motors": {
@@ -101569,127 +101768,127 @@
    },
    "Reliance Industries": {
     "symbol": "RELIANCE",
-    "value": 1255.9,
+    "value": 1240.0,
     "asOf": "2026-12-16"
    },
    "LIC": {
     "symbol": "LICI",
-    "value": 414.95,
+    "value": 414.0,
     "asOf": "2026-12-16"
    },
    "NHPC": {
     "symbol": "NHPC",
-    "value": 76.8,
+    "value": 76.28,
     "asOf": "2026-12-16"
    },
    "ONGC": {
     "symbol": "ONGC",
-    "value": 218.04,
+    "value": 214.51,
     "asOf": "2026-12-16"
    },
    "HDFC Bank": {
     "symbol": "HDFCBANK",
-    "value": 871.9,
+    "value": 879.0,
     "asOf": "2026-12-16"
    },
    "Kotak Mahindra Bank": {
     "symbol": "KOTAKBANK",
-    "value": 519.05,
+    "value": 517.0,
     "asOf": "2026-12-16"
    },
    "Axis Bank": {
     "symbol": "AXISBANK",
-    "value": 1451.0,
+    "value": 1440.0,
     "asOf": "2026-12-16"
    },
    "Bajaj Finserv": {
     "symbol": "BAJAJFINSV",
-    "value": 1884.9,
+    "value": 1872.4,
     "asOf": "2026-12-16"
    },
    "Info Edge": {
     "symbol": "NAUKRI",
-    "value": 1269.5,
+    "value": 1263.0,
     "asOf": "2026-12-16"
    },
    "Bajaj Hindusthan Sugar": {
     "symbol": "BAJAJHIND",
-    "value": 16.83,
+    "value": 16.75,
     "asOf": "2026-12-16"
    },
    "Gretex Corporate Services": {
     "symbol": "GRETEX",
     "value": 232.75,
-    "asOf": "2026-12-14"
+    "asOf": "2026-12-15"
    },
    "Gaudium IVF and Women Health": {
     "symbol": "GAUDIUMIVF",
-    "value": 92.58,
+    "value": 91.79,
     "asOf": "2026-12-16"
    },
    "Symbiotec Pharmalab": {
     "symbol": "SYMBIOTEC",
-    "value": 1718.7,
+    "value": 1678.7,
     "asOf": "2026-12-16"
    },
    "Tempsens Instruments": {
     "symbol": "TEMPSENS",
-    "value": 548.3,
+    "value": 546.45,
     "asOf": "2026-12-16"
    },
    "Milky Mist Dairy Food": {
     "symbol": "MILKYMIST",
-    "value": 310.7,
+    "value": 309.55,
     "asOf": "2026-12-16"
    },
    "Shiprocket": {
     "symbol": "SHIPROCKET",
-    "value": 113.99,
+    "value": 112.28,
     "asOf": "2026-12-16"
    },
    "ESDS Software Solution": {
     "symbol": "ESDS",
-    "value": 916.0,
+    "value": 921.3,
     "asOf": "2026-12-16"
    },
    "Dhoot Transmission": {
     "symbol": "DHOOTTRANS",
-    "value": 1800.0,
+    "value": 1802.8,
     "asOf": "2026-12-16"
    },
    "Molbio Diagnostics": {
     "symbol": "MOLBIO",
-    "value": 1406.8,
+    "value": 1440.2,
     "asOf": "2026-12-16"
    },
    "Lumino Industries": {
     "symbol": "LUMINO",
-    "value": 85.88,
+    "value": 86.23,
     "asOf": "2026-12-16"
    },
    "SBI Funds Management": {
     "symbol": "SBIFUNDS",
-    "value": 532.35,
+    "value": 535.6,
     "asOf": "2026-12-16"
    },
    "Caliber Mining and Logistics": {
     "symbol": "CMLL",
-    "value": 585.55,
+    "value": 601.0,
     "asOf": "2026-12-16"
    },
    "Indo-MIM": {
     "symbol": "INDOMIM",
-    "value": 1457.7,
+    "value": 1454.3,
     "asOf": "2026-12-16"
    },
    "Behari Lal Engineering": {
     "symbol": "BLEL",
-    "value": 389.5,
+    "value": 388.15,
     "asOf": "2026-12-16"
    },
    "Purple Style Labs (upcoming, not yet listed)": {
     "symbol": "PERNIASPOP",
-    "value": 521.25,
+    "value": 532.45,
     "asOf": "2026-12-16"
    },
    "Ashutosh Fibre (upcoming)": {
@@ -101699,7 +101898,7 @@
    },
    "Sahajanand Medical Technologies (upcoming)": {
     "symbol": "SMT",
-    "value": 526.45,
+    "value": 529.4,
     "asOf": "2026-12-16"
    },
    "Indo SMC": {
@@ -125081,6 +125280,38 @@
  },
  "anchors": [
   {
+   "name": "Krishna Buildspace",
+   "date": "2026-12-21",
+   "amountCr": null,
+   "issueSizeCr": 0.99,
+   "count": null,
+   "topTierShare": null,
+   "investors": [],
+   "sources": [],
+   "source": "exchange-json",
+   "auto": true,
+   "lockIn30": "2027-01-27",
+   "lockIn90": "2027-03-28",
+   "anchor": "bid 21 Dec · lock-in ends 27 Jan (half) and 28 Mar",
+   "note": "Anchor shares, allocation price, bid date and lock-in dates are fields of InvestorGain's IPO record. Who took the book is published only as the issuer's letter (linked), which a run does not read."
+  },
+  {
+   "name": "Supreet Chemicals",
+   "date": "2026-12-21",
+   "amountCr": null,
+   "issueSizeCr": 400.0,
+   "count": null,
+   "topTierShare": null,
+   "investors": [],
+   "sources": [],
+   "source": "exchange-json",
+   "auto": true,
+   "lockIn30": "2027-01-27",
+   "lockIn90": "2027-03-28",
+   "anchor": "bid 21 Dec · lock-in ends 27 Jan (half) and 28 Mar",
+   "note": "Anchor shares, allocation price, bid date and lock-in dates are fields of InvestorGain's IPO record. Who took the book is published only as the issuer's letter (linked), which a run does not read."
+  },
+  {
    "name": "Anjali Labtech",
    "date": "2026-12-17",
    "amountCr": null,
@@ -133155,7 +133386,7 @@
    "metrics": [],
    "parent": "Reliance Industries",
    "parentPrice": {
-    "value": 1255.9,
+    "value": 1240.0,
     "asOf": "2026-12-16"
    },
    "parentTicker": "RELIANCE",
@@ -133208,7 +133439,7 @@
    "metrics": [],
    "parent": "Edelweiss Financial Services",
    "parentPrice": {
-    "value": 113.65,
+    "value": 113.77,
     "asOf": "2026-12-16"
    },
    "parentTicker": "EDELWEISS",
@@ -133363,7 +133594,7 @@
    ],
    "parent": "Coal India",
    "parentPrice": {
-    "value": 386.8,
+    "value": 382.2,
     "asOf": "2026-12-16"
    },
    "parentTicker": "COALINDIA",
@@ -133492,7 +133723,7 @@
    "metrics": [],
    "parent": "Hero MotoCorp",
    "parentPrice": {
-    "value": 5265.0,
+    "value": 5273.5,
     "asOf": "2026-12-16"
    },
    "parentTicker": "HEROMOTOCO",
@@ -133607,7 +133838,7 @@
    ],
    "parent": "Coal India",
    "parentPrice": {
-    "value": 386.8,
+    "value": 382.2,
     "asOf": "2026-12-16"
    },
    "parentTicker": "COALINDIA",
@@ -139721,7 +139952,7 @@
   },
   "2374": {
    "name": "Svatantra Microfin",
-   "fetchedAt": "2026-12-16T17:38:29+05:30",
+   "fetchedAt": "2026-12-16T17:55:32+05:30",
    "about": [
     "Svatantra Microfin Limited is an NBFC-MFI focused on providing financial services to economically weaker and underserved borrowers across India, primarily through the Joint Liability Group (JLG) lending model, with a strong focus on women borrowers in rural and semi-urban areas. The Company also provides individual loans and operates a secured housing finance business through its subsidiary, SMHFCL. The Company has a geographically diversified pan-India network supported by a technology-enabled and phygital operating model covering borrower acquisition, credit assessment, loan disbursement and collections. Its borrower-centric approach, strong risk management practices, established lender relationships and competitive borrowing costs support its business operations and asset quality. Strengths Large-scale NBFC-MFI business with a geographically diversified network. Strong institutional investor backing and experienced management team. Focus on women borrowers and underserved rural and semi-urban markets. Robust asset quality supported by risk management and collection mechanisms. Competitive borrowing costs backed by strong credit ratings and lender relationships. Technology-enabled and scalable phygital operating model. Diversified lending portfolio, including individual loans and housing finance."
    ],
@@ -140011,16 +140242,16 @@
    ],
    "bidding": [
     {
-     "asOf": "2026-12-16T17:11:00+05:30",
+     "asOf": "2026-12-16T17:41:00+05:30",
      "qib": 1.13,
      "nii": 0.05,
      "bnii": 0.03,
      "snii": 0.1,
      "retail": 0.12,
      "employee": 0.4,
-     "total": 0.39,
-     "bidCr": 585.71,
-     "retailBidCr": 88.15
+     "total": 0.4,
+     "bidCr": 587.13,
+     "retailBidCr": 89.49
     }
    ],
    "company": {
@@ -140031,7 +140262,7 @@
   },
   "2514": {
    "name": "Alps Digital Devices",
-   "fetchedAt": "2026-12-16T17:38:29+05:30",
+   "fetchedAt": "2026-12-16T17:55:32+05:30",
    "about": [
     "Alps Digital Devices Limited is engaged in the distribution and wholesale supply of digital devices and accessories across Kerala, Tamil Nadu and the Union Territory of Puducherry. The Company operates as a regional distributor and stockist of a leading global digital device manufacturer, offering a comprehensive range of products, including smartphones, laptops, computers, tablets, smartwatches, earphones, headphones, charging and connectivity accessories, and other related products. It also provides extended warranty and service packages. Its distribution business primarily caters to the general trade segment, serving independent retailers, mobile phone stores, consumer electronics dealers and traditional retail outlets. The Company has progressively expanded its geographical presence across its designated markets. Initially commencing operations in select districts of Kerala, it subsequently established a wider distribution network across the state. In 2023, the Company entered Tamil Nadu, initially covering districts such as Coimbatore, Madurai and Tiruppur, followed by further expansion into other districts of Tamil Nadu and Puducherry in 2024. As of March 31, 2026, its operations were supported by a registered office in Kochi, Kerala, and seven branch offices, serving approximately 1,100 active customers across 54 districts. The Company operates through an asset-light distribution model, leveraging established procurement arrangements and an extensive multi-tier retail network. Its B2B distribution operations enable it to supply products to retailers across Tier I to Tier V cities within its authorised territories. The Company has also received various recognitions from its Principal for its contribution to smartphone distribution, including the 'JAZBAA' Champion Award, 'Experience Champion' recognition in 2024 and the 'JIGAR' Revenue Champ Award in 2026. As of March 31, 2026, the Company employed 87 personnel across various business and operational functions. Its business is supported by experienced Promoters, key managerial personnel, established distribution rights and a well-developed network of retailers across its operating regions. Competitive Strengths Asset-light business model supported by an established distribution framework. Consistent financial performance and business growth. Established procurement arrangements with its Principal. Extensive retailer network and strong market reach. Geographical presence across Kerala, Tamil Nadu and Puducherry. Established distribution rights supported by a multi-tier distribution network."
    ],
@@ -140272,15 +140503,15 @@
      "retailBidCr": 1.73
     },
     {
-     "asOf": "2026-12-16T17:11:00+05:30",
+     "asOf": "2026-12-16T17:51:00+05:30",
      "qib": 4.5,
      "nii": 0.24,
      "bnii": 0.25,
      "snii": 0.2,
      "retail": 0.32,
      "total": 1.5,
-     "bidCr": 56.47,
-     "retailBidCr": 6.0
+     "bidCr": 56.58,
+     "retailBidCr": 6.12
     }
    ],
    "company": {
@@ -140291,7 +140522,7 @@
   },
   "1680": {
    "name": "Dasra Healthcare",
-   "fetchedAt": "2026-12-16T17:38:29+05:30",
+   "fetchedAt": "2026-12-16T17:55:32+05:30",
    "about": [
     "Incorporated on March 27, 2024, as Dasra Healthcare Limited, the Company is engaged in providing multi-speciality healthcare services through its hospital units operating under the name “Krishna Hospital” in Bhilwara and Shahpura, Rajasthan. The Company operates a 150-bed multi-speciality hospital in Bhilwara, offering a range of inpatient, outpatient, diagnostic, surgical, imaging and emergency healthcare services. Its medical specialties include general medicine, emergency medicine, orthopaedics, gynaecology and obstetrics, paediatrics, urology, cardiology, nephrology, neurology, oncology, gastro-intestinal surgery, plastic surgery and joint replacement, among others. The hospital is equipped with advanced medical infrastructure, including a Cath Lab with Live Stent Booster, CT scan, MRI-related diagnostic facilities, echocardiography, colour Doppler, endoscopy, lithotripsy and dialysis facilities, along with SICU, MICU, CCU, NICU and PICU units. It also has an in-house oxygen plant, power backup generators and a 170 KVA rooftop solar power plant. The Company has also established a 50-bed secondary-care hospital at Shahpura, Bhilwara, as a spoke unit of its Krishna Hospital network. The facility provides services across general medicine, obstetrics and gynaecology, orthopaedics, paediatrics, ENT, general surgery, urology and ophthalmology, serving Shahpura and surrounding rural areas. This hub-and-spoke model is intended to improve access to organised healthcare and provide patients with treatment closer to their locations. The Company provides 24-hour emergency care, radiology, laboratory, pharmacy and ambulance services. It is associated with government healthcare schemes and institutions, including the Employees’ State Insurance Corporation (ESIC), Mukhyamantri Ayushmaan Arogya Yojana (MAA) and Rajasthan Government Health Scheme (RGHS), and is empanelled with insurance companies and third-party administrators (TPAs). The Company has applied for accreditation from the National Accreditation Board for Hospitals and Healthcare Providers (NABH). As of the date of the Red Herring Prospectus, the Company had 39 doctors, including 36 full-time and 3 visiting doctors, along with approximately 83 full-time employees and 192 trainees supporting operations across its two hospital units. Competitive Strengths Multi-Speciality Healthcare Services. Advanced Medical Infrastructure and Equipment. Expanding Hospital Network. Hub-and-Spoke Healthcare Model. Ability to Attract and Retain Qualified Medical Professionals. Empanelment with Government Healthcare Schemes and Insurance Providers. Focus on Affordable and Accessible Healthcare."
    ],
@@ -140573,15 +140804,15 @@
      "retailBidCr": 4.0
     },
     {
-     "asOf": "2026-12-16T17:12:00+05:30",
+     "asOf": "2026-12-16T17:42:00+05:30",
      "qib": 3.76,
      "nii": 0.83,
      "bnii": 0.69,
      "snii": 1.1,
-     "retail": 0.23,
+     "retail": 0.24,
      "total": 0.43,
-     "bidCr": 29.59,
-     "retailBidCr": 11.69
+     "bidCr": 29.79,
+     "retailBidCr": 11.85
     }
    ],
    "company": {
@@ -140592,7 +140823,7 @@
   },
   "2363": {
    "name": "Meta Tech Ventures",
-   "fetchedAt": "2026-12-16T17:38:29+05:30",
+   "fetchedAt": "2026-12-16T17:55:32+05:30",
    "about": [
     "Meta Tech Ventures Limited operates in the EdTech and Communication Technology sectors through two divisions: Study At Home and LeminAi . Study At Home provides online courses, recorded lectures, e-books, digital study materials, mock tests and professional skill development programs. LeminAi offers SaaS-based communication solutions, including WhatsApp Business API, RCS messaging, chatbots, workflow automation and AI-powered customer engagement services. The company operates through B2C and B2B business models, serving students, businesses and institutions through digital platforms, websites and mobile applications. Strengths Presence across EdTech and Communication Technology segments. Diversified B2C and B2B business model. AI-powered communication and automation solutions. Digital platforms supporting scalable service delivery. Recognised for innovation, including the National Startup Award 2021."
    ],
@@ -140813,7 +141044,7 @@
      "retailBidCr": 6.01
     },
     {
-     "asOf": "2026-12-16T17:11:00+05:30",
+     "asOf": "2026-12-16T17:41:00+05:30",
      "qib": 0.0,
      "nii": 5.28,
      "bnii": 0.0,
@@ -141416,7 +141647,7 @@
   },
   "1814": {
    "name": "Sillverton Industries",
-   "fetchedAt": "2026-12-16T17:38:29+05:30",
+   "fetchedAt": "2026-12-16T17:55:32+05:30",
    "about": [
     "Incorporated in 1995, Sillverton Industries Limited is engaged in the manufacturing and marketing of eco-friendly specialty paper, serving a diverse spectrum of end-use industries through integrated operations. The company’s comprehensive range of paper-based products comprises: Writing and printing paper Kraft paper Cupstock paper Other specialised grade papers As of December 31, 2024, the company has successfully manufactured and supplied over 265 active varieties of paper and related products during the period from April 1, 2021 to December 31, 2024, reflecting the adaptability of its product portfolio. The product offerings find applications across: Retail, corporate, educational, and government sectors Packaging, FMCG, and secondary packaging Food and beverage packaging, secondary and liquid packaging for quick service restaurants Label and stationery solutions Packaging for the pharmaceutical sector, among others The manufacturing facility is spread across 251,502 square meters (~58.92 acres) and is located at Muzaffarnagar, Uttar Pradesh. Sillverton Industries has a pan-India presence, with products being sold in 22 states including, not limited to, New Delhi, Uttar Pradesh, Punjab, Bihar, Madhya Pradesh, West Bengal, Maharashtra, and Gujarat. As of the date of this Draft Red Herring Prospectus, the company supplies products directly to 227 authorized dealers and distributors, who in turn sell to a broad spectrum of end-use customers. The distribution network includes a total of 191 dealers strategically located across key regions to ensure strong market penetration. As of May 31, 2025, Sillverton Industries employed 953 permanent employees. Competitive Strengths: Diversified and continuously expanding paper-based product portfolio with wide industry application A comprehensive distribution network enabling access to diverse industries Strategically located, integrated facilities resulting in quality products and cost and operational efficiencies Focus on sustainability and recycling capabilities Experienced promoters with a legacy of industry presence demonstrating execution capabilities Financially stable business model"
    ],
@@ -141738,15 +141969,15 @@
    ],
    "bidding": [
     {
-     "asOf": "2026-12-16T17:12:00+05:30",
+     "asOf": "2026-12-16T17:41:00+05:30",
      "qib": 0.75,
      "nii": 2.56,
      "bnii": 3.37,
      "snii": 0.93,
      "retail": 0.65,
      "total": 1.09,
-     "bidCr": 323.07,
-     "retailBidCr": 96.04
+     "bidCr": 324.06,
+     "retailBidCr": 96.95
     }
    ],
    "company": {
@@ -141757,7 +141988,7 @@
   },
   "2404": {
    "name": "Paptech Corp",
-   "fetchedAt": "2026-12-16T17:38:29+05:30",
+   "fetchedAt": "2026-12-16T17:55:32+05:30",
    "about": [
     "Paptech Corp Limited is engaged in paper processing and wholesale trading, specialising in the conversion of paper reels into precision-sized sheets and the distribution of paper reels and sheets. The Company offers customised paper and paperboard products tailored to customer specifications, including dimensions, paper grades and grammage (GSM). Its processing operations include converting large paper reels into accurately cut sheets and made-to-order sizes, while its trading segment supplies paper reels and finished paper sheets in wholesale quantities. The Company primarily caters to small and medium-sized enterprises (SMEs) that require flexible order quantities and customised paper dimensions, which may not be readily available through direct procurement from paper mills. It procures raw materials from a network of domestic paper manufacturers and international suppliers, providing access to a broad selection of paper grades and product specifications. Manufacturing and Warehousing Infrastructure The Company operates two paper processing facilities, each supported by an attached warehouse, located in Bhiwandi, Maharashtra, and Ahmedabad, Gujarat. In addition, it maintains three standalone warehouses, comprising one facility in Bhiwandi and two in Ahmedabad. The locations provide proximity to major packaging industry clusters in Western India, allowing the Company to keep inventory readily accessible to customers and facilitate timely order processing and delivery. Its operations are structured around two principal business segments: paper processing and wholesale trading. This integrated business model enables it to address diverse procurement needs, from large-volume paper reel supplies to smaller orders involving customised sheet sizes. For the three-month period ended June 30, 2026, wholesale trading accounted for 54.28% of revenue, while the processing segment contributed the remaining 45.72%. Technology and Customer Ordering Platform Paptech Corp Limited has developed an in-house digital platform available through a mobile application to streamline customer interactions and order management. Customers can use the application to specify their paper requirements, submit orders for standard products or customised sheet sizes, monitor order progress through processing and dispatch, and conveniently reorder products using specifications saved from earlier transactions. The platform facilitates a more organised ordering process and supports customer retention through simplified repeat purchasing. Competitive Strengths Established in-house capabilities for processing paper reels into precision-cut sheets. Dual-revenue business structure combining paper processing and wholesale distribution. Digital ordering platform supporting customer convenience and efficient order management. Processing facilities and warehouses positioned close to key packaging industry centres. Inventory management practices designed to support product availability and timely deliveries. Procurement relationships with domestic paper mills and international suppliers. Ability to fulfil customised paper requirements and flexible order volumes for SMEs."
    ],
@@ -142003,7 +142234,7 @@
      "retailBidCr": 2.35
     },
     {
-     "asOf": "2026-12-16T17:11:00+05:30",
+     "asOf": "2026-12-16T17:51:00+05:30",
      "qib": 1.06,
      "nii": 1.62,
      "bnii": 2.35,
@@ -143536,6 +143767,669 @@
     "website": "https://www.neptuneholidays.com/",
     "process": "Book Build Issue"
    }
+  },
+  "2091": {
+   "name": "Krishna Buildspace",
+   "fetchedAt": "2026-12-16T17:55:32+05:30",
+   "about": [
+    "Incorporated in 1995, Krishna Buildspace offers complete in-house capabilities covering design, engineering, pre-construction planning, project management, execution, and allied services. The company executes projects through an integrated in-house model supported by its subsidiaries, enabling it to deliver projects from design to completion without depending on external contractors. Business Segments Residential: Construction of hostels, residential towers, and RCC buildings. Commercial: Welfare centres, administrative buildings, shops, and mixed-use developments. Industrial: Construction and renovation of industrial units and plants, including mechanical and electrical systems. Institutional: Educational buildings, schools, mess facilities, and clubs. Infrastructure: Roads, drainage systems, power connectivity, and supporting infrastructure. Waste Management: Design and execution of sewage treatment plants (STPs) through our subsidiaries. Healthcare: Construction of hospitals, medical research centres, and diagnostic facilities. Over the last decade, the company has completed 82 projects across 8 states, covering 2.30 million sq. ft., with a total value of Rs 6,392.54 million. As of December 15, 2025, it has 19 ongoing projects across 8 states and 2 Union Territories, with an unexecuted contract value of ₹5,241.74 million. Its customer base includes central and state government bodies, public sector undertakings, and private enterprises. The company has successfully executed projects for reputed organizations such as CPWD, NPCC Limited, WAPCOS Limited, and other leading public and private sector clients. Competitive Strengths Established track record with strong in-house capabilities Diversified Order Book and strengthened pre-qualification credentials Strong financial performance and healthy balance sheet Experienced and qualified Promoters and Senior Management team having domain knowledge"
+   ],
+   "desc": [
+    "Incorporated on August 26, 2013, Krishna Buildspace Limited is engaged in construction and infrastructure development through an integrated Engineering, Procurement and Construction (“EPC”) business model, with in-house capabilities across design and architecture, pre-construction planning, engineering, project management and execution. The Company undertakes projects across residential, commercial, industrial, institutional, infrastructure, waste management and healthcare segments. Its services include turnkey project execution, civil and structural works, mechanical, electrical and plumbing (“MEP”) integration, infrastructure development and environmental engineering solutions. Through its Subsidiaries, the Company also undertakes specialised wastewater management projects, including the design and execution of sewage treatment plants (“STPs”). The Company follows an integrated in-house execution model supported by its Subsidiaries, covering the project lifecycle from design and engineering to execution and delivery. Over the last decade, it has executed 85 projects across 11 States and 2 Union Territories, covering an aggregate constructed area of approximately 2.68 million sq. ft. As of October 31, 2026, the Company had 29 ongoing projects across 9 States and 1 Union Territory, with an unexecuted contract value of ₹7,038.32 million. The Company serves central and state government bodies, public sector undertakings and private enterprises. Its project portfolio includes residential buildings, institutional facilities, industrial plants, roads, drainage systems, research facilities and waste management infrastructure. The Company reported revenue from operations of ₹2,558.14 million and profit after tax of ₹250.78 million in Fiscal 2026. As of October 31, 2026, it had 229 permanent employees and 209 contract labourers engaged in project execution and site operations. Competitive Strengths Established Track Record in EPC and Infrastructure Projects. Strong In-House Execution Capabilities. End-to-End Project Delivery Model. Diversified Project Portfolio. Diversified Order Book and Ongoing Projects. Specialised MEP and Wastewater Management Capabilities. Established Relationships with Government and Institutional Clients. Consistent Financial Performance."
+   ],
+   "promoters": "Sandip Mohanbhai Sorathia, Harsukubhai Oghadbhai Bhanderi, Pankajbhai Haribhai Bhanderi, Pravinbhai Chandabhai Sorathia, Mohanbhai Chanabhai Sorathiya, Jayantibhai Chanabhai Sorathia",
+   "objects": {
+    "head": [
+     "#",
+     "Issue Objects",
+     "Est Amt (₹ Cr.)"
+    ],
+    "rows": [
+     [
+      "1",
+      "Funding working capital requirements of the Company",
+      "80.00"
+     ],
+     [
+      "2",
+      "Funding capital expenditure requirements towards purchase of equipment/machineries, and",
+      "5.17"
+     ],
+     [
+      "3",
+      "General Corporate Purposes",
+      ""
+     ],
+     [
+      "",
+      "Total",
+      "85.17"
+     ]
+    ]
+   },
+   "financials": {
+    "head": [
+     "Period Ended",
+     "30 Sep 2026",
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "rows": [
+     [
+      "Assets",
+      "247.55",
+      "227.49",
+      "149.04",
+      "125.59"
+     ],
+     [
+      "Total Income",
+      "159.07",
+      "256.90",
+      "184.53",
+      "172.76"
+     ],
+     [
+      "Profit After Tax",
+      "14.00",
+      "25.08",
+      "15.10",
+      "11.30"
+     ],
+     [
+      "EBITDA",
+      "25.27",
+      "42.51",
+      "28.41",
+      "22.52"
+     ],
+     [
+      "NET Worth",
+      "95.40",
+      "81.62",
+      "46.07",
+      "29.80"
+     ],
+     [
+      "Reserves and Surplus",
+      "60.85",
+      "47.34",
+      "41.59",
+      "26.70"
+     ],
+     [
+      "Total Borrowing",
+      "89.33",
+      "77.40",
+      "59.46",
+      "52.17"
+     ],
+     [
+      "Amount in ₹ Crore"
+     ]
+    ],
+    "title": "Company Financials (Restated Consolidated)",
+    "asOf": "2026-09-30"
+   },
+   "peers": {
+    "head": [
+     "Company Name",
+     "EPS (Basic)",
+     "EPS (Diluted)",
+     "NAV (₹ per share)",
+     "P/E (x)",
+     "RoNW (%)",
+     "P/BV Ratio",
+     "Financial statements"
+    ],
+    "rows": [
+     [
+      "Krishna Buildspace Ltd.",
+      "8.29",
+      "8.29",
+      "27.65",
+      "",
+      "30.73",
+      "",
+      "Consolidated"
+     ],
+     [
+      "Garuda Construction & Engineering Ltd.",
+      "13.17",
+      "13.17",
+      "48.84",
+      "11.51",
+      "26.96",
+      "3.15",
+      "Consolidated"
+     ],
+     [
+      "Ahluwalia Contracts (india) Ltd.",
+      "39.69",
+      "39.69",
+      "307.36",
+      "13.70",
+      "12.91",
+      "1.77",
+      "Consolidated"
+     ],
+     [
+      "B.L.Kashyap & Sons Ltd.",
+      "0.07",
+      "0.07",
+      "23.37",
+      "743.57",
+      "0.29",
+      "2.26",
+      "Consolidated"
+     ],
+     [
+      "Globe Civil Projects Ltd.",
+      "4.18",
+      "4.18",
+      "39.83",
+      "9.15",
+      "9.79",
+      "0.97",
+      "Consolidated"
+     ]
+    ],
+    "asOf": "2026-03-31"
+   },
+   "reservation": {
+    "head": [
+     "Investor Category",
+     "Shares"
+    ],
+    "rows": [
+     [
+      "QIB",
+      "Not more than 50% of the Offer"
+     ],
+     [
+      "Retail",
+      "Not less than 35% of the Offer"
+     ],
+     [
+      "NII",
+      "Not less than 15% of the Offer"
+     ]
+    ]
+   },
+   "kpiPeriods": [
+    {
+     "asOf": "2026-03-31",
+     "roe": 39.28,
+     "roce": 31.26,
+     "ronw": 30.73,
+     "patMargin": 9.76,
+     "ebitdaMargin": 16.55,
+     "debtEquity": 0.95
+    },
+    {
+     "asOf": "2026-09-30",
+     "roe": 15.81,
+     "roce": 13.85,
+     "ronw": 14.67,
+     "patMargin": 8.8,
+     "ebitdaMargin": 15.88,
+     "debtEquity": 0.94
+    }
+   ],
+   "holding": {
+    "promoterPre": 95.24,
+    "promoterPost": 71.23,
+    "sharesPre": 30450621.0,
+    "sharesPost": 39450621.0
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-12-16",
+     "gmp": 0.0,
+     "kostakSauda": "--"
+    }
+   ],
+   "company": {
+    "address": "510-Zion Prime, Thaltej Shilaj Road, Before Shilaj Railway Crossing, Thaltej",
+    "website": "https://www.krishna.build/",
+    "process": "Book Build Issue"
+   }
+  },
+  "1882": {
+   "name": "Supreet Chemicals",
+   "fetchedAt": "2026-12-16T17:55:32+05:30",
+   "about": [
+    "Supreet Chemicals is a specialty Chemical intermediates manufacturer . It specializes in complex chemistries multi-step unit operations and processes. Its products are categorized into several groups like (a) Aromatic Amines and Sulphonamides which include benzene derivative products; (b) Amino Phenols which include phenol derivative products; and (c) Other Specialties. In Fiscal 2025, it has total 135 products. Its products of upto 5 multi-step unit also increased to 74 in fiscal 2025 and products with 6 to 15 multi-step unit increased to 61 in fiscal 2025. Industries served : Its products cater to various industries like textiles, pharmaceuticals, performance chemicals, agro chemicals, and others. In Fiscal 2025, it has served 215 customers, 188 in India and 27 customers globally. Key customers: Colourtex Industries Pvt ltd , Acutaas Chemicals Ltd. (formerly Ami Organics), IPCA Laboratories Ltd, Sudarshan Chemicals Industries Ltd., Archroma International (I) Pvt. Ltd., BASF Advanced Chemicals Co. Ltd., Cropnosys (India) Pvt. Ltd., Star Oxalate Pvt. Ltd., Hangzhou Tianya Industry Co. Ltd., Hangzhou Junying Technology Co. Ltd., Nirchem Dyes & Chemicals Pvt. Ltd., Goodway Chemicals Pvt. Ltd., Shalini Organics Pvt. Ltd., KY Enterprises, India Pesticides Ltd., Baoyi Group Co. Ltd., Dynamic Industries Ltd., SB Global, and Anupam Rasayan India Ltd. Manufacturing : 3 Manufacturing facilities in Vapi, Gujarat with an aggregate installed capacity of 6,962 metric tonnes per annum. The company is planning to expand its manufacturing capacity to 12,985 MTPA. Strengths Extensive portfolio of differentiated products Expertise in handling complex chemistries and multi-step unit operations and processes Diversified end-use industries mitigating sector-specific downturns Diversified customer-base with long-standing customer relationships Diversified domestic and global presence across geographies Integrated manufacturing setup with a track-record of timely capacity additions Experienced Promoters and professional management team"
+   ],
+   "desc": [
+    "Incorporated on July 7, 1992, Supreet Chemicals Limited is engaged in the manufacturing of specialty chemical intermediates. It specialises in handling complex chemistries and multi-step unit operations and processes, supplying chemical intermediates used across a range of industrial applications. The Company’s product portfolio is organised into three principal families: Aromatic Amines and Sulphonamides, Amino Phenols and Other Specialties. Its products cater to end-use industries including textiles, pharmaceuticals, performance chemicals, personal care, agro-chemicals, paints and pigments, food colours and electronic chemicals. The portfolio comprised 168 products as of June 30, 2026, compared with 114 products in Fiscal 2024. The Company’s product selection process focuses on specialised products involving complex chemistries and multiple processing stages, which are developed through in-house research and development, pilot-scale trials, validation and commercialisation. Its product portfolio includes specialty intermediates such as MCA, Sulphonamides, NAPSA and SAMBA. The Company operates three functionally integrated manufacturing facilities in Vapi, Gujarat, with an aggregate installed capacity of 6,962 metric tonnes per annum as of June 30, 2026. The facilities are supported by in-house research and development departments and are equipped to manufacture products involving complex chemical reactions and multi-step processes. The Company is undertaking a capacity expansion at an adjacent site, which is expected to increase its aggregate installed capacity to 12,985 metric tonnes per annum. Its manufacturing facilities are certified under ISO 9001:2015 and ISO 14001:2015 for quality and environmental management systems, respectively. The Company serves domestic and international customers across diversified end-use industries, with a customer base of 276 customers as of June 30, 2026, including 244 domestic customers and 32 customers across 14 countries. Its business also includes contract manufacturing, through which it manufactures products for customers while leveraging its production capabilities and supporting capacity utilisation. The Company is led by its Promoter and Chairman, Harjindersingh Jaswantsingh Sarna, and Promoter and Managing Director, Manjeetsingh Gurbirsingh Sarna, supported by an experienced management team and an in-house R&D team. As of September 30, 2026, the Company had 267 full-time employees and 132 contract labourers across production, research and development, quality assurance, maintenance, finance, administration and other functions. Competitive Strengths Expertise in Complex Chemistries and Multi-Step Processes. Diversified Portfolio of Specialised Products. Presence Across Multiple End-Use Industries. Diversified Customer Base and Long-Standing Relationships. Domestic and International Market Presence. Integrated Manufacturing Infrastructure. Focus on Quality and Environmental Management."
+   ],
+   "promoters": "Harjindersingh Jaswant Singh Sarna, Narendrakaur H.Sarna, Manjeetsingh Gurbirsingh Sarna",
+   "objects": {
+    "head": [
+     "#",
+     "Issue Objects",
+     "Est Amt (₹ Cr.)"
+    ],
+    "rows": [
+     [
+      "1",
+      "Financing the capital expenditure requirements of Company towards Manufacturing Facility 4 (Proposed Greenfield Project)",
+      "272.50"
+     ],
+     [
+      "2",
+      "Repayment or prepayment, in full or in part, of all or a portion of certain outstanding borrowings availed by Company",
+      "65.00"
+     ],
+     [
+      "3",
+      "General Corporate Purposes",
+      ""
+     ],
+     [
+      "",
+      "Total",
+      "337.50"
+     ]
+    ]
+   },
+   "financials": {
+    "head": [
+     "Period Ended",
+     "30 Jun 2026",
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "rows": [
+     [
+      "Assets",
+      "556.68",
+      "573.34",
+      "519.15",
+      "338.76"
+     ],
+     [
+      "Total Income",
+      "106.76",
+      "416.30",
+      "369.15",
+      "243.27"
+     ],
+     [
+      "Profit After Tax",
+      "25.25",
+      "58.22",
+      "51.92",
+      "25.59"
+     ],
+     [
+      "EBITDA",
+      "25.97",
+      "92.08",
+      "78.42",
+      "40.33"
+     ],
+     [
+      "NET Worth",
+      "319.35",
+      "294.19",
+      "237.21",
+      "186.48"
+     ],
+     [
+      "Reserves and Surplus",
+      "306.65",
+      "281.48",
+      "224.51",
+      "173.78"
+     ],
+     [
+      "Total Borrowing",
+      "144.84",
+      "193.35",
+      "200.70",
+      "80.89"
+     ],
+     [
+      "Amount in ₹ Crore"
+     ]
+    ],
+    "title": "Company Financials (Restated)",
+    "asOf": "2026-06-30"
+   },
+   "peers": {
+    "head": [
+     "Company Name",
+     "EPS (Basic)",
+     "EPS (Diluted)",
+     "NAV (₹ per share)",
+     "P/E (x)",
+     "RoNW (%)",
+     "Financial statements"
+    ],
+    "rows": [
+     [
+      "Supreet Chemicals Ltd.",
+      "9.17",
+      "9.17",
+      "46.31",
+      "",
+      "21.91",
+      "Standalone"
+     ],
+     [
+      "Deepak Nitrite Ltd.",
+      "40.36",
+      "40.36",
+      "427.94",
+      "38.01",
+      "9.81",
+      "Consolidated"
+     ],
+     [
+      "Aarti Industries Ltd.",
+      "11.56",
+      "11.55",
+      "164.23",
+      "37.74",
+      "7.25",
+      "Consolidated"
+     ],
+     [
+      "Atul Ltd.",
+      "230.25",
+      "230.25",
+      "2,113.31",
+      "21.96",
+      "11.47",
+      "Consolidated"
+     ],
+     [
+      "Balaji Amines Ltd.",
+      "51.60",
+      "51.60",
+      "610.00",
+      "37.05",
+      "8.75",
+      "Consolidated"
+     ],
+     [
+      "Alkyl Amines Chemicals Ltd.",
+      "35.20",
+      "35.15",
+      "299.81",
+      "44.98",
+      "12.26",
+      "Consolidated"
+     ],
+     [
+      "Neogen Chemicals Ltd.",
+      "10.90",
+      "10.90",
+      "309.40",
+      "269.20",
+      "3.58",
+      "Consolidated"
+     ],
+     [
+      "Rossari Biotech Ltd.",
+      "26.95",
+      "26.93",
+      "240.75",
+      "15.22",
+      "11.85",
+      "Consolidated"
+     ]
+    ],
+    "asOf": "2026-03-31"
+   },
+   "reservation": {
+    "head": [
+     "Investor Category",
+     "Shares"
+    ],
+    "rows": [
+     [
+      "QIB",
+      "Not more than 50% of the Issue"
+     ],
+     [
+      "Retail",
+      "Not less than 35% of the Issue"
+     ],
+     [
+      "NII",
+      "Not less than 15% of the Issue"
+     ]
+    ]
+   },
+   "kpiPeriods": [
+    {
+     "asOf": "2026-03-31",
+     "roe": 21.91,
+     "roce": 19.63,
+     "ronw": 21.91,
+     "patMargin": 13.99,
+     "ebitdaMargin": 22.61,
+     "debtEquity": 0.66
+    },
+    {
+     "asOf": "2026-06-30",
+     "roe": 8.23,
+     "roce": 5.44,
+     "ronw": 8.23,
+     "patMargin": 23.65,
+     "ebitdaMargin": 24.44,
+     "debtEquity": 0.45
+    }
+   ],
+   "holding": {
+    "promoterPre": 73.22,
+    "sharesPre": 70490830.0,
+    "sharesPost": 0.0
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-12-16",
+     "gmp": 0.0,
+     "kostakSauda": "--"
+    }
+   ],
+   "company": {
+    "address": "Plot No. A1/5401 and 5402, Fourth Phase, G.I.D.C, Pardi",
+    "website": "https://www.supreetchemicals.com/",
+    "process": "Book Build Issue"
+   }
+  },
+  "1863": {
+   "name": "Transline Technologies",
+   "fetchedAt": "2026-12-16T17:55:32+05:30",
+   "about": [
+    "Transline Technologies is a technology solutions company specialising in integrated security and surveillance systems, biometric authentication, and AI-powered software solutions. Its business model encompasses system integration projects, SaaS-based subscriptions, hardware and software sales, and technical support services. The company has developed proprietary SaaS platforms, including StorePulse for AI-based video analytics, CamStore for video compression and storage optimisation, and CheckCam for CCTV system health monitoring. These solutions are available as independent cloud-based offerings or integrated into end-to-end technology deployments for government departments, public sector undertakings (PSUs), smart city authorities, and private sector organisations. Key Business Highlights: Customers Served: 296 customers in FY 2025, compared with 183 in FY 2024 and 158 in FY 2023. Order Book: ₹1,986.86 million as of March 31, 2025, covering confirmed projects at different stages of execution. Revenue Mix (FY 2025): Video Surveillance contributed 36.22%, IT Infrastructure 26.43%, Services 18.96%, Biometric Solutions 17.71%, and SaaS Platforms 0.68% of revenue. Employee Strength: The company had 461 employees across engineering, operations, technical support, and administrative functions as of March 31, 2025."
+   ],
+   "desc": [
+    "Incorporated in 2001, Transline Technologies is a specialised technology-solutions provider engaged in integrated security, surveillance, biometric authentication, and AI-driven software platforms. The company generates revenue through system integration contracts, SaaS subscriptions, hardware/software sales, and technical services. Its proprietary SaaS platforms—StorePulse (AI video analytics), CamStore (video compression & storage optimization), and CheckCam (CCTV health monitoring)—are offered as standalone cloud solutions or as part of turnkey deployments across government agencies, PSUs, smart city authorities, and private enterprises. Customers Served: 296 in FY 2025, 183 in FY 2024, and 158 in FY 2023. Order Book: ₹1,986.86 million as of March 31, 2025, comprising confirmed projects at various stages of execution. Revenue Mix (FY 2025): Video surveillance (36.22%), Biometric solutions (17.71%), IT Infra (26.43%), Services (18.96%), SaaS platforms (0.68%). Employees: 461 professionals across engineering, operations, support, and administration (as of March 31, 2025)."
+   ],
+   "promoters": "Arun Gupta, Amita Gupta, Drishti Gupta and RKG Enterprises Pvt.Ltd.",
+   "objects": {
+    "head": [
+     "#",
+     "Issue Objects",
+     "Est Amt (₹ Cr.)"
+    ],
+    "rows": [
+     [
+      "1",
+      "The Company will not receive any proceeds from the Offer for Sale.",
+      ""
+     ]
+    ]
+   },
+   "financials": {
+    "head": [
+     "Period Ended",
+     "31 Mar 2025",
+     "31 Mar 2024",
+     "31 Mar 2023"
+    ],
+    "rows": [
+     [
+      "Assets",
+      "397.47",
+      "219.50",
+      "86.72"
+     ],
+     [
+      "Total Income",
+      "371.91",
+      "226.34",
+      "115.49"
+     ],
+     [
+      "Profit After Tax",
+      "48.33",
+      "35.47",
+      "9.88"
+     ],
+     [
+      "EBITDA",
+      "79.37",
+      "52.27",
+      "15.73"
+     ],
+     [
+      "NET Worth",
+      "178.56",
+      "83.70",
+      "30.05"
+     ],
+     [
+      "Reserves and Surplus",
+      "160.63",
+      "67.49",
+      "22.48"
+     ],
+     [
+      "Total Borrowing",
+      "86.08",
+      "41.43",
+      "6.90"
+     ],
+     [
+      "Amount in ₹ Crore"
+     ]
+    ],
+    "title": "Company Financials (Restated Consolidated)",
+    "asOf": "2025-03-31"
+   },
+   "peers": {
+    "head": [
+     "Company Name",
+     "EPS (Basic)",
+     "EPS (Diluted)",
+     "NAV (per share) (Rs)",
+     "P/E (x)",
+     "RoNW (%)",
+     "P/BV Ratio",
+     "Financial statements"
+    ],
+    "rows": [
+     [
+      "Transline Technologies",
+      "5.44",
+      "5.44",
+      "19.91",
+      "",
+      "36.86",
+      "",
+      "Standalone"
+     ],
+     [
+      "Nelco Limited",
+      "4.18",
+      "4.18",
+      "56.05",
+      "212.58",
+      "7.58",
+      "15.86",
+      "Consolidated"
+     ],
+     [
+      "Orient Technologies Limited",
+      "12.85",
+      "12.85",
+      "79.17",
+      "24.86",
+      "19.98",
+      "4.04",
+      "Standalone"
+     ],
+     [
+      "Allied Digital Services Limited",
+      "4.98",
+      "4.91",
+      "106.73",
+      "31.27",
+      "5.44",
+      "1.46",
+      "Consolidated"
+     ]
+    ],
+    "asOf": "2025-03-31"
+   },
+   "reservation": {
+    "head": [
+     "Investor Category",
+     "Shares Offered"
+    ],
+    "rows": [
+     [
+      "QIB Shares Offered",
+      "Not more than 50% of the Offer"
+     ],
+     [
+      "Retail Shares Offered",
+      "Not less than 35% of the Offer"
+     ],
+     [
+      "NII Shares Offered",
+      "Not less than 15% of the Offer"
+     ]
+    ]
+   },
+   "kpiPeriods": [
+    {
+     "asOf": "2025-03-31",
+     "roe": 36.86,
+     "roce": 53.37,
+     "ronw": 36.86,
+     "patMargin": 13.0,
+     "ebitdaMargin": 21.39,
+     "debtEquity": 0.48
+    }
+   ],
+   "holding": {
+    "promoterPre": 70.81,
+    "sharesPre": 89675000.0,
+    "sharesPost": 89675000.0
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-12-16",
+     "gmp": 7.0,
+     "est": 7.0,
+     "pct": 0.0,
+     "kostakSauda": "--"
+    }
+   ],
+   "company": {
+    "address": "23-A, Shivaji Marg, Third Floor",
+    "website": "http://www.translineindia.com/",
+    "process": "Book Build Issue"
+   }
   }
  },
  "players": {
@@ -144902,11 +145796,14 @@
    "1634",
    "1680",
    "1814",
+   "1863",
+   "1882",
    "1913",
    "1918",
    "1929",
    "2002",
    "2040",
+   "2091",
    "2095",
    "2221",
    "2308",
@@ -145099,7 +145996,7 @@
   ]
  },
  "tape": {
-  "asOf": "2026-12-16T11:39:00+05:30",
+  "asOf": "2026-12-16T17:56:05+05:30",
   "dates": [
    "2026-03-16",
    "2026-03-17",
@@ -317684,6 +318581,18 @@
   "1629": {
    "src": "neptune-holidays-logo.png",
    "at": "2026-12-16"
+  },
+  "2091": {
+   "src": "krishna-buildspace-logo.png",
+   "at": "2026-12-16"
+  },
+  "1882": {
+   "src": "logo-supreet.png",
+   "at": "2026-12-16"
+  },
+  "1863": {
+   "src": "transline-technologies-logo.png",
+   "at": "2026-12-16"
   }
  },
  "calendar": {
@@ -318924,6 +319833,22 @@
    },
    {
     "date": "2026-12-22",
+    "kind": "open",
+    "name": "Krishna Buildspace",
+    "igId": "2091",
+    "sme": false,
+    "src": "record"
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "open",
+    "name": "Supreet Chemicals",
+    "igId": "1882",
+    "sme": false,
+    "src": "record"
+   },
+   {
+    "date": "2026-12-22",
     "kind": "close",
     "name": "Anjali Labtech",
     "igId": "2040",
@@ -319169,6 +320094,22 @@
    },
    {
     "date": "2026-12-24",
+    "kind": "close",
+    "name": "Krishna Buildspace",
+    "igId": "2091",
+    "sme": false,
+    "src": "record"
+   },
+   {
+    "date": "2026-12-24",
+    "kind": "close",
+    "name": "Supreet Chemicals",
+    "igId": "1882",
+    "sme": false,
+    "src": "record"
+   },
+   {
+    "date": "2026-12-24",
     "kind": "allotment",
     "name": "Ecofuel Systems India",
     "igId": "1634",
@@ -319359,8 +320300,24 @@
    {
     "date": "2026-12-28",
     "kind": "allotment",
+    "name": "Krishna Buildspace",
+    "igId": "2091",
+    "sme": false,
+    "src": "record"
+   },
+   {
+    "date": "2026-12-28",
+    "kind": "allotment",
     "name": "NDR InvIT Trust InvIT",
     "igId": "2390",
+    "sme": false,
+    "src": "record"
+   },
+   {
+    "date": "2026-12-28",
+    "kind": "allotment",
+    "name": "Supreet Chemicals",
+    "igId": "1882",
     "sme": false,
     "src": "record"
    },
@@ -319453,8 +320410,24 @@
    {
     "date": "2026-12-29",
     "kind": "refund",
+    "name": "Krishna Buildspace",
+    "igId": "2091",
+    "sme": false,
+    "src": "record"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "refund",
     "name": "NDR InvIT Trust InvIT",
     "igId": "2390",
+    "sme": false,
+    "src": "record"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "refund",
+    "name": "Supreet Chemicals",
+    "igId": "1882",
     "sme": false,
     "src": "record"
    },
@@ -319500,6 +320473,22 @@
     "sme": false,
     "src": "anchors",
     "amountCr": 13.53
+   },
+   {
+    "date": "2026-12-30",
+    "kind": "listing",
+    "name": "Krishna Buildspace",
+    "igId": "2091",
+    "sme": false,
+    "src": "record"
+   },
+   {
+    "date": "2026-12-30",
+    "kind": "listing",
+    "name": "Supreet Chemicals",
+    "igId": "1882",
+    "sme": false,
+    "src": "record"
    },
    {
     "date": "2026-12-30",
@@ -319994,6 +320983,24 @@
     "sme": false,
     "src": "anchors",
     "amountCr": 180.0
+   },
+   {
+    "date": "2027-01-27",
+    "kind": "lockin30",
+    "name": "Krishna Buildspace",
+    "igId": "2091",
+    "sme": false,
+    "src": "anchors",
+    "amountCr": null
+   },
+   {
+    "date": "2027-01-27",
+    "kind": "lockin30",
+    "name": "Supreet Chemicals",
+    "igId": "1882",
+    "sme": false,
+    "src": "anchors",
+    "amountCr": null
    },
    {
     "date": "2027-01-27",
@@ -320502,6 +321509,44 @@
      "2374"
     ]
    },
+   "2091": {
+    "name": "Krishna Buildspace",
+    "sme": false,
+    "status": "Upcoming",
+    "open": "2026-12-22",
+    "close": "2026-12-24",
+    "allotment": "2026-12-28",
+    "refund": "2026-12-29",
+    "listing": "2026-12-30",
+    "releaseDate": "2026-12-29",
+    "releaseSrc": "refund",
+    "blockedDays": 5,
+    "fundReuse": [],
+    "lockIn30": "2027-01-27",
+    "lockIn90": "2027-03-28"
+   },
+   "1882": {
+    "name": "Supreet Chemicals",
+    "sme": false,
+    "status": "Upcoming",
+    "open": "2026-12-22",
+    "close": "2026-12-24",
+    "allotment": "2026-12-28",
+    "refund": "2026-12-29",
+    "listing": "2026-12-30",
+    "releaseDate": "2026-12-29",
+    "releaseSrc": "refund",
+    "blockedDays": 5,
+    "fundReuse": [],
+    "lockIn30": "2027-01-27",
+    "lockIn90": "2027-03-28"
+   },
+   "1863": {
+    "name": "Transline Technologies",
+    "sme": false,
+    "status": "Upcoming",
+    "fundReuse": []
+   },
    "2002": {
     "name": "Govindah Nutrition",
     "sme": true,
@@ -320903,7 +321948,7 @@
      "2026-12",
      "2027-01"
     ],
-    "events": 209
+    "events": 219
    },
    "ig607": {
     "rows": 14,
