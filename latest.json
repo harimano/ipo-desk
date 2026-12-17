@@ -1,6 +1,6 @@
 {
  "meta": {
-  "asOf": "2026-12-17T02:58:01+05:30",
+  "asOf": "2026-12-17T06:47:02+05:30",
   "awaitingData": [
    "ILJIN Electronics",
    "SJVN Green Energy",
@@ -18,7 +18,7 @@
    "Bajaj Energy",
    "Gretex Share Broking"
   ],
-  "label": "17 Dec 2026, 02:58 IST",
+  "label": "17 Dec 2026, 06:47 IST",
   "marketNotes": [
    "9 Sep refresh: Trendlyne MCP attached (7 calls — 8 parent prices at the 8 Sep close, SAST logs for RELIANCE, COALINDIA, EDELWEISS, HEROMOTOCO). Collector feed still unconfigured. Superinvestor move prices and the quota pipeline are carried from 8 Sep.",
    "Six mainboard issues opened today (ARCIL, LCC Projects, Karamtara, Rentomojo, Manipal Payment, Steamhouse) plus SME Amtech Esters, Vinod Texworld and Infrax Renewable. Pranav Constructions and Apana Logistics close today; Qualiance International closed 8 Sep and lists 11 Sep.",
@@ -45,7 +45,6 @@
    "[gmp] gmp: no grey-market print found for open issue Harit Industries",
    "[details] no InvestorGain record matched (name + opening date): Oravel Stays",
    "[subscription] subscription missing for Appl Containers, Carlsberg India, Hotel Polo Towers, Ujin Pharma, Harit Industries — check NSE/BSE ids on the row",
-   "[parents] no NSE symbol found for investor stocks: Indo SMC, NSE (upcoming) — BSE-only, or add to data/aliases.json",
    "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics"
   ]
  },
@@ -308,35 +307,6 @@
      {
       "symbol": "SWARAJENG",
       "name": "Swaraj Engines Limited"
-     }
-    ]
-   }
-  },
-  {
-   "name": "Sagar Defence Engineering",
-   "window": null,
-   "stage": "DRHP filed 19 Nov 2026",
-   "sizeCr": null,
-   "sizeText": "DRHP 19 Nov",
-   "note": null,
-   "parent": null,
-   "sources": [
-    "https://www.sebi.gov.in/filings/public-issues/nov-2026/sagar-defence-engineering-limited-udrhp-i_105801.html"
-   ],
-   "auto": true,
-   "lastFiling": {
-    "register": "DRHP",
-    "kind": "DRHP",
-    "date": "2026-11-19",
-    "title": "Sagar Defence Engineering Limited -UDRHP- I Sagar Defence Engineering Limited - Draft Abridged Prospectus",
-    "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sagar-defence-engineering-limited-udrhp-i_105801.html"
-   },
-   "quotaCandidate": {
-    "via": "name",
-    "parents": [
-     {
-      "symbol": "SAGCEM",
-      "name": "Sagar Cements Limited"
      }
     ]
    }
@@ -2300,7 +2270,7 @@
    "name": "Lalbaba Engineering",
    "slug": "lalbaba-engineering",
    "type": "Mainboard",
-   "status": "Closed",
+   "status": "Listed",
    "open": "2026-12-10",
    "close": "2026-12-14",
    "allotment": "2026-12-15",
@@ -2447,7 +2417,7 @@
    "name": "Social Worth Technologies",
    "slug": "social-worth-technologies",
    "type": "Mainboard",
-   "status": "Closed",
+   "status": "Listed",
    "open": "2026-12-10",
    "close": "2026-12-14",
    "allotment": "2026-12-15",
@@ -3040,7 +3010,7 @@
    "igId": "1814",
    "bseIpoNo": "8147",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-17T02:55:08+05:30",
+   "igFetchedAt": "2026-12-17T06:44:10+05:30",
    "refund": "2026-12-22",
    "sector": "Paper & Paper Products",
    "anchorShares": 17708332,
@@ -3062,9 +3032,9 @@
      "lots": 67
     }
    },
-   "gmpAsOf": "2026-12-16T23:37:00+05:30",
+   "gmpAsOf": "2026-12-17T06:02:00+05:30",
    "gmpEve": 6.0,
-   "gmpEveAsOf": "2026-12-16T23:37:00+05:30",
+   "gmpEveAsOf": "2026-12-17T06:02:00+05:30",
    "facts": {
     "sector": "Paper & Paper Products",
     "listingAt": "BSE, NSE",
@@ -3134,7 +3104,7 @@
      "received": 57093,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-17T02:55:38+05:30"
+    "asOf": "2026-12-17T06:44:31+05:30"
    }
   },
   {
@@ -3180,7 +3150,7 @@
    "igId": "2374",
    "bseIpoNo": "8148",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-17T02:55:08+05:30",
+   "igFetchedAt": "2026-12-17T06:44:10+05:30",
    "sector": "Microfinance Institutions",
    "anchorShares": 57351817,
    "logo": "svatantra-microfin-limited-logo.png",
@@ -3241,9 +3211,9 @@
      "offered": 1210000
     }
    },
-   "gmpAsOf": "2026-12-16T23:37:00+05:30",
+   "gmpAsOf": "2026-12-17T06:02:00+05:30",
    "gmpEve": 1.0,
-   "gmpEveAsOf": "2026-12-16T23:37:00+05:30",
+   "gmpEveAsOf": "2026-12-17T06:02:00+05:30",
    "gmpSrc": "investorgain",
    "gmpWitness": {
     "src": "ipowatch",
@@ -3287,7 +3257,7 @@
      "received": 37068,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-17T02:55:44+05:30"
+    "asOf": "2026-12-17T06:44:37+05:30"
    }
   },
   {
@@ -3325,7 +3295,7 @@
    "igId": "1913",
    "bseIpoNo": "8149",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-17T02:55:08+05:30",
+   "igFetchedAt": "2026-12-17T06:44:10+05:30",
    "refund": "2026-12-23",
    "sector": "Industrial Products",
    "anchorShares": 0,
@@ -3347,9 +3317,9 @@
      "lots": 68
     }
    },
-   "gmpAsOf": "2026-12-16T23:37:00+05:30",
+   "gmpAsOf": "2026-12-17T06:02:00+05:30",
    "gmpEve": 26.0,
-   "gmpEveAsOf": "2026-12-16T23:37:00+05:30",
+   "gmpEveAsOf": "2026-12-17T06:02:00+05:30",
    "facts": {
     "sector": "Industrial Products",
     "listingAt": "BSE, NSE",
@@ -3432,14 +3402,14 @@
     "gmpPct": 23.76,
     "agree": false
    },
-   "igFetchedAt": "2026-12-17T02:55:08+05:30",
+   "igFetchedAt": "2026-12-17T06:44:10+05:30",
    "refund": "2026-12-23",
    "sector": "Breweries & Distilleries",
    "anchorShares": 0,
    "logo": "carlsberg-india_logo.png",
-   "gmpAsOf": "2026-12-16T23:37:00+05:30",
+   "gmpAsOf": "2026-12-17T06:02:00+05:30",
    "gmpEve": 90.0,
-   "gmpEveAsOf": "2026-12-16T23:37:00+05:30",
+   "gmpEveAsOf": "2026-12-17T06:02:00+05:30",
    "facts": {
     "sector": "Breweries & Distilleries",
     "listingAt": "BSE, NSE",
@@ -3525,7 +3495,7 @@
    "igId": "1918",
    "bseIpoNo": "8153",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-17T02:55:08+05:30",
+   "igFetchedAt": "2026-12-17T06:44:10+05:30",
    "sector": "Hotels & Resorts",
    "anchorShares": 0,
    "logo": "hotel-polo-towers-logo.png",
@@ -3585,9 +3555,9 @@
      "lots": 68
     }
    },
-   "gmpAsOf": "2026-12-16T23:35:00+05:30",
+   "gmpAsOf": "2026-12-17T05:53:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-16T23:35:00+05:30"
+   "gmpEveAsOf": "2026-12-17T05:53:00+05:30"
   },
   {
    "name": "Ujin Pharma",
@@ -3624,7 +3594,7 @@
    "igId": "2308",
    "bseIpoNo": "8152",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-17T02:55:08+05:30",
+   "igFetchedAt": "2026-12-17T06:44:10+05:30",
    "refund": "2026-12-23",
    "sector": "Specialty Chemicals",
    "anchorShares": 0,
@@ -3685,9 +3655,9 @@
      "lots": 73
     }
    },
-   "gmpAsOf": "2026-12-16T23:37:00+05:30",
+   "gmpAsOf": "2026-12-17T06:02:00+05:30",
    "gmpEve": 5.0,
-   "gmpEveAsOf": "2026-12-16T23:37:00+05:30",
+   "gmpEveAsOf": "2026-12-17T06:02:00+05:30",
    "gmpSrc": "investorgain",
    "gmpWitness": {
     "src": "ipowatch",
@@ -3802,7 +3772,7 @@
    "bandLow": 144.0,
    "bandHigh": 145.0,
    "lotSize": 103,
-   "issueSizeCr": 750.0,
+   "issueSizeCr": 755.21,
    "freshCr": 450.0,
    "ofsCr": 300.0,
    "gmp": 0.0,
@@ -3952,7 +3922,7 @@
    "freshCr": 1200.0,
    "ofsCr": 2209.5,
    "gmp": 27.0,
-   "gmpPct": 0.0,
+   "gmpPct": null,
    "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
@@ -4962,7 +4932,7 @@
    "name": "Sobo Films Holdings",
    "slug": "sobo-films-holdings",
    "type": "BSE SME",
-   "status": "Listed",
+   "status": "Closed",
    "open": "2026-12-09",
    "close": "2026-12-11",
    "allotment": "2026-12-14",
@@ -5238,7 +5208,7 @@
     "snii": 0.2,
     "retail": 0.32,
     "total": 1.57,
-    "asOf": "2026-12-17T02:56:10+05:30",
+    "asOf": "2026-12-17T06:45:02+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5257,7 +5227,7 @@
    "igId": "2514",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-17T02:55:08+05:30",
+   "igFetchedAt": "2026-12-17T06:44:10+05:30",
    "refund": "2026-12-21",
    "sector": "Consumer Electronics",
    "anchorShares": 1364400,
@@ -5311,9 +5281,9 @@
     },
     "asOf": "2026-12-16T16:20:00+05:30"
    },
-   "gmpAsOf": "2026-12-16T23:28:00+05:30",
+   "gmpAsOf": "2026-12-17T06:01:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-16T23:28:00+05:30",
+   "gmpEveAsOf": "2026-12-17T06:01:00+05:30",
    "apps": {
     "qib": {
      "reserved": 762,
@@ -5345,7 +5315,7 @@
      "received": 235,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-17T02:56:10+05:30"
+    "asOf": "2026-12-17T06:45:02+05:30"
    }
   },
   {
@@ -5363,9 +5333,9 @@
    "issueSizeCr": 69.08,
    "freshCr": 69.08,
    "ofsCr": null,
-   "gmp": 25.0,
-   "gmpPct": 12.89,
-   "gmpTrend": "flat",
+   "gmp": 35.0,
+   "gmpPct": 18.04,
+   "gmpTrend": "up",
    "sub": {
     "qib": 3.76,
     "nii": 1.03,
@@ -5373,7 +5343,7 @@
     "snii": 1.1,
     "retail": 0.23,
     "total": 0.48,
-    "asOf": "2026-12-17T02:56:10+05:30",
+    "asOf": "2026-12-17T06:45:03+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5392,7 +5362,7 @@
    "igId": "1680",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-17T02:55:08+05:30",
+   "igFetchedAt": "2026-12-17T06:44:10+05:30",
    "refund": "2026-12-21",
    "sector": "Healthcare Service Provider",
    "anchorShares": 0,
@@ -5443,15 +5413,15 @@
     },
     "asOf": "2026-12-15T10:10:00+05:30"
    },
-   "gmpAsOf": "2026-12-16T23:37:00+05:30",
-   "gmpEve": 25.0,
-   "gmpEveAsOf": "2026-12-16T23:37:00+05:30",
+   "gmpAsOf": "2026-12-17T06:02:00+05:30",
+   "gmpEve": 35.0,
+   "gmpEveAsOf": "2026-12-17T06:02:00+05:30",
    "gmpSrc": "investorgain",
    "gmpWitness": {
     "src": "ipowatch",
     "gmp": 25.0,
     "gmpPct": 12.89,
-    "agree": true
+    "agree": false
    },
    "apps": {
     "qib": {
@@ -5484,7 +5454,7 @@
      "received": 625,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-17T02:56:10+05:30"
+    "asOf": "2026-12-17T06:45:03+05:30"
    }
   },
   {
@@ -5509,7 +5479,7 @@
     "other": 5.39,
     "retail": 4.08,
     "total": 4.73,
-    "asOf": "2026-12-17T02:56:10+05:30",
+    "asOf": "2026-12-17T06:45:03+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5528,7 +5498,7 @@
    "igId": "2363",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-17T02:55:08+05:30",
+   "igFetchedAt": "2026-12-17T06:44:10+05:30",
    "refund": "2026-12-21",
    "sector": "Other Telecom Services",
    "anchorShares": 0,
@@ -5579,9 +5549,9 @@
     },
     "asOf": "2026-12-15T11:15:00+05:30"
    },
-   "gmpAsOf": "2026-12-16T23:37:00+05:30",
+   "gmpAsOf": "2026-12-17T06:02:00+05:30",
    "gmpEve": 8.0,
-   "gmpEveAsOf": "2026-12-16T23:37:00+05:30",
+   "gmpEveAsOf": "2026-12-17T06:02:00+05:30",
    "gmpSrc": "investorgain",
    "gmpWitness": {
     "src": "ipowatch",
@@ -5605,7 +5575,7 @@
      "received": 2083,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-17T02:56:10+05:30"
+    "asOf": "2026-12-17T06:45:03+05:30"
    }
   },
   {
@@ -5633,7 +5603,7 @@
     "snii": 0.15,
     "retail": 0.16,
     "total": 0.96,
-    "asOf": "2026-12-17T02:56:11+05:30",
+    "asOf": "2026-12-17T06:45:04+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5652,7 +5622,7 @@
    "igId": "2404",
    "bseIpoNo": "8143",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-17T02:55:08+05:30",
+   "igFetchedAt": "2026-12-17T06:44:10+05:30",
    "refund": "2026-12-21",
    "sector": "Paper & Paper Products",
    "anchorShares": 0,
@@ -5674,9 +5644,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-16T23:30:00+05:30",
+   "gmpAsOf": "2026-12-17T05:55:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-16T23:30:00+05:30",
+   "gmpEveAsOf": "2026-12-17T05:55:00+05:30",
    "facts": {
     "sector": "Paper & Paper Products",
     "listingAt": "BSE SME",
@@ -5738,7 +5708,7 @@
      "received": 171,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-17T02:56:11+05:30"
+    "asOf": "2026-12-17T06:45:04+05:30"
    }
   },
   {
@@ -5776,7 +5746,7 @@
    "igId": "2221",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-17T02:55:08+05:30",
+   "igFetchedAt": "2026-12-17T06:44:10+05:30",
    "refund": "2026-12-23",
    "sector": "Other Textile Products",
    "anchorShares": 0,
@@ -5798,9 +5768,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-16T23:32:00+05:30",
+   "gmpAsOf": "2026-12-17T05:57:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-16T23:32:00+05:30",
+   "gmpEveAsOf": "2026-12-17T05:57:00+05:30",
    "facts": {
     "sector": "Other Textile Products",
     "listingAt": "NSE SME",
@@ -20918,7 +20888,7 @@
    ],
    "nsdl": {
     "asOf": "2026-12-16",
-    "checkedAt": "2026-12-16T21:27:58+00:00",
+    "checkedAt": "2026-12-17T01:16:58+00:00",
     "years": [
      [
       "2015-16",
@@ -99839,205 +99809,205 @@
   ]
  },
  "integrity": {
-  "asOf": "2026-12-17T02:58:01+05:30",
+  "asOf": "2026-12-17T06:47:02+05:30",
   "checks": [
    {
     "area": "calendar",
     "method": "investorgain:ok",
     "status": "ok",
-    "asOf": "2026-12-17T02:55:05+05:30",
-    "elapsed": 4.55,
+    "asOf": "2026-12-17T06:44:08+05:30",
+    "elapsed": 4.36,
     "calls": 5,
-    "note": "investorgain list=25 carried=8 +nse=11 +bse=8 exchange-only=0: 19 mainboard, 11 sme; 11 open, 9 upcoming",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "note": "investorgain list=24 carried=6 +nse=11 +bse=8 exchange-only=0: 19 mainboard, 11 sme; 11 open, 9 upcoming",
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T18:58:00+05:30"
    },
    {
     "area": "gmp",
     "method": "investorgain:ok, ipowatch:ok",
     "status": "ok",
-    "asOf": "16-Dec 9:37",
-    "elapsed": 2.61,
+    "asOf": "17-Dec 6:37",
+    "elapsed": 1.86,
     "calls": 2,
-    "note": "gmp: 17 board rows patched via investorgain; 20 active, 10 of them matched; gmp: second site — 6 agree (within 2% of the issue price), 4 differ, 1 quoted by one site only; gmp: 7 GMP-site names not on the board: Gujarat Victory Forging (₹0.5, investorgain); Integris Medtech (₹12, investorgain); Mehta Hitech (₹26, investorgain); Milestone Gears (₹6, investorgain); Shreyas Fabtech (₹3, investorgain); Tmc Transformers (India) (₹14, investorgain); Yogiraj Powertech (₹1, investorgain)",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "note": "gmp: 17 board rows patched via investorgain; 20 active, 10 of them matched; gmp: second site — 5 agree (within 2% of the issue price), 5 differ, 1 quoted by one site only; gmp: 7 GMP-site names not on the board: Gujarat Victory Forging (₹0.5, investorgain); Integris Medtech (₹12, investorgain); Mehta Hitech (₹26, investorgain); Milestone Gears (₹6, investorgain); Shreyas Fabtech (₹3, investorgain); Tmc Transformers (India) (₹14, investorgain); Yogiraj Powertech (₹1, investorgain)",
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T10:22:00+05:30"
    },
    {
     "area": "details",
     "method": "investorgain-list:ok, investorgain:ok",
     "status": "ok",
-    "asOf": "2026-12-17T02:55:08+05:30",
-    "elapsed": 23.47,
-    "calls": 19,
-    "note": "18 records fetched for 29 identified listings (1 without an id); 1 anchor books updated, 132 on file; 1 first records fetched for upcoming issues",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "asOf": "2026-12-17T06:44:10+05:30",
+    "elapsed": 15.21,
+    "calls": 12,
+    "note": "11 records fetched for 29 identified listings (1 without an id); 0 anchor books updated, 132 on file",
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T10:22:00+05:30"
    },
    {
     "area": "subscription",
     "method": "narada+nse:ok",
     "status": "ok",
-    "asOf": "2026-12-17T02:56:17+05:30",
-    "elapsed": 45.18,
+    "asOf": "2026-12-17T06:45:09+05:30",
+    "elapsed": 44.35,
     "calls": 23,
     "note": "6/11 rows patched via narada, nse; no subscription for: Appl Containers, Carlsberg India, Hotel Polo Towers, Ujin Pharma, Harit Industries",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T10:22:00+05:30"
    },
    {
     "area": "listings",
     "method": "yahoo:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 15.37,
+    "elapsed": 22.96,
     "calls": 0,
-    "note": "19 names priced, 4 moved to recent, 0 history points; mainboard: 2 patched names not on the board: Mehta Hitech, Milestone Gears",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "note": "17 names priced, 2 moved to recent, 0 history points",
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T18:58:00+05:30"
    },
    {
     "area": "history",
     "method": "investorgain-566:ok, investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-17",
-    "elapsed": 3.66,
+    "elapsed": 3.61,
     "calls": 2,
     "note": "1438 listings since 2022 (1010 SME); fetched 2026: 335; QIB on file for 129 of 428 mainboard issues; shareholder-quota books frozen for 1",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T18:58:00+05:30"
    },
    {
     "area": "tape",
     "method": "nsearchives:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 0.89,
-    "calls": 2,
-    "note": "240 listings with an NSE symbol; 1 NSE file(s) read, 174 closes added; 186 trading days on file, 0 still to fill · 96 BSE-only listings; 1 BSE file(s) read, 78 closes added, 186 days on file",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "elapsed": 0.01,
+    "calls": 0,
+    "note": "241 listings with an NSE symbol; 0 NSE file(s) read, 0 closes added; 186 trading days on file, 0 still to fill · 96 BSE-only listings; 0 BSE file(s) read, 0 closes added, 186 days on file",
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T18:58:00+05:30"
    },
    {
     "area": "anchorbook",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-17",
-    "elapsed": 2.71,
+    "elapsed": 2.81,
     "calls": 2,
-    "note": "0 anchor books read (2 without an anchor table, 0 failed); 944 on file, 589 partial (feed gave only the first names); 0 of 1439 listings still to fetch",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "note": "2 anchor books read (0 without an anchor table, 0 failed); 946 on file, 589 partial (feed gave only the first names); 0 of 1440 listings still to fetch",
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T18:58:00+05:30"
    },
    {
     "area": "evidence",
     "method": "computed:ok",
     "status": "ok",
     "asOf": "2026-12-17",
-    "elapsed": 0.13,
+    "elapsed": 0.11,
     "calls": 0,
-    "note": "track records: 944 of 944 anchor books have an outcome; 945 of 1544 investors with 2+; 1438 listings; windows: mainboard 134, SME 225; 4 warnings",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "note": "track records: 944 of 946 anchor books have an outcome; 945 of 1544 investors with 2+; 1438 listings; windows: mainboard 134, SME 225; 4 warnings",
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T18:58:00+05:30"
    },
    {
     "area": "players",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-17",
-    "elapsed": 48.45,
+    "elapsed": 47.15,
     "calls": 54,
-    "note": "53 of 2838 anchor investors read (0 failed); names found for 6 of 25 unlisted issues",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "note": "53 of 2838 anchor investors read (0 failed); names found for 5 of 24 unlisted issues",
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T18:58:00+05:30"
    },
    {
     "area": "parents",
     "method": "yahoo:ok",
     "status": "ok",
     "asOf": "2026-12-15",
-    "elapsed": 12.62,
-    "calls": 2,
+    "elapsed": 14.07,
+    "calls": 0,
     "note": "5/5 parent prices; 31/35 investor stocks priced",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T18:58:00+05:30"
    },
    {
     "area": "filings",
     "method": "bse_ann:ok, sebi:ok, nse_ann:ok",
     "status": "ok",
     "asOf": "2026-12-17",
-    "elapsed": 3.78,
+    "elapsed": 5.23,
     "calls": 7,
-    "note": "bse_ann: feed of 1 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: 1457 announcements scanned, 0 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 40 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 13 leads held; 18 rows patched, 15 kept previous stage",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "note": "bse_ann: feed of 1 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: 1459 announcements scanned, 0 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 39 names; 0 new from the DRHP register, 0 moved to RHP filed, 1 left for the board; discover: 3 candidates (1 by announcement, 2 by group name); 13 leads held; 18 rows patched, 15 kept previous stage",
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T18:58:00+05:30"
    },
    {
     "area": "planner",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-17",
-    "elapsed": 3.41,
+    "elapsed": 3.43,
     "calls": 3,
-    "note": "283 events 2026-12-10..2027-01-31, 25 issues with terms, 13 from the report only",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "note": "283 events 2026-12-10..2027-01-31, 24 issues with terms, 13 from the report only",
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T18:58:00+05:30"
    },
    {
     "area": "offers",
     "method": "bse:ok",
     "status": "ok",
     "asOf": "2026-12-17",
-    "elapsed": 4.48,
+    "elapsed": 3.06,
     "calls": 3,
     "note": "bse rows=19: 9 rights, 20 buybacks, 2 ofs, 3 ncd; 19 refreshed, 0 new, 0 closed windows dropped",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T18:58:00+05:30"
    },
    {
     "area": "flows",
     "method": "nse:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 4.23,
+    "elapsed": 5.39,
     "calls": 4,
     "note": "2026-12-16 already in history; nsdl to 2026-12-16: 12 months, 12 years; FII +1,984 / DII -426 Cr",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T18:58:00+05:30"
    },
    {
     "area": "deals",
     "method": "nsearchives:ok",
     "status": "ok",
     "asOf": "2026-12-16",
-    "elapsed": 2.56,
+    "elapsed": 2.45,
     "calls": 4,
-    "note": "bulk.csv: 193 deals; block.csv: 12 deals; 0 tracked-investor deals of 205; 13 patterns; BSE bulk: 58 deals, 7 in this year's listings; BSE block: 2 deals, 0 in this year's listings; listing deals: 22 of today's 205 deals are in this year's listings (10 stocks); 1317 kept over 60 days; 239 of 336 listings have an NSE symbol; 258 with a BSE code",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "note": "bulk.csv: 193 deals; block.csv: 12 deals; 0 tracked-investor deals of 205; 13 patterns; BSE bulk: 58 deals, 7 in this year's listings; BSE block: 2 deals, 0 in this year's listings; listing deals: 22 of today's 205 deals are in this year's listings (10 stocks); 1317 kept over 60 days; 240 of 337 listings have an NSE symbol; 260 with a BSE code",
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T18:58:00+05:30"
    },
    {
     "area": "news",
     "method": "rss:ok",
     "status": "ok",
     "asOf": "2026-12-16T23:09:11+05:30",
-    "elapsed": 0.46,
+    "elapsed": 0.62,
     "calls": 3,
     "note": "business-standard: 9/35 primary-market items; economic-times: 9/50 primary-market items; moneycontrol-ipo: blocked — HTTP 403; 18 fresh, 25 kept",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T18:58:00+05:30"
    },
    {
     "area": "logos",
-    "method": "chittorgarh.net:ok",
+    "method": "none:ok",
     "status": "ok",
     "asOf": "2026-12-17",
-    "elapsed": 0.4,
-    "calls": 1,
-    "note": "1 logos made, 0 missing, 0 errors; 0 left; 121 on file",
-    "lastOk": "2026-12-17T02:58:01+05:30",
-    "dueBy": "2026-12-17T07:28:00+05:30"
+    "elapsed": 0.0,
+    "calls": 0,
+    "note": "121 logos on file; none to fetch",
+    "lastOk": "2026-12-17T06:47:02+05:30",
+    "dueBy": "2026-12-17T18:58:00+05:30"
    },
    {
     "area": "research layer",
@@ -100049,7 +100019,7 @@
     "area": "run",
     "method": "collector",
     "status": "ok",
-    "note": "181s, 136 calls, 18/18 modules ok"
+    "note": "179s, 124 calls, 18/18 modules ok"
    }
   ],
   "discrepancies": [
@@ -125513,9 +125483,13 @@
     "symbol": "VERITASFIN",
     "triedOn": "2026-12-16"
    },
-   "Sobo Films Holdings": {
-    "symbol": "SOBO",
-    "triedOn": "2026-12-16"
+   "Lalbaba Engineering": {
+    "symbol": "LALBABA",
+    "triedOn": "2026-12-17"
+   },
+   "Social Worth Technologies": {
+    "symbol": "FIBE",
+    "triedOn": "2026-12-17"
    }
   }
  },
@@ -139203,7 +139177,7 @@
   },
   "2374": {
    "name": "Svatantra Microfin",
-   "fetchedAt": "2026-12-17T02:55:08+05:30",
+   "fetchedAt": "2026-12-17T06:44:10+05:30",
    "about": [
     "Svatantra Microfin Limited is an NBFC-MFI focused on providing financial services to economically weaker and underserved borrowers across India, primarily through the Joint Liability Group (JLG) lending model, with a strong focus on women borrowers in rural and semi-urban areas. The Company also provides individual loans and operates a secured housing finance business through its subsidiary, SMHFCL. The Company has a geographically diversified pan-India network supported by a technology-enabled and phygital operating model covering borrower acquisition, credit assessment, loan disbursement and collections. Its borrower-centric approach, strong risk management practices, established lender relationships and competitive borrowing costs support its business operations and asset quality. Strengths Large-scale NBFC-MFI business with a geographically diversified network. Strong institutional investor backing and experienced management team. Focus on women borrowers and underserved rural and semi-urban markets. Robust asset quality supported by risk management and collection mechanisms. Competitive borrowing costs backed by strong credit ratings and lender relationships. Technology-enabled and scalable phygital operating model. Diversified lending portfolio, including individual loans and housing finance."
    ],
@@ -139449,6 +139423,13 @@
    },
    "gmpHistory": [
     {
+     "date": "2026-12-17",
+     "gmp": 1.0,
+     "est": 111.0,
+     "pct": 0.91,
+     "kostakSauda": "100/1400"
+    },
+    {
      "date": "2026-12-16",
      "gmp": 1.0,
      "est": 111.0,
@@ -139513,7 +139494,7 @@
   },
   "2514": {
    "name": "Alps Digital Devices",
-   "fetchedAt": "2026-12-17T02:55:08+05:30",
+   "fetchedAt": "2026-12-17T06:44:10+05:30",
    "about": [
     "Alps Digital Devices Limited is engaged in the distribution and wholesale supply of digital devices and accessories across Kerala, Tamil Nadu and the Union Territory of Puducherry. The Company operates as a regional distributor and stockist of a leading global digital device manufacturer, offering a comprehensive range of products, including smartphones, laptops, computers, tablets, smartwatches, earphones, headphones, charging and connectivity accessories, and other related products. It also provides extended warranty and service packages. Its distribution business primarily caters to the general trade segment, serving independent retailers, mobile phone stores, consumer electronics dealers and traditional retail outlets. The Company has progressively expanded its geographical presence across its designated markets. Initially commencing operations in select districts of Kerala, it subsequently established a wider distribution network across the state. In 2023, the Company entered Tamil Nadu, initially covering districts such as Coimbatore, Madurai and Tiruppur, followed by further expansion into other districts of Tamil Nadu and Puducherry in 2024. As of March 31, 2026, its operations were supported by a registered office in Kochi, Kerala, and seven branch offices, serving approximately 1,100 active customers across 54 districts. The Company operates through an asset-light distribution model, leveraging established procurement arrangements and an extensive multi-tier retail network. Its B2B distribution operations enable it to supply products to retailers across Tier I to Tier V cities within its authorised territories. The Company has also received various recognitions from its Principal for its contribution to smartphone distribution, including the 'JAZBAA' Champion Award, 'Experience Champion' recognition in 2024 and the 'JIGAR' Revenue Champ Award in 2026. As of March 31, 2026, the Company employed 87 personnel across various business and operational functions. Its business is supported by experienced Promoters, key managerial personnel, established distribution rights and a well-developed network of retailers across its operating regions. Competitive Strengths Asset-light business model supported by an established distribution framework. Consistent financial performance and business growth. Established procurement arrangements with its Principal. Extensive retailer network and strong market reach. Geographical presence across Kerala, Tamil Nadu and Puducherry. Established distribution rights supported by a multi-tier distribution network."
    ],
@@ -139734,7 +139715,7 @@
    },
    "gmpHistory": [
     {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "gmp": 0.0,
      "est": 118.0,
      "pct": 0.0,
@@ -139773,7 +139754,7 @@
   },
   "1680": {
    "name": "Dasra Healthcare",
-   "fetchedAt": "2026-12-17T02:55:08+05:30",
+   "fetchedAt": "2026-12-17T06:44:10+05:30",
    "about": [
     "Incorporated on March 27, 2024, as Dasra Healthcare Limited, the Company is engaged in providing multi-speciality healthcare services through its hospital units operating under the name “Krishna Hospital” in Bhilwara and Shahpura, Rajasthan. The Company operates a 150-bed multi-speciality hospital in Bhilwara, offering a range of inpatient, outpatient, diagnostic, surgical, imaging and emergency healthcare services. Its medical specialties include general medicine, emergency medicine, orthopaedics, gynaecology and obstetrics, paediatrics, urology, cardiology, nephrology, neurology, oncology, gastro-intestinal surgery, plastic surgery and joint replacement, among others. The hospital is equipped with advanced medical infrastructure, including a Cath Lab with Live Stent Booster, CT scan, MRI-related diagnostic facilities, echocardiography, colour Doppler, endoscopy, lithotripsy and dialysis facilities, along with SICU, MICU, CCU, NICU and PICU units. It also has an in-house oxygen plant, power backup generators and a 170 KVA rooftop solar power plant. The Company has also established a 50-bed secondary-care hospital at Shahpura, Bhilwara, as a spoke unit of its Krishna Hospital network. The facility provides services across general medicine, obstetrics and gynaecology, orthopaedics, paediatrics, ENT, general surgery, urology and ophthalmology, serving Shahpura and surrounding rural areas. This hub-and-spoke model is intended to improve access to organised healthcare and provide patients with treatment closer to their locations. The Company provides 24-hour emergency care, radiology, laboratory, pharmacy and ambulance services. It is associated with government healthcare schemes and institutions, including the Employees’ State Insurance Corporation (ESIC), Mukhyamantri Ayushmaan Arogya Yojana (MAA) and Rajasthan Government Health Scheme (RGHS), and is empanelled with insurance companies and third-party administrators (TPAs). The Company has applied for accreditation from the National Accreditation Board for Hospitals and Healthcare Providers (NABH). As of the date of the Red Herring Prospectus, the Company had 39 doctors, including 36 full-time and 3 visiting doctors, along with approximately 83 full-time employees and 192 trainees supporting operations across its two hospital units. Competitive Strengths Multi-Speciality Healthcare Services. Advanced Medical Infrastructure and Equipment. Expanding Hospital Network. Hub-and-Spoke Healthcare Model. Ability to Attract and Retain Qualified Medical Professionals. Empanelment with Government Healthcare Schemes and Insurance Providers. Focus on Affordable and Accessible Healthcare."
    ],
@@ -140021,6 +140002,13 @@
    },
    "gmpHistory": [
     {
+     "date": "2026-12-17",
+     "gmp": 35.0,
+     "est": 229.0,
+     "pct": 18.04,
+     "kostakSauda": "16000"
+    },
+    {
      "date": "2026-12-16",
      "gmp": 25.0,
      "est": 219.0,
@@ -140074,7 +140062,7 @@
   },
   "2363": {
    "name": "Meta Tech Ventures",
-   "fetchedAt": "2026-12-17T02:55:08+05:30",
+   "fetchedAt": "2026-12-17T06:44:10+05:30",
    "about": [
     "Meta Tech Ventures Limited operates in the EdTech and Communication Technology sectors through two divisions: Study At Home and LeminAi . Study At Home provides online courses, recorded lectures, e-books, digital study materials, mock tests and professional skill development programs. LeminAi offers SaaS-based communication solutions, including WhatsApp Business API, RCS messaging, chatbots, workflow automation and AI-powered customer engagement services. The company operates through B2C and B2B business models, serving students, businesses and institutions through digital platforms, websites and mobile applications. Strengths Presence across EdTech and Communication Technology segments. Diversified B2C and B2B business model. AI-powered communication and automation solutions. Digital platforms supporting scalable service delivery. Recognised for innovation, including the National Startup Award 2021."
    ],
@@ -140267,6 +140255,13 @@
     "sharesPost": 7953604.0
    },
    "gmpHistory": [
+    {
+     "date": "2026-12-17",
+     "gmp": 8.0,
+     "est": 85.0,
+     "pct": 10.39,
+     "kostakSauda": "9700"
+    },
     {
      "date": "2026-12-16",
      "gmp": 8.0,
@@ -140665,7 +140660,7 @@
   },
   "1913": {
    "name": "Appl Containers",
-   "fetchedAt": "2026-12-17T02:55:08+05:30",
+   "fetchedAt": "2026-12-17T06:44:10+05:30",
    "about": [
     "Appl Container is a container manufacturing company based in Bhavnagar, Gujarat, with a facility spread across 59,115 sq. mt. Its plant can produce up to 15,000 containers every year. In 2026, it has also started container leasing services, offering flexible options to meet customer needs. Further, through our subsidiary Aawadkrupa Plastomech Pvt. Ltd. (acquired in August 2025), it started manufacturing plastic extrusion plants and rope-making machinery. It manufactures a wide range of containers, including: ISO standard containers : 10ft, 20ft, 40ft (standard and high cube), open-top, diagonal/centre door, cement tank, and both-end open containers. Specialised containers : Coil containers, lashing bin containers, and BESS (Battery Energy Storage Systems) containers. The company has supplied products like 10ft and 20ft containers, flat rack lashing bins, and high cube containers, while prototypes for coil, cement tank, and BESS containers have been developed. Since starting in 2021, the company manufactured 13,101 containers (till March 31, 2025) and, as of August 31, 2025, the company has an order book of 802 containers worth about Rs 2,834.27 lakhs, along with service orders for 170 containers. Additionally, it provide container leasing services. Competitive Strengths Experienced promoters and professional management with domain knowledge Positioned to capitalize on high global and domestic demand Strategically located manufacturing facility and manufacturing efficiency Focus on product advancement and technology integration"
    ],
@@ -140855,6 +140850,13 @@
    },
    "gmpHistory": [
     {
+     "date": "2026-12-17",
+     "gmp": 26.0,
+     "est": 845.0,
+     "pct": 3.17,
+     "kostakSauda": "400/5600"
+    },
+    {
      "date": "2026-12-16",
      "gmp": 26.0,
      "est": 845.0,
@@ -140898,7 +140900,7 @@
   },
   "1814": {
    "name": "Sillverton Industries",
-   "fetchedAt": "2026-12-17T02:55:08+05:30",
+   "fetchedAt": "2026-12-17T06:44:10+05:30",
    "about": [
     "Incorporated in 1995, Sillverton Industries Limited is engaged in the manufacturing and marketing of eco-friendly specialty paper, serving a diverse spectrum of end-use industries through integrated operations. The company’s comprehensive range of paper-based products comprises: Writing and printing paper Kraft paper Cupstock paper Other specialised grade papers As of December 31, 2024, the company has successfully manufactured and supplied over 265 active varieties of paper and related products during the period from April 1, 2021 to December 31, 2024, reflecting the adaptability of its product portfolio. The product offerings find applications across: Retail, corporate, educational, and government sectors Packaging, FMCG, and secondary packaging Food and beverage packaging, secondary and liquid packaging for quick service restaurants Label and stationery solutions Packaging for the pharmaceutical sector, among others The manufacturing facility is spread across 251,502 square meters (~58.92 acres) and is located at Muzaffarnagar, Uttar Pradesh. Sillverton Industries has a pan-India presence, with products being sold in 22 states including, not limited to, New Delhi, Uttar Pradesh, Punjab, Bihar, Madhya Pradesh, West Bengal, Maharashtra, and Gujarat. As of the date of this Draft Red Herring Prospectus, the company supplies products directly to 227 authorized dealers and distributors, who in turn sell to a broad spectrum of end-use customers. The distribution network includes a total of 191 dealers strategically located across key regions to ensure strong market penetration. As of May 31, 2025, Sillverton Industries employed 953 permanent employees. Competitive Strengths: Diversified and continuously expanding paper-based product portfolio with wide industry application A comprehensive distribution network enabling access to diverse industries Strategically located, integrated facilities resulting in quality products and cost and operational efficiencies Focus on sustainability and recycling capabilities Experienced promoters with a legacy of industry presence demonstrating execution capabilities Financially stable business model"
    ],
@@ -141176,6 +141178,13 @@
    },
    "gmpHistory": [
     {
+     "date": "2026-12-17",
+     "gmp": 6.0,
+     "est": 78.0,
+     "pct": 8.33,
+     "kostakSauda": "900/12600"
+    },
+    {
      "date": "2026-12-16",
      "gmp": 6.0,
      "est": 78.0,
@@ -141239,7 +141248,7 @@
   },
   "2404": {
    "name": "Paptech Corp",
-   "fetchedAt": "2026-12-17T02:55:08+05:30",
+   "fetchedAt": "2026-12-17T06:44:10+05:30",
    "about": [
     "Paptech Corp Limited is engaged in paper processing and wholesale trading, specialising in the conversion of paper reels into precision-sized sheets and the distribution of paper reels and sheets. The Company offers customised paper and paperboard products tailored to customer specifications, including dimensions, paper grades and grammage (GSM). Its processing operations include converting large paper reels into accurately cut sheets and made-to-order sizes, while its trading segment supplies paper reels and finished paper sheets in wholesale quantities. The Company primarily caters to small and medium-sized enterprises (SMEs) that require flexible order quantities and customised paper dimensions, which may not be readily available through direct procurement from paper mills. It procures raw materials from a network of domestic paper manufacturers and international suppliers, providing access to a broad selection of paper grades and product specifications. Manufacturing and Warehousing Infrastructure The Company operates two paper processing facilities, each supported by an attached warehouse, located in Bhiwandi, Maharashtra, and Ahmedabad, Gujarat. In addition, it maintains three standalone warehouses, comprising one facility in Bhiwandi and two in Ahmedabad. The locations provide proximity to major packaging industry clusters in Western India, allowing the Company to keep inventory readily accessible to customers and facilitate timely order processing and delivery. Its operations are structured around two principal business segments: paper processing and wholesale trading. This integrated business model enables it to address diverse procurement needs, from large-volume paper reel supplies to smaller orders involving customised sheet sizes. For the three-month period ended June 30, 2026, wholesale trading accounted for 54.28% of revenue, while the processing segment contributed the remaining 45.72%. Technology and Customer Ordering Platform Paptech Corp Limited has developed an in-house digital platform available through a mobile application to streamline customer interactions and order management. Customers can use the application to specify their paper requirements, submit orders for standard products or customised sheet sizes, monitor order progress through processing and dispatch, and conveniently reorder products using specifications saved from earlier transactions. The platform facilitates a more organised ordering process and supports customer retention through simplified repeat purchasing. Competitive Strengths Established in-house capabilities for processing paper reels into precision-cut sheets. Dual-revenue business structure combining paper processing and wholesale distribution. Digital ordering platform supporting customer convenience and efficient order management. Processing facilities and warehouses positioned close to key packaging industry centres. Inventory management practices designed to support product availability and timely deliveries. Procurement relationships with domestic paper mills and international suppliers. Ability to fulfil customised paper requirements and flexible order volumes for SMEs."
    ],
@@ -141465,7 +141474,7 @@
    },
    "gmpHistory": [
     {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "gmp": 0.0,
      "est": 100.0,
      "pct": 0.0,
@@ -141504,7 +141513,7 @@
   },
   "1918": {
    "name": "Hotel Polo Towers",
-   "fetchedAt": "2026-12-17T02:55:08+05:30",
+   "fetchedAt": "2026-12-17T06:44:10+05:30",
    "about": [
     "Incorporated in 1986, Hotel Polo Towers Ltd. develops, owns, operates, and manages a chain of upscale and midscale hotels and resorts in Northeast, East, and North India under the ‘Polo’ and ‘Max’ brands. As of August 31, 2025, the company’s hospitality portfolio includes nine operational hotels and resorts with a total of 425 keys, 17 on-premise cafés and restaurants, and two standalone cafés. It also operates 34 event and banquet spaces catering to meetings, incentives, conferences, and exhibitions (MICE). Food and beverage (F&B) services form a core part of the business, generating stable revenues by serving both in-house guests and local community demand for organized dining. The company is expanding its portfolio under two brand identities: the established “Polo” brand and the new “Chapter Hotels by Polo” brand, a boutique offering designed to deliver intimate, experiential stays. Upcoming properties include Polo Kohima and Polo Dimapur in Nagaland, Chapter Shillong, Chapter Nongkhlaw, Chapter Cherrapunjee (Sohra) in Meghalaya, and Polo Planters Lodge Resort in Dooars, West Bengal. Over the years, Hotel Polo Towers has expanded its presence with hotels in Tura, Meghalaya, and Agartala, Tripura, along with resorts in Cherrapunjee (Sohra), Meghalaya, and Agartala, Tripura. As of August 31, 2025, the company employed 630 permanent employees."
    ],
@@ -141744,7 +141753,7 @@
    },
    "gmpHistory": [
     {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "gmp": 0.0,
      "est": 268.0,
      "pct": 0.0,
@@ -141759,7 +141768,7 @@
   },
   "2308": {
    "name": "Ujin Pharma",
-   "fetchedAt": "2026-12-17T02:55:08+05:30",
+   "fetchedAt": "2026-12-17T06:44:10+05:30",
    "about": [
     "Ujin Pharma Limited is engaged in the sourcing, trading and distribution of a wide range of chemicals, including solvents, specialty chemicals, acids, monomers, pharmaceutical ingredients and nutraceutical products. The Company caters to customers operating in various industries, such as pharmaceuticals, agrochemicals, specialty chemicals, petrochemicals, automotive, paints and coatings, printing inks, packaging and other industrial segments. Building on more than 20 years of industry experience gained through its predecessor partnership firm, the Company has developed an extensive supplier base comprising 1,363 suppliers, supported by warehousing facilities at Bhiwandi, Maharashtra, and Kandla, Gujarat. Across the last three financial years and the period ended June 30, 2026, the Company distributed approximately 931,734.98 MT of chemical products to more than 3,116 customers, reflecting its established market reach and distribution capabilities. The Company has further diversified its operations through its subsidiary, Shiv Shakti Oxalate Private Limited (SSOPL), which undertakes value-added chemical processing activities, including solvent recycling, solvent recovery and the production of printing chemicals. SSOPL operates a manufacturing facility at Kurkumbh, Pune, featuring distillation, extraction, blending, storage and laboratory testing infrastructure to support its manufacturing and processing operations. As of September 30, 2026, the Company had a workforce of 87 employees engaged in various functions, including management, finance, operations, logistics, sales, regulatory compliance, production, quality control and safety. Key Strengths Well-developed procurement and supplier network supported by efficient sourcing and supply chain capabilities. Diversified business operations spanning chemical distribution and specialised value-added processing. Established business relationships with a broad base of suppliers and customers across multiple industries. Strategically positioned warehousing and logistics facilities supporting efficient product distribution. Experienced leadership supported by a capable and professionally managed team. Consistent expansion in business operations, accompanied by growth in revenue and profitability. Complementary business model integrating chemical distribution with solvent recovery and recycling operations. Broad product portfolio and diversified customer base enabling the Company to cater to varied industrial requirements."
    ],
@@ -141979,6 +141988,13 @@
    },
    "gmpHistory": [
     {
+     "date": "2026-12-17",
+     "gmp": 5.0,
+     "est": 158.0,
+     "pct": 3.27,
+     "kostakSauda": "300/4500"
+    },
+    {
      "date": "2026-12-16",
      "gmp": 5.0,
      "est": 158.0,
@@ -142008,7 +142024,7 @@
   },
   "2343": {
    "name": "Carlsberg India",
-   "fetchedAt": "2026-12-17T02:55:08+05:30",
+   "fetchedAt": "2026-12-17T06:44:10+05:30",
    "about": [
     "Carlsberg India Limited is engaged in the production, marketing and distribution of beer and other alcoholic beverages in India. The Company is a part of the Carlsberg Group, a globally established brewing company with an extensive international presence. Its product portfolio comprises well-known international beer brands, including Carlsberg, Tuborg and 1664 Blanc, catering to consumers across super-premium, premium and mainstream market segments. The Company's business operations are centred on strengthening its brands, introducing product innovations, maintaining quality standards and expanding its distribution reach across the Indian market. As of June 30, 2026, the Company operated seven company-owned breweries along with several third-party contract manufacturing facilities. It had an extensive distribution network covering approximately 80,000 licensed outlets across India, supported by dedicated sales teams and a cluster-based market approach. Its strategically positioned manufacturing units and integrated supply chain enable the Company to enhance operational efficiency and ensure product availability across different markets. The Company draws upon the Carlsberg Group's international brewing experience, established quality processes, brand management expertise and operational capabilities to strengthen its market position and business operations in India. As of September 30, 2026, the Company employed 1,300 permanent employees and 222 contractual employees across various functions, including brewery operations, sales, marketing, general administration and other business activities. Competitive Strengths Focused cluster-based market strategy enabling effective penetration across key Indian markets. Well-positioned brewery infrastructure complemented by an extensive and efficient supply chain network. Strong operational execution capabilities contributing to business expansion, revenue growth and improved profitability. Effective go-to-market approach supported by differentiated marketing and brand development initiatives. Diverse portfolio of established international beer brands catering to multiple consumer segments and price categories. Experienced leadership and management team supported by the global expertise, resources and brewing capabilities of the Carlsberg Group."
    ],
@@ -142193,6 +142209,13 @@
     "sharesPost": 576125910.0
    },
    "gmpHistory": [
+    {
+     "date": "2026-12-17",
+     "gmp": 90.0,
+     "est": 515.0,
+     "pct": 21.18,
+     "kostakSauda": "2400/33600"
+    },
     {
      "date": "2026-12-16",
      "gmp": 90.0,
@@ -142444,7 +142467,7 @@
   },
   "2221": {
    "name": "Harit Industries",
-   "fetchedAt": "2026-12-17T02:55:08+05:30",
+   "fetchedAt": "2026-12-17T06:44:10+05:30",
    "about": [
     "Apar Advertisers Limited is engaged in advertising and publicity services, primarily specialising in Out-of-Home (OOH) advertising across India. Its offerings include outdoor hoardings, railway and bus branding, kiosks, mall branding and digital advertising, along with media planning and campaign execution. The Company operates more than 150 hoardings in Mumbai and over 500 hoardings across various locations in India. The Company caters to clients across financial services, education, FMCG, real estate and automotive sectors. Its operations are supported by an associate network, data analytics and audience targeting capabilities to execute advertising campaigns across different markets. Revenue is primarily derived from the sale of advertising space and campaign execution services. The Company also participates in Indian Railways tenders for advertising and media display rights, undertaking the development, operation and maintenance of awarded advertising spaces. Further, it entered into a Non-Compete Agreement dated May 13, 2026, with Promoter Tejen Bharat Botadra to address potential conflicts of interest arising from his involvement in a similar business. Competitive Strengths Established presence in the OOH advertising industry. Extensive advertising hoarding network across India. Diverse outdoor, transit, retail and digital media formats. Pan-India campaign execution capabilities. Diversified client base across multiple industries. Participation in Indian Railways advertising tenders. Integrated media planning and campaign management services."
    ],
@@ -142639,7 +142662,7 @@
    },
    "gmpHistory": [
     {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "gmp": 0.0,
      "est": 120.0,
      "pct": 0.0,
@@ -144181,50 +144204,6 @@
      "ticketCr": 12.78
     }
    ],
-   "2319": [
-    {
-     "id": "4468",
-     "name": "GOVERNMENT PENSION FUND GLOBAL",
-     "ipos": 88,
-     "investedCr": 4934.91,
-     "ticketCr": 56.08
-    },
-    {
-     "id": "15779",
-     "name": "HDFC LIFE INSURANCE CO.LTD.",
-     "ipos": 117,
-     "investedCr": 4392.68,
-     "ticketCr": 37.54
-    },
-    {
-     "id": "9654",
-     "name": "SOCIETE GENERALE-ODI",
-     "ipos": 166,
-     "investedCr": 2881.43,
-     "ticketCr": 17.36
-    },
-    {
-     "id": "534",
-     "name": "AMANSA HOLDINGS PVT.LTD.",
-     "ipos": 25,
-     "investedCr": 1631.4,
-     "ticketCr": 65.26
-    },
-    {
-     "id": "1340",
-     "name": "BLACKROCK GLOBAL FUNDS-INDIA FUND",
-     "ipos": 39,
-     "investedCr": 1160.09,
-     "ticketCr": 29.75
-    },
-    {
-     "id": "5069",
-     "name": "INTEGRATED CORE STRATEGIES (ASIA) PTE.LTD.",
-     "ipos": 62,
-     "investedCr": 792.49,
-     "ticketCr": 12.78
-    }
-   ],
    "2381": [
     {
      "id": "9654",
@@ -144311,7 +144290,6 @@
    "2095": "Oyo",
    "2343": "Carlsberg India",
    "2374": "Svatantra Microfin",
-   "2319": "Social Worth Technologies",
    "2381": "Atomberg Technologies",
    "2514": "Alps Digital Devices"
   },
@@ -145445,6 +145423,31 @@
     "of": 53,
     "names": [],
     "frozenOn": "2026-12-16"
+   },
+   "1929": {
+    "name": "Lalbaba Engineering",
+    "sme": false,
+    "listedOn": "2026-12-17",
+    "large": 0,
+    "of": 53,
+    "names": [],
+    "frozenOn": "2026-12-17"
+   },
+   "2319": {
+    "name": "Social Worth Technologies",
+    "sme": false,
+    "listedOn": "2026-12-17",
+    "large": 6,
+    "of": 53,
+    "names": [
+     "GOVERNMENT PENSION FUND GLOBAL",
+     "HDFC LIFE INSURANCE CO.LTD.",
+     "SOCIETE GENERALE-ODI",
+     "AMANSA HOLDINGS PVT.LTD.",
+     "BLACKROCK GLOBAL FUNDS-INDIA FUND",
+     "INTEGRATED CORE STRATEGIES (ASIA) PTE.LTD."
+    ],
+    "frozenOn": "2026-12-17"
    }
   },
   "covered": [
@@ -145456,14 +145459,13 @@
    "1882",
    "1913",
    "1918",
-   "1929",
+   "1976",
    "2002",
    "2040",
    "2091",
    "2095",
    "2221",
    "2308",
-   "2319",
    "2343",
    "2350",
    "2363",
@@ -145653,7 +145655,7 @@
   ]
  },
  "tape": {
-  "asOf": "2026-12-17T02:56:36+05:30",
+  "asOf": "2026-12-17T06:45:36+05:30",
   "dates": [
    "2026-03-16",
    "2026-03-17",
@@ -145859,8 +145861,9 @@
   "names": {
    "InCred Holdings": "INCRDFIN",
    "Veritas Finance": "VERITASFIN",
+   "Lalbaba Engineering": "LALBABA",
+   "Social Worth Technologies": "FIBE",
    "Aditya Creative Ornaments": "ACOL",
-   "Sobo Films Holdings": "SOBO",
    "Mehta Hitech": "MEHTAHITEC",
    "Mother Agri Food": "MOTHERAGRI",
    "Milestone Gears": "MILEGEARS",
@@ -146098,7 +146101,7 @@
    "Victory Electric Vehicles": "VICTORYEV",
    "E to E Transportation Infrastructure": "E2ERAIL"
   },
-  "n": 240,
+  "n": 241,
   "bse": {
    "dates": [
     "2026-03-16",
@@ -146405,7 +146408,7 @@
  },
  "anchorBooks": {
   "asOf": "2026-12-17",
-  "n": 944,
+  "n": 946,
   "books": {
    "1782": {
     "name": "Shakti Polytarp",
@@ -212286,6 +212289,508 @@
     ],
     "complete": true,
     "fetchedOn": "2026-12-16"
+   },
+   "1929": {
+    "name": "Lalbaba Engineering",
+    "sme": false,
+    "listedOn": "2026-12-17",
+    "bidDate": "2026-12-09",
+    "price": 422.0,
+    "pctQib": 60.0,
+    "locked30": 3437202.0,
+    "locked90": 3437203.0,
+    "totalShares": 6874405.0,
+    "rows": [
+     {
+      "name": "SBI INFRASTRUCTURE FUND",
+      "shares": 189560.0,
+      "amtCr": 8.0,
+      "pctAlloc": 2.76,
+      "pctIssue": 0.83,
+      "key": "SBI INFRASTRUCTURE FUND"
+     },
+     {
+      "name": "SBI BALANCED HYBRID FUND",
+      "shares": 758275.0,
+      "amtCr": 32.0,
+      "pctAlloc": 11.03,
+      "pctIssue": 3.31,
+      "key": "SBI BALANCED HYBRID FUND"
+     },
+     {
+      "name": "ICICI PRUDENTIAL CONTRA FUND",
+      "shares": 402815.0,
+      "amtCr": 17.0,
+      "pctAlloc": 5.86,
+      "pctIssue": 1.76,
+      "key": "ICICI PRUDENTIAL CONTRA FUND"
+     },
+     {
+      "name": "ICICI PRUDENTIAL RETIREMENT FUND-PURE EQUITY PLAN",
+      "shares": 545020.0,
+      "amtCr": 23.0,
+      "pctAlloc": 7.93,
+      "pctIssue": 2.38,
+      "key": "ICICI PRUDENTIAL RETIREMENT FUND PURE EQUITY PLAN"
+     },
+     {
+      "name": "HDFC MANUFACTURING FUND",
+      "shares": 331730.0,
+      "amtCr": 14.0,
+      "pctAlloc": 4.83,
+      "pctIssue": 1.45,
+      "key": "HDFC MANUFACTURING FUND"
+     },
+     {
+      "name": "HDFC DIVIDEND YIELD FUND",
+      "shares": 47390.0,
+      "amtCr": 2.0,
+      "pctAlloc": 0.69,
+      "pctIssue": 0.21,
+      "key": "HDFC DIVIDEND YIELD FUND"
+     },
+     {
+      "name": "HDFC INNOVATION FUND",
+      "shares": 331730.0,
+      "amtCr": 14.0,
+      "pctAlloc": 4.83,
+      "pctIssue": 1.45,
+      "key": "HDFC INNOVATION FUND"
+     },
+     {
+      "name": "H-SIF HYBRID LONG SHORT FUND",
+      "shares": 236985.0,
+      "amtCr": 10.0,
+      "pctAlloc": 3.45,
+      "pctIssue": 1.03,
+      "key": "H SIF HYBRID LONG SHORT FUND"
+     },
+     {
+      "name": "KOTAK MANUFACTURE IN INDIA FUND",
+      "shares": 355425.0,
+      "amtCr": 15.0,
+      "pctAlloc": 5.17,
+      "pctIssue": 1.55,
+      "key": "KOTAK MANUFACTURE IN INDIA FUND"
+     },
+     {
+      "name": "KOTAK SMALL CAP FUND",
+      "shares": 355425.0,
+      "amtCr": 15.0,
+      "pctAlloc": 5.17,
+      "pctIssue": 1.55,
+      "key": "KOTAK SMALL CAP FUND"
+     },
+     {
+      "name": "KOTAK ENERGY OPPORTUNITIES FUND",
+      "shares": 118510.0,
+      "amtCr": 5.0,
+      "pctAlloc": 1.72,
+      "pctIssue": 0.52,
+      "key": "KOTAK ENERGY OPPORTUNITIES FUND"
+     },
+     {
+      "name": "BLACKROCK GLOBAL FUNDS-INDIA FUND",
+      "shares": 473900.0,
+      "amtCr": 20.0,
+      "pctAlloc": 6.89,
+      "pctIssue": 2.07,
+      "key": "BLACKROCK GLOBAL FUNDS INDIA FUND"
+     },
+     {
+      "name": "WHITEOAK CAPITAL FLEXI CAP FUND",
+      "shares": 195755.0,
+      "amtCr": 8.26,
+      "pctAlloc": 2.85,
+      "pctIssue": 0.85,
+      "key": "WHITEOAK CAPITAL FLEXI CAP FUND"
+     },
+     {
+      "name": "WHITEOAK CAPITAL MID CAP FUND",
+      "shares": 159670.0,
+      "amtCr": 6.74,
+      "pctAlloc": 2.32,
+      "pctIssue": 0.7,
+      "key": "WHITEOAK CAPITAL MID CAP FUND"
+     },
+     {
+      "name": "WHITEOAK CAPITAL EQUITY FUND-II",
+      "shares": 118475.0,
+      "amtCr": 5.0,
+      "pctAlloc": 1.72,
+      "pctIssue": 0.52,
+      "key": "WHITEOAK CAPITAL EQUITY FUND II"
+     },
+     {
+      "name": "AXIS INDIA MANUFACTURING FUND",
+      "shares": 355425.0,
+      "amtCr": 15.0,
+      "pctAlloc": 5.17,
+      "pctIssue": 1.55,
+      "key": "AXIS INDIA MANUFACTURING FUND"
+     },
+     {
+      "name": "DYNASIF EQUITY EX-TOP 100 LONG-SHORT FUND",
+      "shares": 236950.0,
+      "amtCr": 10.0,
+      "pctAlloc": 3.45,
+      "pctIssue": 1.03,
+      "key": "DYNASIF EQUITY EX TOP 100 LONG SHORT FUND"
+     },
+     {
+      "name": "DYNA SIF EQUITY LONG-SHORT FUND",
+      "shares": 118475.0,
+      "amtCr": 5.0,
+      "pctAlloc": 1.72,
+      "pctIssue": 0.52,
+      "key": "DYNA SIF EQUITY LONG SHORT FUND"
+     },
+     {
+      "name": "MOTILAL OSWAL CONSUMPTION FUND",
+      "shares": 355425.0,
+      "amtCr": 15.0,
+      "pctAlloc": 5.17,
+      "pctIssue": 1.55,
+      "key": "MOTILAL OSWAL CONSUMPTION FUND"
+     },
+     {
+      "name": "BANDHAN MIDCAP FUND",
+      "shares": 237338.0,
+      "amtCr": 10.02,
+      "pctAlloc": 3.45,
+      "pctIssue": 1.04,
+      "key": "BANDHAN MIDCAP FUND"
+     },
+     {
+      "name": "EDELWEISS EQUITY SAVINGS FUND",
+      "shares": 47390.0,
+      "amtCr": 2.0,
+      "pctAlloc": 0.69,
+      "pctIssue": 0.21,
+      "key": "EDELWEISS EQUITY SAVINGS FUND"
+     },
+     {
+      "name": "ALTIVA EQUITY LONG-SHORT FUND",
+      "shares": 165833.0,
+      "amtCr": 7.0,
+      "pctAlloc": 2.41,
+      "pctIssue": 0.72,
+      "key": "ALTIVA EQUITY LONG SHORT FUND"
+     },
+     {
+      "name": "EDELWEISS RECENTLY LISTED IPO FUND",
+      "shares": 24115.0,
+      "amtCr": 1.02,
+      "pctAlloc": 0.35,
+      "pctIssue": 0.11,
+      "key": "EDELWEISS RECENTLY LISTED IPO FUND"
+     },
+     {
+      "name": "CANARA ROBECO MANUFACTURING FUND",
+      "shares": 237338.0,
+      "amtCr": 10.02,
+      "pctAlloc": 3.45,
+      "pctIssue": 1.04,
+      "key": "CANARA ROBECO MANUFACTURING FUND"
+     },
+     {
+      "name": "AXIS MAX LIFE INSURANCE LTD.",
+      "shares": 118863.0,
+      "amtCr": 5.02,
+      "pctAlloc": 1.73,
+      "pctIssue": 0.52,
+      "key": "AXIS MAX LIFE INSURANCE"
+     },
+     {
+      "name": "KOTAK MAHINDRA LIFE INSURANCE CO.LTD.",
+      "shares": 118863.0,
+      "amtCr": 5.02,
+      "pctAlloc": 1.73,
+      "pctIssue": 0.52,
+      "key": "KOTAK MAHINDRA LIFE INSURANCE"
+     },
+     {
+      "name": "ADITYA BIRLA SUN LIFE INSURANCE CO.LTD.",
+      "shares": 118863.0,
+      "amtCr": 5.02,
+      "pctAlloc": 1.73,
+      "pctIssue": 0.52,
+      "key": "ADITYA BIRLA SUN LIFE INSURANCE"
+     },
+     {
+      "name": "EDELWEISS LIFE INSURANCE CO.LTD.",
+      "shares": 118862.0,
+      "amtCr": 5.02,
+      "pctAlloc": 1.73,
+      "pctIssue": 0.52,
+      "key": "EDELWEISS LIFE INSURANCE"
+     }
+    ],
+    "complete": true,
+    "fetchedOn": "2026-12-17"
+   },
+   "2319": {
+    "name": "Social Worth Technologies",
+    "sme": false,
+    "listedOn": "2026-12-17",
+    "bidDate": "2026-12-09",
+    "price": 179.0,
+    "pctQib": 60.0,
+    "locked30": 965041.0,
+    "locked90": 965041.0,
+    "totalShares": 23704912.0,
+    "rows": [
+     {
+      "name": "BLACKROCK GLOBAL FUNDS-INDIA FUND",
+      "shares": 1930082.0,
+      "amtCr": 34.55,
+      "pctAlloc": 8.14,
+      "pctIssue": 2.44,
+      "key": "BLACKROCK GLOBAL FUNDS INDIA FUND"
+     },
+     {
+      "name": "WHITEOAK CAPITAL BANKING & FINANCIAL SERVICES FUND",
+      "shares": 280291.0,
+      "amtCr": 5.02,
+      "pctAlloc": 1.18,
+      "pctIssue": 0.35,
+      "key": "WHITEOAK CAPITAL BANKING FINANCIAL SERVICES FUND"
+     },
+     {
+      "name": "WHITEOAK CAPITAL MID CAP FUND",
+      "shares": 532445.0,
+      "amtCr": 9.53,
+      "pctAlloc": 2.25,
+      "pctIssue": 0.67,
+      "key": "WHITEOAK CAPITAL MID CAP FUND"
+     },
+     {
+      "name": "ASHOKA INDIA EQUITY INVESTMENT TRUST PLC",
+      "shares": 1117346.0,
+      "amtCr": 20.0,
+      "pctAlloc": 4.71,
+      "pctIssue": 1.41,
+      "key": "ASHOKA INDIA EQUITY INVESTMENT TRUST"
+     },
+     {
+      "name": "AMANSA HOLDINGS PVT.LTD.",
+      "shares": 1930082.0,
+      "amtCr": 34.55,
+      "pctAlloc": 8.14,
+      "pctIssue": 2.44,
+      "key": "AMANSA HOLDINGS"
+     },
+     {
+      "name": "INVESCO INDIA BUSINESS CYCLE FUND",
+      "shares": 1655020.0,
+      "amtCr": 29.62,
+      "pctAlloc": 6.98,
+      "pctIssue": 2.09,
+      "key": "INVESCO INDIA BUSINESS CYCLE FUND"
+     },
+     {
+      "name": "TATA BANKING & FINANCIAL SERVICES FUND",
+      "shares": 1655020.0,
+      "amtCr": 29.62,
+      "pctAlloc": 6.98,
+      "pctIssue": 2.09,
+      "key": "TATA BANKING FINANCIAL SERVICES FUND"
+     },
+     {
+      "name": "MOTILAL OSWAL MULTI CAP FUND",
+      "shares": 1152289.0,
+      "amtCr": 20.63,
+      "pctAlloc": 4.86,
+      "pctIssue": 1.45,
+      "key": "MOTILAL OSWAL MULTI CAP FUND"
+     },
+     {
+      "name": "MOTILAL OSWAL FINANCIAL SERVICES FUND",
+      "shares": 335154.0,
+      "amtCr": 6.0,
+      "pctAlloc": 1.41,
+      "pctIssue": 0.42,
+      "key": "MOTILAL OSWAL FINANCIAL SERVICES FUND"
+     },
+     {
+      "name": "MOTILAL OSWAL SERVICES FUND",
+      "shares": 167577.0,
+      "amtCr": 3.0,
+      "pctAlloc": 0.71,
+      "pctIssue": 0.21,
+      "key": "MOTILAL OSWAL SERVICES FUND"
+     },
+     {
+      "name": "STEADVIEW CAPITAL MASTER FUND LTD.",
+      "shares": 1655020.0,
+      "amtCr": 29.62,
+      "pctAlloc": 6.98,
+      "pctIssue": 2.09,
+      "key": "STEADVIEW CAPITAL MASTER FUND"
+     },
+     {
+      "name": "PUBLIC SECTOR PENSION INVESTMENT BOARD-IIFL ASSET MANAGEMENT LTD.",
+      "shares": 1655020.0,
+      "amtCr": 29.62,
+      "pctAlloc": 6.98,
+      "pctIssue": 2.09,
+      "key": "PUBLIC SECTOR PENSION INVESTMENT BOARD IIFL ASSET MANAGEMENT"
+     },
+     {
+      "name": "GOVERNMENT PENSION FUND GLOBAL",
+      "shares": 820040.0,
+      "amtCr": 14.68,
+      "pctAlloc": 3.46,
+      "pctIssue": 1.03,
+      "key": "GOVERNMENT PENSION FUND GLOBAL"
+     },
+     {
+      "name": "BAJAJ FINSERV BANKING & FINANCIAL SERVICES FUND",
+      "shares": 279295.0,
+      "amtCr": 5.0,
+      "pctAlloc": 1.18,
+      "pctIssue": 0.35,
+      "key": "BAJAJ FINSERV BANKING FINANCIAL SERVICES FUND"
+     },
+     {
+      "name": "BAJAJ FINSERV LARGE & MID CAP FUND",
+      "shares": 540745.0,
+      "amtCr": 9.68,
+      "pctAlloc": 2.28,
+      "pctIssue": 0.68,
+      "key": "BAJAJ FINSERV LARGE MID CAP FUND"
+     },
+     {
+      "name": "BAJAJ LIFE INSURANCE LTD.",
+      "shares": 820040.0,
+      "amtCr": 14.68,
+      "pctAlloc": 3.46,
+      "pctIssue": 1.03,
+      "key": "BAJAJ LIFE INSURANCE"
+     },
+     {
+      "name": "EDELWEISS RECENTLY LISTED IPO FUND",
+      "shares": 820040.0,
+      "amtCr": 14.68,
+      "pctAlloc": 3.46,
+      "pctIssue": 1.03,
+      "key": "EDELWEISS RECENTLY LISTED IPO FUND"
+     },
+     {
+      "name": "BANDHAN INNOVATION FUND",
+      "shares": 546721.0,
+      "amtCr": 9.79,
+      "pctAlloc": 2.31,
+      "pctIssue": 0.69,
+      "key": "BANDHAN INNOVATION FUND"
+     },
+     {
+      "name": "BANDHAN FINANCIAL SERVICES FUND",
+      "shares": 273319.0,
+      "amtCr": 4.89,
+      "pctAlloc": 1.15,
+      "pctIssue": 0.34,
+      "key": "BANDHAN FINANCIAL SERVICES FUND"
+     },
+     {
+      "name": "CARNELIAN SMALL CAP FUND",
+      "shares": 820040.0,
+      "amtCr": 14.68,
+      "pctAlloc": 3.46,
+      "pctIssue": 1.03,
+      "key": "CARNELIAN SMALL CAP FUND"
+     },
+     {
+      "name": "NIPPON INDIA EQUITY OPPORTUNITIES AIF-SCHEME 9",
+      "shares": 820040.0,
+      "amtCr": 14.68,
+      "pctAlloc": 3.46,
+      "pctIssue": 1.03,
+      "key": "NIPPON INDIA EQUITY OPPORTUNITIES AIF SCHEME 9"
+     },
+     {
+      "name": "NEO PRIME FUND",
+      "shares": 410020.0,
+      "amtCr": 7.34,
+      "pctAlloc": 1.73,
+      "pctIssue": 0.52,
+      "key": "NEO PRIME FUND"
+     },
+     {
+      "name": "NEO SECONDARIES FUND",
+      "shares": 410020.0,
+      "amtCr": 7.34,
+      "pctAlloc": 1.73,
+      "pctIssue": 0.52,
+      "key": "NEO SECONDARIES FUND"
+     },
+     {
+      "name": "HDFC LIFE INSURANCE CO.LTD.",
+      "shares": 560001.0,
+      "amtCr": 10.02,
+      "pctAlloc": 2.36,
+      "pctIssue": 0.71,
+      "key": "HDFC LIFE INSURANCE"
+     },
+     {
+      "name": "INTERNATIONAL FINANCE CORP.",
+      "shares": 390017.0,
+      "amtCr": 6.98,
+      "pctAlloc": 1.65,
+      "pctIssue": 0.49,
+      "key": "INTERNATIONAL FINANCE CORP"
+     },
+     {
+      "name": "INTEGRATED CORE STRATEGIES (ASIA) PTE.LTD.",
+      "shares": 390017.0,
+      "amtCr": 6.98,
+      "pctAlloc": 1.65,
+      "pctIssue": 0.49,
+      "key": "INTEGRATED CORE STRATEGIES PTE"
+     },
+     {
+      "name": "HORNBILL ORCHID INDIA FUND",
+      "shares": 390017.0,
+      "amtCr": 6.98,
+      "pctAlloc": 1.65,
+      "pctIssue": 0.49,
+      "key": "HORNBILL ORCHID INDIA FUND"
+     },
+     {
+      "name": "SOCIETE GENERALE-ODI",
+      "shares": 390017.0,
+      "amtCr": 6.98,
+      "pctAlloc": 1.65,
+      "pctIssue": 0.49,
+      "key": "SOCIETE GENERALE ODI"
+     },
+     {
+      "name": "SUSQUEHANNA PACIFIC PTY.LTD.",
+      "shares": 390017.0,
+      "amtCr": 6.98,
+      "pctAlloc": 1.65,
+      "pctIssue": 0.49,
+      "key": "SUSQUEHANNA PACIFIC PTY"
+     },
+     {
+      "name": "BARODA BNP PARIBAS BANKING & FINANCIAL SERVICES FUND",
+      "shares": 284580.0,
+      "amtCr": 5.09,
+      "pctAlloc": 1.2,
+      "pctIssue": 0.36,
+      "key": "BARODA BNP PARIBAS BANKING FINANCIAL SERVICES FUND"
+     },
+     {
+      "name": "SANSHI FUND-I",
+      "shares": 284580.0,
+      "amtCr": 5.09,
+      "pctAlloc": 1.2,
+      "pctIssue": 0.36,
+      "key": "SANSHI FUND I"
+     }
+    ],
+    "complete": true,
+    "fetchedOn": "2026-12-17"
    }
   },
   "none": {
@@ -212788,7 +213293,7 @@
  },
  "trackRecords": {
   "asOf": "2026-12-17",
-  "booksOn": 944,
+  "booksOn": 946,
   "withOutcome": 944,
   "investors": 1544,
   "minRows": 2,
@@ -320760,83 +321265,6 @@
    }
   ],
   "issues": {
-   "1929": {
-    "name": "Lalbaba Engineering",
-    "sme": false,
-    "status": "Closed",
-    "open": "2026-12-10",
-    "close": "2026-12-14",
-    "allotment": "2026-12-15",
-    "refund": "2026-12-16",
-    "listing": "2026-12-17",
-    "blocks": {
-     "retail": {
-      "amount": 14770,
-      "shares": 35,
-      "lots": 1
-     },
-     "snii": {
-      "amount": 206780,
-      "shares": 490,
-      "lots": 14
-     },
-     "bnii": {
-      "amount": 1004360,
-      "shares": 2380,
-      "lots": 68
-     }
-    },
-    "releaseDate": "2026-12-16",
-    "releaseSrc": "refund",
-    "blockedDays": 2,
-    "fundReuse": [],
-    "lockIn30": "2027-01-13",
-    "lockIn90": "2027-03-14",
-    "retailSlots": 229146,
-    "retailSizeCr": 339.0
-   },
-   "2319": {
-    "name": "Social Worth Technologies",
-    "sme": false,
-    "status": "Closed",
-    "open": "2026-12-10",
-    "close": "2026-12-14",
-    "allotment": "2026-12-15",
-    "refund": "2026-12-16",
-    "listing": "2026-12-17",
-    "blocks": {
-     "retail": {
-      "amount": 14857,
-      "shares": 83,
-      "lots": 1
-     },
-     "snii": {
-      "amount": 207998,
-      "shares": 1162,
-      "lots": 14
-     },
-     "bnii": {
-      "amount": 1010276,
-      "shares": 5644,
-      "lots": 68
-     },
-     "employee": {
-      "amount": 13446,
-      "shares": 83,
-      "lots": 1,
-      "discount": 17.0,
-      "offered": 246913
-     }
-    },
-    "releaseDate": "2026-12-16",
-    "releaseSrc": "refund",
-    "blockedDays": 2,
-    "fundReuse": [],
-    "lockIn30": "2027-01-13",
-    "lockIn90": "2027-03-14",
-    "retailSlots": 333201,
-    "retailSizeCr": 496.0
-   },
    "2381": {
     "name": "Atomberg Technologies",
     "sme": false,
@@ -321248,7 +321676,9 @@
     "releaseDate": "2026-12-29",
     "releaseSrc": "refund",
     "blockedDays": 5,
-    "fundReuse": [],
+    "fundReuse": [
+     "2040"
+    ],
     "lockIn30": "2027-01-27",
     "lockIn90": "2027-03-28"
    },
@@ -321274,6 +321704,37 @@
     "name": "Transline Technologies",
     "sme": false,
     "status": "Upcoming",
+    "fundReuse": []
+   },
+   "1976": {
+    "name": "Sobo Films Holdings",
+    "sme": true,
+    "status": "Closed",
+    "open": "2026-12-09",
+    "close": "2026-12-11",
+    "allotment": "2026-12-14",
+    "refund": "2026-12-15",
+    "listing": "2026-12-16",
+    "blocks": {
+     "retail": {
+      "amount": 259200,
+      "shares": 3200,
+      "lots": 2
+     },
+     "snii": {
+      "amount": 259200,
+      "shares": 4800,
+      "lots": 3
+     },
+     "bnii": {
+      "amount": 1036800,
+      "shares": 4800,
+      "lots": 3
+     }
+    },
+    "releaseDate": "2026-12-15",
+    "releaseSrc": "refund",
+    "blockedDays": 4,
     "fundReuse": []
    },
    "2002": {
@@ -321683,11 +322144,11 @@
      "2026-12",
      "2027-01"
     ],
-    "events": 229
+    "events": 234
    },
    "ig607": {
-    "rows": 14,
-    "matched": 14
+    "rows": 15,
+    "matched": 13
    }
   }
  },
