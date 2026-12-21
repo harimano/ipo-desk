@@ -1,6 +1,6 @@
 {
  "meta": {
-  "asOf": "2026-12-21T12:49:01+05:30",
+  "asOf": "2026-12-21T17:39:16+05:30",
   "awaitingData": [
    "ILJIN Electronics",
    "SJVN Green Energy",
@@ -18,7 +18,7 @@
    "Bajaj Energy",
    "Gretex Share Broking"
   ],
-  "label": "21 Dec 2026, 12:49 IST",
+  "label": "21 Dec 2026, 17:39 IST",
   "marketNotes": [
    "9 Sep refresh: Trendlyne MCP attached (7 calls — 8 parent prices at the 8 Sep close, SAST logs for RELIANCE, COALINDIA, EDELWEISS, HEROMOTOCO). Collector feed still unconfigured. Superinvestor move prices and the quota pipeline are carried from 8 Sep.",
    "Six mainboard issues opened today (ARCIL, LCC Projects, Karamtara, Rentomojo, Manipal Payment, Steamhouse) plus SME Amtech Esters, Vinod Texworld and Infrax Renewable. Pranav Constructions and Apana Logistics close today; Qualiance International closed 8 Sep and lists 11 Sep.",
@@ -39,14 +39,14 @@
   ],
   "quotaSourceNote": "Quota pipeline fully re-verified 7 Sep 2026 (Monday sweep: every approved/DRHP/awaited row, last-10-day search, plus a new-filing search for listed-parent subsidiaries) against dated reports (Business Standard, Business Today, Moneycontrol, ET, Upstox, SEBI/BSE filings); source links on each row.",
   "unresolved": [
+   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics",
    "[gmp] gmp: no grey-market print found for open issue Hotel Polo Towers",
    "[gmp] gmp: no grey-market print found for open issue NDR InvIT Trust InvIT",
    "[gmp] gmp: no grey-market print found for open issue Harit Industries",
    "[gmp] gmp: no grey-market print found for open issue Apar Advertisers",
    "[gmp] gmp: no grey-market print found for open issue Ecofuel Systems India",
    "[gmp] gmp: no grey-market print found for open issue Neptune Holidays",
-   "[details] no InvestorGain record matched (name + opening date): Oravel Stays",
-   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics"
+   "[details] no InvestorGain record matched (name + opening date): Oravel Stays"
   ]
  },
  "expected": [
@@ -2130,9 +2130,9 @@
    "issueSizeCr": 425.0,
    "freshCr": 255.8,
    "ofsCr": 169.2,
-   "gmp": 2.0,
-   "gmpPct": 2.78,
-   "gmpTrend": "down",
+   "gmp": 6.0,
+   "gmpPct": 8.33,
+   "gmpTrend": "flat",
    "sub": {
     "qib": 3.23,
     "nii": 16.75,
@@ -2263,9 +2263,9 @@
    "issueSizeCr": 2115.0,
    "freshCr": 1365.0,
    "ofsCr": 750.0,
-   "gmp": 1.5,
-   "gmpPct": 1.36,
-   "gmpTrend": "up",
+   "gmp": 1.0,
+   "gmpPct": 0.91,
+   "gmpTrend": "flat",
    "sub": {
     "qib": 5.36,
     "nii": 1.68,
@@ -2419,15 +2419,15 @@
    "issueSizeCr": 306.72,
    "freshCr": 100.74,
    "ofsCr": 205.98,
-   "gmp": 29.0,
-   "gmpPct": 3.54,
+   "gmp": 25.0,
+   "gmpPct": 3.05,
    "gmpTrend": "flat",
    "sub": {
-    "qib": 10.71,
-    "nii": 4.24,
-    "retail": 2.73,
-    "total": 5.33,
-    "asOf": "2026-12-21T12:39:00+05:30",
+    "qib": 12.43,
+    "nii": 11.86,
+    "retail": 4.91,
+    "total": 8.55,
+    "asOf": "2026-12-21T17:36:00+05:30",
     "src": "nse"
    },
    "shareholderQuota": {
@@ -2446,7 +2446,7 @@
    "igId": "1913",
    "bseIpoNo": "8149",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-21T12:46:51+05:30",
+   "igFetchedAt": "2026-12-21T17:38:40+05:30",
    "refund": "2026-12-23",
    "sector": "Industrial Products",
    "anchorShares": 1123500,
@@ -2468,9 +2468,9 @@
      "lots": 68
     }
    },
-   "gmpAsOf": "2026-12-21T12:02:00+05:30",
-   "gmpEve": 29.0,
-   "gmpEveAsOf": "2026-12-21T12:02:00+05:30",
+   "gmpAsOf": "2026-12-21T17:02:00+05:30",
+   "gmpEve": 25.0,
+   "gmpEveAsOf": "2026-12-21T17:02:00+05:30",
    "facts": {
     "sector": "Industrial Products",
     "listingAt": "BSE, NSE",
@@ -2516,35 +2516,35 @@
    "apps": {
     "qib": {
      "reserved": 749000,
-     "received": 21,
+     "received": 27,
      "reservedSrc": "narada"
     },
     "nii": {
      "reserved": 2229,
-     "received": 4397,
+     "received": 11542,
      "reservedSrc": "narada"
     },
     "bnii": {
      "reserved": 1486,
-     "received": 1257,
+     "received": 3538,
      "reservedSrc": "rhp=narada"
     },
     "snii": {
      "reserved": 743,
-     "received": 3140,
+     "received": 8004,
      "reservedSrc": "rhp=narada"
     },
     "retail": {
      "reserved": 72819,
-     "received": 158070,
+     "received": 291967,
      "reservedSrc": "rhp=narada"
     },
     "total": {
      "reserved": 824048,
-     "received": 162488,
+     "received": 303536,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-21T12:47:22+05:30"
+    "asOf": "2026-12-21T17:39:01+05:30"
    }
   },
   {
@@ -2562,15 +2562,15 @@
    "issueSizeCr": 3672.8,
    "freshCr": null,
    "ofsCr": 3672.8,
-   "gmp": 90.0,
-   "gmpPct": 21.18,
-   "gmpTrend": "flat",
+   "gmp": 96.0,
+   "gmpPct": 22.59,
+   "gmpTrend": "up",
    "sub": {
-    "qib": 1.32,
-    "nii": 25.79,
-    "retail": 4.79,
-    "total": 8.3,
-    "asOf": "2026-12-21T12:39:00+05:30",
+    "qib": 178.0,
+    "nii": 46.57,
+    "retail": 7.84,
+    "total": 64.75,
+    "asOf": "2026-12-21T17:36:00+05:30",
     "src": "nse"
    },
    "shareholderQuota": {
@@ -2591,14 +2591,14 @@
    "bseScripCode": null,
    "gmpSrc": "ipowatch",
    "gmpWitness": null,
-   "igFetchedAt": "2026-12-21T12:46:51+05:30",
+   "igFetchedAt": "2026-12-21T17:38:40+05:30",
    "refund": "2026-12-23",
    "sector": "Breweries & Distilleries",
    "anchorShares": 25925665,
    "logo": "carlsberg-india_logo.png",
-   "gmpAsOf": "2026-12-21T12:02:00+05:30",
-   "gmpEve": 90.0,
-   "gmpEveAsOf": "2026-12-21T12:02:00+05:30",
+   "gmpAsOf": "2026-12-21T17:02:00+05:30",
+   "gmpEve": 96.0,
+   "gmpEveAsOf": "2026-12-21T17:02:00+05:30",
    "facts": {
     "sector": "Breweries & Distilleries",
     "listingAt": "BSE, NSE",
@@ -2660,35 +2660,35 @@
    "apps": {
     "qib": {
      "reserved": 17283779,
-     "received": 460,
+     "received": 1171,
      "reservedSrc": "narada"
     },
     "nii": {
      "reserved": 26455,
-     "received": 264231,
+     "received": 462935,
      "reservedSrc": "narada"
     },
     "bnii": {
      "reserved": 17636,
-     "received": 105409,
+     "received": 191096,
      "reservedSrc": "rhp"
     },
     "snii": {
      "reserved": 8818,
-     "received": 158822,
+     "received": 271839,
      "reservedSrc": "rhp=narada"
     },
     "retail": {
      "reserved": 864188,
-     "received": 3268645,
+     "received": 5362997,
      "reservedSrc": "rhp"
     },
     "total": {
      "reserved": 18174423,
-     "received": 3533336,
+     "received": 5827103,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-21T12:47:23+05:30"
+    "asOf": "2026-12-21T17:39:06+05:30"
    }
   },
   {
@@ -2710,11 +2710,11 @@
    "gmpPct": 0.0,
    "gmpTrend": "flat",
    "sub": {
-    "qib": 0.16,
-    "nii": 0.54,
-    "retail": 0.16,
-    "total": 0.24,
-    "asOf": "2026-12-21T12:39:00+05:30",
+    "qib": 2.14,
+    "nii": 1.48,
+    "retail": 0.35,
+    "total": 1.09,
+    "asOf": "2026-12-21T17:36:00+05:30",
     "src": "nse"
    },
    "shareholderQuota": {
@@ -2733,7 +2733,7 @@
    "igId": "1918",
    "bseIpoNo": "8153",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-21T12:46:51+05:30",
+   "igFetchedAt": "2026-12-21T17:38:40+05:30",
    "sector": "Hotels & Resorts",
    "anchorShares": 4679102,
    "logo": "hotel-polo-towers-logo.png",
@@ -2793,41 +2793,41 @@
      "lots": 68
     }
    },
-   "gmpAsOf": "2026-12-21T12:01:00+05:30",
+   "gmpAsOf": "2026-12-21T17:02:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-21T12:01:00+05:30",
+   "gmpEveAsOf": "2026-12-21T17:02:00+05:30",
    "apps": {
     "qib": {
      "reserved": 3119403,
-     "received": 5,
+     "received": 20,
      "reservedSrc": "narada"
     },
     "nii": {
      "reserved": 3038,
-     "received": 100,
+     "received": 294,
      "reservedSrc": "narada"
     },
     "bnii": {
      "reserved": 2025,
-     "received": 28,
+     "received": 97,
      "reservedSrc": "rhp=narada"
     },
     "snii": {
      "reserved": 1012,
-     "received": 72,
+     "received": 197,
      "reservedSrc": "rhp"
     },
     "retail": {
      "reserved": 99253,
-     "received": 9197,
+     "received": 12864,
      "reservedSrc": "rhp"
     },
     "total": {
      "reserved": 3221695,
-     "received": 9302,
+     "received": 13178,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-21T12:47:29+05:30"
+    "asOf": "2026-12-21T17:39:12+05:30"
    }
   },
   {
@@ -2849,11 +2849,11 @@
    "gmpPct": 4.58,
    "gmpTrend": "flat",
    "sub": {
-    "qib": 2.85,
-    "nii": 4.82,
-    "retail": 1.44,
-    "total": 2.56,
-    "asOf": "2026-12-21T12:39:00+05:30",
+    "qib": 14.38,
+    "nii": 16.35,
+    "retail": 4.15,
+    "total": 9.69,
+    "asOf": "2026-12-21T17:36:00+05:30",
     "src": "nse"
    },
    "shareholderQuota": {
@@ -2872,7 +2872,7 @@
    "igId": "2308",
    "bseIpoNo": "8152",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-21T12:46:51+05:30",
+   "igFetchedAt": "2026-12-21T17:38:40+05:30",
    "refund": "2026-12-23",
    "sector": "Specialty Chemicals",
    "anchorShares": 5745420,
@@ -2905,10 +2905,10 @@
       "date": "2026-12-16"
      }
     ],
-    "registrar": "Kfin Technologies Ltd.",
+    "registrar": "KFin Technologies Ltd.",
     "leadManagers": [
      "SMC Capitals Ltd.",
-     "Marwadi Chandarana Intermediaries Brokers Pvt.ltd."
+     "Marwadi Chandarana Intermediaries Brokers Pvt.Ltd."
     ],
     "docs": {
      "drhp": "https://nsearchives.nseindia.com/corporate/Registration_22062026193337_UjinPharmaLtdDRHP.zip",
@@ -2934,43 +2934,43 @@
      "lots": 73
     }
    },
-   "gmpAsOf": "2026-12-21T12:02:00+05:30",
+   "gmpAsOf": "2026-12-21T17:02:00+05:30",
    "gmpEve": 7.0,
-   "gmpEveAsOf": "2026-12-21T12:02:00+05:30",
+   "gmpEveAsOf": "2026-12-21T17:02:00+05:30",
    "gmpSrc": "ipowatch",
    "gmpWitness": null,
    "apps": {
     "qib": {
      "reserved": 3830280,
-     "received": 512,
+     "received": 157,
      "reservedSrc": "narada"
     },
     "nii": {
      "reserved": 2128,
-     "received": 4339,
+     "received": 15383,
      "reservedSrc": "narada"
     },
     "bnii": {
      "reserved": 1418,
-     "received": 1383,
+     "received": 4794,
      "reservedSrc": "rhp"
     },
     "snii": {
      "reserved": 709,
-     "received": 2956,
+     "received": 10589,
      "reservedSrc": "rhp=narada"
     },
     "retail": {
      "reserved": 74477,
-     "received": 91047,
+     "received": 269940,
      "reservedSrc": "rhp"
     },
     "total": {
      "reserved": 3906886,
-     "received": 95898,
+     "received": 285480,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-21T12:47:29+05:30"
+    "asOf": "2026-12-21T17:39:13+05:30"
    }
   },
   {
@@ -2992,11 +2992,11 @@
    "gmpPct": 46.38,
    "gmpTrend": "flat",
    "sub": {
-    "qib": 0.04,
-    "nii": 26.42,
-    "retail": 7.69,
-    "total": 9.52,
-    "asOf": "2026-12-21T12:39:00+05:30",
+    "qib": 0.22,
+    "nii": 43.44,
+    "retail": 11.35,
+    "total": 15.05,
+    "asOf": "2026-12-21T17:00:00+05:30",
     "src": "nse"
    },
    "shareholderQuota": {
@@ -3015,7 +3015,7 @@
    "igId": "2040",
    "bseIpoNo": "8158",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-21T12:46:51+05:30",
+   "igFetchedAt": "2026-12-21T17:38:40+05:30",
    "refund": "2026-12-24",
    "sector": "Gems, Jewellery And Watches",
    "anchorShares": 6122447,
@@ -3062,9 +3062,9 @@
    },
    "gmpSrc": "ipowatch",
    "gmpWitness": null,
-   "gmpAsOf": "2026-12-21T12:02:00+05:30",
+   "gmpAsOf": "2026-12-21T17:02:00+05:30",
    "gmpEve": 250.0,
-   "gmpEveAsOf": "2026-12-21T12:02:00+05:30",
+   "gmpEveAsOf": "2026-12-21T17:02:00+05:30",
    "apply": {
     "retail": {
      "amount": 14553,
@@ -3085,35 +3085,35 @@
    "apps": {
     "qib": {
      "reserved": 4081634,
-     "received": 269,
+     "received": 376,
      "reservedSrc": "narada"
     },
     "nii": {
      "reserved": 8098,
-     "received": 110638,
+     "received": 177902,
      "reservedSrc": "narada"
     },
     "bnii": {
      "reserved": 5398,
-     "received": 27363,
+     "received": 46195,
      "reservedSrc": "rhp"
     },
     "snii": {
      "reserved": 2699,
-     "received": 83275,
+     "received": 131707,
      "reservedSrc": "rhp=narada"
     },
     "retail": {
      "reserved": 264550,
-     "received": 1691715,
+     "received": 2500904,
      "reservedSrc": "rhp=narada"
     },
     "total": {
      "reserved": 4354282,
-     "received": 1802622,
+     "received": 2679182,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-21T12:47:31+05:30"
+    "asOf": "2026-12-21T17:39:14+05:30"
    }
   },
   {
@@ -3138,8 +3138,8 @@
     "qib": null,
     "nii": null,
     "retail": null,
-    "total": 0.1,
-    "asOf": "2026-12-21T12:47:36+05:30",
+    "total": 0.24,
+    "asOf": "2026-12-21T17:39:14+05:30",
     "src": "nse"
    },
    "shareholderQuota": {
@@ -3158,7 +3158,7 @@
    "igId": "2390",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-21T12:46:51+05:30",
+   "igFetchedAt": "2026-12-21T17:38:40+05:30",
    "refund": "2026-12-29",
    "sector": "Residential, Commercial Projects",
    "anchorShares": 23275734,
@@ -3199,9 +3199,9 @@
      "lots": 67
     }
    },
-   "gmpAsOf": "2026-12-21T11:58:00+05:30",
+   "gmpAsOf": "2026-12-21T16:57:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-21T11:58:00+05:30",
+   "gmpEveAsOf": "2026-12-21T16:57:00+05:30",
    "apps": {
     "qib": {
      "reserved": 15517259,
@@ -3218,7 +3218,7 @@
      "received": 0,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-21T12:47:37+05:30"
+    "asOf": "2026-12-21T17:39:15+05:30"
    }
   },
   {
@@ -3326,9 +3326,9 @@
    "issueSizeCr": 3409.29,
    "freshCr": 1199.79,
    "ofsCr": 2209.5,
-   "gmp": 4.25,
-   "gmpPct": 4.34,
-   "gmpTrend": "down",
+   "gmp": 27.0,
+   "gmpPct": 27.55,
+   "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
     "flag": false,
@@ -3511,9 +3511,9 @@
    "issueSizeCr": 429.07,
    "freshCr": null,
    "ofsCr": 429.07,
-   "gmp": 18.0,
-   "gmpPct": 6.79,
-   "gmpTrend": "up",
+   "gmp": 7.0,
+   "gmpPct": 2.64,
+   "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
     "flag": false,
@@ -4502,9 +4502,9 @@
    "issueSizeCr": 69.08,
    "freshCr": 69.08,
    "ofsCr": null,
-   "gmp": 2.0,
-   "gmpPct": 1.03,
-   "gmpTrend": "down",
+   "gmp": 35.0,
+   "gmpPct": 18.04,
+   "gmpTrend": "flat",
    "sub": {
     "qib": 3.76,
     "nii": 2.13,
@@ -4633,9 +4633,9 @@
    "issueSizeCr": 15.36,
    "freshCr": 12.14,
    "ofsCr": 3.23,
-   "gmp": 4.0,
-   "gmpPct": 5.19,
-   "gmpTrend": "down",
+   "gmp": 8.0,
+   "gmpPct": 10.39,
+   "gmpTrend": "flat",
    "sub": {
     "qib": 0.0,
     "nii": 58.6,
@@ -4881,17 +4881,17 @@
    "issueSizeCr": 70.0,
    "freshCr": 70.0,
    "ofsCr": null,
-   "gmp": 2.5,
-   "gmpPct": 2.08,
+   "gmp": 0.0,
+   "gmpPct": 0.0,
    "gmpTrend": "flat",
    "sub": {
-    "qib": 31.38,
-    "nii": 7.01,
-    "bnii": 9.98,
-    "snii": 1.06,
-    "retail": 0.44,
-    "total": 2.39,
-    "asOf": "2026-12-21T12:47:37+05:30",
+    "qib": 61.44,
+    "nii": 13.27,
+    "bnii": 19.09,
+    "snii": 1.63,
+    "retail": 0.7,
+    "total": 4.44,
+    "asOf": "2026-12-21T17:39:15+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -4910,7 +4910,7 @@
    "igId": "2221",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-21T12:46:51+05:30",
+   "igFetchedAt": "2026-12-21T17:38:40+05:30",
    "refund": "2026-12-23",
    "sector": "Other Textile Products",
    "anchorShares": 0,
@@ -4932,9 +4932,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-21T12:02:00+05:30",
-   "gmpEve": 2.5,
-   "gmpEveAsOf": "2026-12-21T12:02:00+05:30",
+   "gmpAsOf": "2026-12-21T17:02:00+05:30",
+   "gmpEve": 0.0,
+   "gmpEveAsOf": "2026-12-21T17:02:00+05:30",
    "facts": {
     "sector": "Other Textile Products",
     "listingAt": "NSE SME",
@@ -4968,35 +4968,35 @@
    "apps": {
     "qib": {
      "reserved": 45,
-     "received": 14,
+     "received": 20,
      "reservedSrc": "narada"
     },
     "nii": {
      "reserved": 385,
-     "received": 1184,
+     "received": 2169,
      "reservedSrc": "narada"
     },
     "bnii": {
      "reserved": 257,
-     "received": 1049,
+     "received": 1963,
      "reservedSrc": "narada"
     },
     "snii": {
      "reserved": 128,
-     "received": 135,
+     "received": 206,
      "reservedSrc": "narada"
     },
     "retail": {
      "reserved": 1709,
-     "received": 760,
+     "received": 1202,
      "reservedSrc": "narada"
     },
     "total": {
      "reserved": 2139,
-     "received": 1958,
+     "received": 3391,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-21T12:47:37+05:30"
+    "asOf": "2026-12-21T17:39:15+05:30"
    }
   },
   {
@@ -5019,12 +5019,12 @@
    "gmpTrend": "flat",
    "sub": {
     "qib": 1.69,
-    "nii": 3.0,
-    "bnii": 3.23,
-    "snii": 2.55,
-    "retail": 2.48,
-    "total": 2.37,
-    "asOf": "2026-12-21T12:47:38+05:30",
+    "nii": 4.97,
+    "bnii": 5.67,
+    "snii": 3.59,
+    "retail": 3.28,
+    "total": 3.2,
+    "asOf": "2026-12-21T17:39:15+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5043,7 +5043,7 @@
    "igId": "2350",
    "bseIpoNo": "8156",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-21T12:46:51+05:30",
+   "igFetchedAt": "2026-12-21T17:38:40+05:30",
    "refund": "2026-12-24",
    "sector": "Advertising & Media Agencies",
    "anchorShares": 710400,
@@ -5096,9 +5096,9 @@
     },
     "asOf": "2026-12-18T09:25:00+05:30"
    },
-   "gmpAsOf": "2026-12-21T12:02:00+05:30",
+   "gmpAsOf": "2026-12-21T17:02:00+05:30",
    "gmpEve": 1.0,
-   "gmpEveAsOf": "2026-12-21T12:02:00+05:30",
+   "gmpEveAsOf": "2026-12-21T17:02:00+05:30",
    "apps": {
     "qib": {
      "reserved": 296,
@@ -5107,30 +5107,30 @@
     },
     "nii": {
      "reserved": 75,
-     "received": 88,
+     "received": 146,
      "reservedSrc": "narada"
     },
     "bnii": {
      "reserved": 50,
-     "received": 44,
+     "received": 81,
      "reservedSrc": "narada"
     },
     "snii": {
      "reserved": 25,
-     "received": 44,
+     "received": 65,
      "reservedSrc": "narada"
     },
     "retail": {
      "reserved": 261,
-     "received": 647,
+     "received": 857,
      "reservedSrc": "narada"
     },
     "total": {
      "reserved": 632,
-     "received": 736,
+     "received": 1004,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-21T12:47:38+05:30"
+    "asOf": "2026-12-21T17:39:15+05:30"
    }
   },
   {
@@ -5153,12 +5153,12 @@
    "gmpTrend": "flat",
    "sub": {
     "qib": 3.33,
-    "nii": 0.75,
+    "nii": 0.97,
     "bnii": 0.97,
-    "snii": 0.32,
-    "retail": 0.04,
-    "total": 0.32,
-    "asOf": "2026-12-21T12:47:38+05:30",
+    "snii": 0.96,
+    "retail": 0.1,
+    "total": 0.43,
+    "asOf": "2026-12-21T17:39:16+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5177,7 +5177,7 @@
    "igId": "1634",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-21T12:46:51+05:30",
+   "igFetchedAt": "2026-12-21T17:38:40+05:30",
    "refund": "2026-12-28",
    "sector": "Auto Components & Equipments",
    "anchorShares": 0,
@@ -5229,9 +5229,9 @@
     },
     "asOf": "2026-12-21T10:20:00+05:30"
    },
-   "gmpAsOf": "2026-12-21T12:02:00+05:30",
+   "gmpAsOf": "2026-12-21T17:02:00+05:30",
    "gmpEve": 10.0,
-   "gmpEveAsOf": "2026-12-21T12:02:00+05:30",
+   "gmpEveAsOf": "2026-12-21T17:02:00+05:30",
    "apps": {
     "qib": {
      "reserved": 49,
@@ -5240,30 +5240,30 @@
     },
     "nii": {
      "reserved": 554,
-     "received": 29,
+     "received": 84,
      "reservedSrc": "narada"
     },
     "bnii": {
      "reserved": 369,
-     "received": 3,
+     "received": 4,
      "reservedSrc": "narada"
     },
     "snii": {
      "reserved": 185,
-     "received": 26,
+     "received": 80,
      "reservedSrc": "narada"
     },
     "retail": {
      "reserved": 1520,
-     "received": 64,
+     "received": 145,
      "reservedSrc": "narada"
     },
     "total": {
      "reserved": 2123,
-     "received": 94,
+     "received": 230,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-21T12:47:38+05:30"
+    "asOf": "2026-12-21T17:39:16+05:30"
    }
   },
   {
@@ -5287,9 +5287,9 @@
    "sub": {
     "nii": 0.01,
     "snii": 0.03,
-    "retail": 0.01,
-    "total": 0.01,
-    "asOf": "2026-12-21T12:47:38+05:30",
+    "retail": 0.02,
+    "total": 0.02,
+    "asOf": "2026-12-21T17:39:16+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5308,7 +5308,7 @@
    "igId": "1629",
    "bseIpoNo": "8162",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-21T12:46:51+05:30",
+   "igFetchedAt": "2026-12-21T17:38:40+05:30",
    "refund": "2026-12-28",
    "sector": "Tour, Travel Related Services",
    "anchorShares": 0,
@@ -5360,9 +5360,9 @@
     },
     "asOf": "2026-12-21T10:10:00+05:30"
    },
-   "gmpAsOf": "2026-12-21T12:02:00+05:30",
+   "gmpAsOf": "2026-12-21T16:57:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-21T12:02:00+05:30",
+   "gmpEveAsOf": "2026-12-21T16:57:00+05:30",
    "apps": {
     "qib": {
      "reserved": 28,
@@ -5386,15 +5386,15 @@
     },
     "retail": {
      "reserved": 980,
-     "received": 9,
+     "received": 20,
      "reservedSrc": "narada"
     },
     "total": {
      "reserved": 1229,
-     "received": 11,
+     "received": 22,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-21T12:47:38+05:30"
+    "asOf": "2026-12-21T17:39:16+05:30"
    }
   },
   {
@@ -100060,8 +100060,41 @@
   ]
  },
  "integrity": {
-  "asOf": "2026-12-21T12:49:01+05:30",
+  "asOf": "2026-12-21T17:39:16+05:30",
   "checks": [
+   {
+    "area": "gmp",
+    "method": "investorgain:changed, ipowatch:ok",
+    "status": "ok",
+    "asOf": null,
+    "elapsed": 2.76,
+    "calls": 2,
+    "note": "gmp: 10 board rows patched via ipowatch; 16 active, 6 of them matched",
+    "lastOk": "2026-12-21T17:39:16+05:30",
+    "dueBy": "2026-12-21T18:58:00+05:30"
+   },
+   {
+    "area": "details",
+    "method": "investorgain-list:ok, investorgain:ok",
+    "status": "ok",
+    "asOf": "2026-12-21T17:38:40+05:30",
+    "elapsed": 13.6,
+    "calls": 11,
+    "note": "10 records fetched for 22 identified listings (1 without an id); 0 anchor books updated, 135 on file",
+    "lastOk": "2026-12-21T17:39:16+05:30",
+    "dueBy": "2026-12-21T18:58:00+05:30"
+   },
+   {
+    "area": "subscription",
+    "method": "narada+nse:ok",
+    "status": "ok",
+    "asOf": "2026-12-21T17:39:16+05:30",
+    "elapsed": 21.87,
+    "calls": 17,
+    "note": "10/10 rows patched via narada, nse",
+    "lastOk": "2026-12-21T17:39:16+05:30",
+    "dueBy": "2026-12-21T18:58:00+05:30"
+   },
    {
     "area": "calendar",
     "method": "investorgain:ok",
@@ -100071,40 +100104,8 @@
     "calls": 5,
     "note": "investorgain list=23 carried=1 +nse=11 +bse=10 exchange-only=0: 13 mainboard, 11 sme; 10 open, 6 upcoming",
     "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T18:58:00+05:30"
-   },
-   {
-    "area": "gmp",
-    "method": "investorgain:changed, ipowatch:ok",
-    "status": "ok",
-    "asOf": null,
-    "elapsed": 1.71,
-    "calls": 2,
-    "note": "gmp: 10 board rows patched via ipowatch; 16 active, 6 of them matched",
-    "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T13:52:00+05:30"
-   },
-   {
-    "area": "details",
-    "method": "investorgain-list:ok, investorgain:ok",
-    "status": "ok",
-    "asOf": "2026-12-21T12:46:51+05:30",
-    "elapsed": 29.39,
-    "calls": 23,
-    "note": "22 records fetched for 22 identified listings (1 without an id); 1 anchor books updated, 135 on file; 1 first records fetched for upcoming issues",
-    "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T13:52:00+05:30"
-   },
-   {
-    "area": "subscription",
-    "method": "narada+nse:ok",
-    "status": "ok",
-    "asOf": "2026-12-21T12:47:38+05:30",
-    "elapsed": 17.8,
-    "calls": 16,
-    "note": "10/10 rows patched via narada, nse",
-    "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T13:52:00+05:30"
+    "dueBy": "2026-12-21T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "listings",
@@ -100115,7 +100116,8 @@
     "calls": 0,
     "note": "19 names priced, 0 moved to recent, 20 history points",
     "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T18:58:00+05:30"
+    "dueBy": "2026-12-21T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "history",
@@ -100126,7 +100128,8 @@
     "calls": 2,
     "note": "1443 listings since 2022 (1011 SME); fetched 2026: 340; QIB on file for 133 of 432 mainboard issues; shareholder-quota books frozen for 1",
     "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T18:58:00+05:30"
+    "dueBy": "2026-12-21T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "tape",
@@ -100137,7 +100140,8 @@
     "calls": 0,
     "note": "243 listings with an NSE symbol; 0 NSE file(s) read, 0 closes added; 185 trading days on file, 0 still to fill · 97 BSE-only listings; 0 BSE file(s) read, 0 closes added, 185 days on file",
     "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T18:58:00+05:30"
+    "dueBy": "2026-12-21T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "anchorbook",
@@ -100148,7 +100152,8 @@
     "calls": 0,
     "note": "0 anchor books read (0 without an anchor table, 0 failed); 948 on file, 589 partial (feed gave only the first names); 0 of 1443 listings still to fetch",
     "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T18:58:00+05:30"
+    "dueBy": "2026-12-21T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "evidence",
@@ -100159,7 +100164,8 @@
     "calls": 0,
     "note": "track records: 948 of 948 anchor books have an outcome; 957 of 1559 investors with 2+; 1443 listings; windows: mainboard 135, SME 219; 4 warnings",
     "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T18:58:00+05:30"
+    "dueBy": "2026-12-21T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "players",
@@ -100170,7 +100176,8 @@
     "calls": 54,
     "note": "53 of 2832 anchor investors read (0 failed); names found for 6 of 23 unlisted issues",
     "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T18:58:00+05:30"
+    "dueBy": "2026-12-21T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "parents",
@@ -100181,7 +100188,8 @@
     "calls": 0,
     "note": "5/5 parent prices; 31/35 investor stocks priced",
     "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T18:58:00+05:30"
+    "dueBy": "2026-12-21T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "filings",
@@ -100192,7 +100200,8 @@
     "calls": 7,
     "note": "bse_ann: feed of 6513 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: 1283 announcements scanned, 0 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 41 names; 1 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 13 leads held; 18 rows patched, 15 kept previous stage",
     "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T18:58:00+05:30"
+    "dueBy": "2026-12-21T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "planner",
@@ -100203,7 +100212,8 @@
     "calls": 4,
     "note": "267 events 2026-12-14..2027-02-04, 23 issues with terms, 15 from the report only",
     "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T18:58:00+05:30"
+    "dueBy": "2026-12-21T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "offers",
@@ -100214,7 +100224,8 @@
     "calls": 3,
     "note": "bse rows=18: 8 rights, 17 buybacks, 0 ofs, 3 ncd; 18 refreshed, 0 new, 0 closed windows dropped",
     "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T18:58:00+05:30"
+    "dueBy": "2026-12-21T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "flows",
@@ -100225,7 +100236,8 @@
     "calls": 4,
     "note": "2026-12-18 already in history; nsdl to 2026-12-18: 12 months, 12 years; FII +4,126 / DII -151 Cr",
     "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T18:58:00+05:30"
+    "dueBy": "2026-12-21T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "deals",
@@ -100236,7 +100248,8 @@
     "calls": 4,
     "note": "bulk.csv: 165 deals; block.csv: 20 deals; 0 tracked-investor deals of 185; 13 patterns; BSE bulk: 80 deals, 8 in this year's listings; BSE block: 2 deals, 0 in this year's listings; listing deals: 35 of today's 185 deals are in this year's listings (11 stocks); 1302 kept over 60 days; 242 of 340 listings have an NSE symbol; 263 with a BSE code",
     "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T18:58:00+05:30"
+    "dueBy": "2026-12-21T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "news",
@@ -100247,7 +100260,8 @@
     "calls": 3,
     "note": "business-standard: 5/35 primary-market items; economic-times: 4/50 primary-market items; moneycontrol-ipo: 0/4 primary-market items; 9 fresh, 25 kept",
     "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T18:58:00+05:30"
+    "dueBy": "2026-12-21T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "logos",
@@ -100258,7 +100272,8 @@
     "calls": 1,
     "note": "1 logos made, 0 missing, 0 errors; 0 left; 123 on file",
     "lastOk": "2026-12-21T12:49:01+05:30",
-    "dueBy": "2026-12-21T18:58:00+05:30"
+    "dueBy": "2026-12-21T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "research layer",
@@ -100270,7 +100285,7 @@
     "area": "run",
     "method": "collector",
     "status": "ok",
-    "note": "137s, 128 calls, 18/18 modules ok"
+    "note": "39s, 30 calls, 3/3 modules ok"
    }
   ],
   "discrepancies": [
@@ -137685,7 +137700,7 @@
   },
   "2040": {
    "name": "Anjali Labtech",
-   "fetchedAt": "2026-12-21T12:46:51+05:30",
+   "fetchedAt": "2026-12-21T17:38:40+05:30",
    "about": [
     "Incorporated in 2021, Anjali Labtech Ltd. is engaged in the manufacturing and supply of lab-grown diamonds, lab-grown diamond jewellery, diamond semiconductor materials and Microwave Plasma Chemical Vapour Deposition (MPCVD) systems. Headquartered in Surat, Gujarat, the company serves both B2B and B2C markets globally, offering sustainable, conflict-free diamond products and advanced manufacturing solutions. Its operations encompass the design, production and sale of high-quality lab-grown diamonds for jewellery applications, diamond semiconductor substrates for high-tech industries, and manufacturing of MPCVD equipment."
    ],
@@ -137975,15 +137990,15 @@
      "retailBidCr": 1202.3
     },
     {
-     "asOf": "2026-12-21T12:11:00+05:30",
-     "qib": 0.03,
-     "nii": 25.21,
-     "bnii": 23.02,
-     "snii": 29.58,
-     "retail": 7.45,
-     "total": 9.13,
-     "bidCr": 7032.76,
-     "retailBidCr": 2866.84
+     "asOf": "2026-12-21T17:09:00+05:30",
+     "qib": 0.23,
+     "nii": 46.01,
+     "bnii": 43.25,
+     "snii": 51.51,
+     "retail": 11.99,
+     "total": 15.92,
+     "bidCr": 12259.0,
+     "retailBidCr": 4616.58
     }
    ],
    "company": {
@@ -137994,7 +138009,7 @@
   },
   "2390": {
    "name": "NDR InvIT Trust InvIT",
-   "fetchedAt": "2026-12-21T12:46:51+05:30",
+   "fetchedAt": "2026-12-21T17:38:40+05:30",
    "about": [
     "NDR InvIT Trust, formerly known as NDR Warehousing and Industrial Parks InvIT, is an infrastructure investment trust established as India's first perpetual InvIT dedicated to warehousing and industrial parks. The Trust is engaged in the ownership, development and management of warehousing facilities and industrial parks across the country, with NDR Warehousing Private Limited serving as its Sponsor. As of June 30, 2026, the Trust's portfolio covered a total leasable area of 22.97 million sq. ft., including 21.58 million sq. ft. of developed space. Its nationwide presence comprises 97 warehouses and 40 industrial parks spread across 17 cities, covering key Tier-1, Tier-2 and Tier-3 locations. The Trust offers integrated logistics and industrial infrastructure facilities designed to support distribution networks, manufacturing activities and supply chain requirements, including first-mile and last-mile logistics. Its properties are leased to 132 Indian and international tenants operating across diverse industries, such as third-party logistics (3PL), retail, automotive, manufacturing, home appliances, e-commerce, FMCG, quick commerce and pharmaceuticals. The portfolio is supported by long-duration lease agreements and a diversified tenant mix. As of March 31, 2026, the Trust reported a weighted average lease expiry (WALE) of 11.30 years and an occupancy level of 98.25%, reflecting sustained demand for its warehousing and industrial infrastructure assets. The Group's experience encompasses conventional and bonded warehousing, Container Freight Stations (CFS), Private Freight Terminals (PFTs), temperature-controlled storage facilities and third-party logistics services. Competitive Strengths Pioneer position as India's first perpetual warehousing and industrial parks InvIT. Large-scale warehousing and industrial infrastructure platform with significant potential leasable area. Geographically diversified asset portfolio covering 17 cities across India. Broad tenant mix comprising established domestic and multinational companies from multiple industries. Strong occupancy levels supported by long-term lease arrangements and a favourable WALE. Experienced sponsor and management team with established industry knowledge. Integrated capabilities spanning warehousing, freight terminals, temperature-controlled storage and logistics services. Focus on sustainable infrastructure through energy, water and waste management initiatives."
    ],
@@ -138148,14 +138163,14 @@
      "bidCr": 19.25
     },
     {
-     "asOf": "2026-12-21T12:02:00+05:30",
+     "asOf": "2026-12-21T17:02:00+05:30",
      "qib": 0.0,
-     "nii": 0.47,
+     "nii": 0.54,
      "bnii": 0.0,
      "snii": 0.0,
      "retail": 0.0,
      "total": 0.0,
-     "bidCr": 89.11
+     "bidCr": 101.45
     }
    ],
    "company": {
@@ -138166,7 +138181,7 @@
   },
   "1913": {
    "name": "Appl Containers",
-   "fetchedAt": "2026-12-21T12:46:51+05:30",
+   "fetchedAt": "2026-12-21T17:38:40+05:30",
    "about": [
     "Appl Container is a container manufacturing company based in Bhavnagar, Gujarat, with a facility spread across 59,115 sq. mt. Its plant can produce up to 15,000 containers every year. In 2026, it has also started container leasing services, offering flexible options to meet customer needs. Further, through our subsidiary Aawadkrupa Plastomech Pvt. Ltd. (acquired in August 2025), it started manufacturing plastic extrusion plants and rope-making machinery. It manufactures a wide range of containers, including: ISO standard containers : 10ft, 20ft, 40ft (standard and high cube), open-top, diagonal/centre door, cement tank, and both-end open containers. Specialised containers : Coil containers, lashing bin containers, and BESS (Battery Energy Storage Systems) containers. The company has supplied products like 10ft and 20ft containers, flat rack lashing bins, and high cube containers, while prototypes for coil, cement tank, and BESS containers have been developed. Since starting in 2021, the company manufactured 13,101 containers (till March 31, 2025) and, as of August 31, 2025, the company has an order book of 802 containers worth about Rs 2,834.27 lakhs, along with service orders for 170 containers. Additionally, it provide container leasing services. Competitive Strengths Experienced promoters and professional management with domain knowledge Positioned to capitalize on high global and domestic demand Strategically located manufacturing facility and manufacturing efficiency Focus on product advancement and technology integration"
    ],
@@ -138395,10 +138410,10 @@
    "gmpHistory": [
     {
      "date": "2026-12-21",
-     "gmp": 29.0,
-     "est": 848.0,
-     "pct": 3.54,
-     "kostakSauda": "400/5600"
+     "gmp": 25.0,
+     "est": 844.0,
+     "pct": 3.05,
+     "kostakSauda": "300/4200"
     },
     {
      "date": "2026-12-20",
@@ -138467,15 +138482,15 @@
      "retailBidCr": 111.22
     },
     {
-     "asOf": "2026-12-21T12:10:00+05:30",
-     "qib": 10.71,
-     "nii": 3.52,
-     "bnii": 3.27,
-     "snii": 4.01,
-     "retail": 2.49,
-     "total": 5.06,
-     "bidCr": 1085.7,
-     "retailBidCr": 266.81
+     "asOf": "2026-12-21T17:11:00+05:30",
+     "qib": 12.43,
+     "nii": 11.86,
+     "bnii": 12.17,
+     "snii": 11.23,
+     "retail": 4.91,
+     "total": 8.55,
+     "bidCr": 1834.96,
+     "retailBidCr": 526.92
     }
    ],
    "company": {
@@ -139137,7 +139152,7 @@
   },
   "1918": {
    "name": "Hotel Polo Towers",
-   "fetchedAt": "2026-12-21T12:46:51+05:30",
+   "fetchedAt": "2026-12-21T17:38:40+05:30",
    "about": [
     "Incorporated in 1986, Hotel Polo Towers Ltd. develops, owns, operates, and manages a chain of upscale and midscale hotels and resorts in Northeast, East, and North India under the ‘Polo’ and ‘Max’ brands. As of August 31, 2025, the company’s hospitality portfolio includes nine operational hotels and resorts with a total of 425 keys, 17 on-premise cafés and restaurants, and two standalone cafés. It also operates 34 event and banquet spaces catering to meetings, incentives, conferences, and exhibitions (MICE). Food and beverage (F&B) services form a core part of the business, generating stable revenues by serving both in-house guests and local community demand for organized dining. The company is expanding its portfolio under two brand identities: the established “Polo” brand and the new “Chapter Hotels by Polo” brand, a boutique offering designed to deliver intimate, experiential stays. Upcoming properties include Polo Kohima and Polo Dimapur in Nagaland, Chapter Shillong, Chapter Nongkhlaw, Chapter Cherrapunjee (Sohra) in Meghalaya, and Polo Planters Lodge Resort in Dooars, West Bengal. Over the years, Hotel Polo Towers has expanded its presence with hotels in Tura, Meghalaya, and Agartala, Tripura, along with resorts in Cherrapunjee (Sohra), Meghalaya, and Agartala, Tripura. As of August 31, 2025, the company employed 630 permanent employees."
    ],
@@ -139446,15 +139461,15 @@
      "retailBidCr": 10.97
     },
     {
-     "asOf": "2026-12-21T12:10:00+05:30",
-     "qib": 0.12,
-     "nii": 0.51,
-     "bnii": 0.72,
-     "snii": 0.08,
-     "retail": 0.15,
-     "total": 0.22,
-     "bidCr": 63.5,
-     "retailBidCr": 21.83
+     "asOf": "2026-12-21T17:10:00+05:30",
+     "qib": 2.14,
+     "nii": 1.53,
+     "bnii": 2.18,
+     "snii": 0.22,
+     "retail": 0.36,
+     "total": 1.12,
+     "bidCr": 327.08,
+     "retailBidCr": 52.85
     }
    ],
    "company": {
@@ -139465,7 +139480,7 @@
   },
   "2308": {
    "name": "Ujin Pharma",
-   "fetchedAt": "2026-12-21T12:46:51+05:30",
+   "fetchedAt": "2026-12-21T17:38:40+05:30",
    "about": [
     "Ujin Pharma Limited is engaged in the sourcing, trading and distribution of a wide range of chemicals, including solvents, specialty chemicals, acids, monomers, pharmaceutical ingredients and nutraceutical products. The Company caters to customers operating in various industries, such as pharmaceuticals, agrochemicals, specialty chemicals, petrochemicals, automotive, paints and coatings, printing inks, packaging and other industrial segments. Building on more than 20 years of industry experience gained through its predecessor partnership firm, the Company has developed an extensive supplier base comprising 1,363 suppliers, supported by warehousing facilities at Bhiwandi, Maharashtra, and Kandla, Gujarat. Across the last three financial years and the period ended June 30, 2026, the Company distributed approximately 931,734.98 MT of chemical products to more than 3,116 customers, reflecting its established market reach and distribution capabilities. The Company has further diversified its operations through its subsidiary, Shiv Shakti Oxalate Private Limited (SSOPL), which undertakes value-added chemical processing activities, including solvent recycling, solvent recovery and the production of printing chemicals. SSOPL operates a manufacturing facility at Kurkumbh, Pune, featuring distillation, extraction, blending, storage and laboratory testing infrastructure to support its manufacturing and processing operations. As of September 30, 2026, the Company had a workforce of 87 employees engaged in various functions, including management, finance, operations, logistics, sales, regulatory compliance, production, quality control and safety. Key Strengths Well-developed procurement and supplier network supported by efficient sourcing and supply chain capabilities. Diversified business operations spanning chemical distribution and specialised value-added processing. Established business relationships with a broad base of suppliers and customers across multiple industries. Strategically positioned warehousing and logistics facilities supporting efficient product distribution. Experienced leadership supported by a capable and professionally managed team. Consistent expansion in business operations, accompanied by growth in revenue and profitability. Complementary business model integrating chemical distribution with solvent recovery and recycling operations. Broad product portfolio and diversified customer base enabling the Company to cater to varied industrial requirements."
    ],
@@ -139796,15 +139811,15 @@
      "retailBidCr": 47.15
     },
     {
-     "asOf": "2026-12-21T12:10:00+05:30",
-     "qib": 2.85,
-     "nii": 4.15,
-     "bnii": 4.43,
-     "snii": 3.59,
-     "retail": 1.29,
-     "total": 2.34,
-     "bidCr": 480.98,
-     "retailBidCr": 131.79
+     "asOf": "2026-12-21T17:10:00+05:30",
+     "qib": 14.38,
+     "nii": 16.35,
+     "bnii": 16.92,
+     "snii": 15.22,
+     "retail": 4.15,
+     "total": 9.69,
+     "bidCr": 1987.26,
+     "retailBidCr": 425.75
     }
    ],
    "company": {
@@ -139815,7 +139830,7 @@
   },
   "2343": {
    "name": "Carlsberg India",
-   "fetchedAt": "2026-12-21T12:46:51+05:30",
+   "fetchedAt": "2026-12-21T17:38:40+05:30",
    "about": [
     "Carlsberg India Limited is engaged in the production, marketing and distribution of beer and other alcoholic beverages in India. The Company is a part of the Carlsberg Group, a globally established brewing company with an extensive international presence. Its product portfolio comprises well-known international beer brands, including Carlsberg, Tuborg and 1664 Blanc, catering to consumers across super-premium, premium and mainstream market segments. The Company's business operations are centred on strengthening its brands, introducing product innovations, maintaining quality standards and expanding its distribution reach across the Indian market. As of June 30, 2026, the Company operated seven company-owned breweries along with several third-party contract manufacturing facilities. It had an extensive distribution network covering approximately 80,000 licensed outlets across India, supported by dedicated sales teams and a cluster-based market approach. Its strategically positioned manufacturing units and integrated supply chain enable the Company to enhance operational efficiency and ensure product availability across different markets. The Company draws upon the Carlsberg Group's international brewing experience, established quality processes, brand management expertise and operational capabilities to strengthen its market position and business operations in India. As of September 30, 2026, the Company employed 1,300 permanent employees and 222 contractual employees across various functions, including brewery operations, sales, marketing, general administration and other business activities. Competitive Strengths Focused cluster-based market strategy enabling effective penetration across key Indian markets. Well-positioned brewery infrastructure complemented by an extensive and efficient supply chain network. Strong operational execution capabilities contributing to business expansion, revenue growth and improved profitability. Effective go-to-market approach supported by differentiated marketing and brand development initiatives. Diverse portfolio of established international beer brands catering to multiple consumer segments and price categories. Experienced leadership and management team supported by the global expertise, resources and brewing capabilities of the Carlsberg Group."
    ],
@@ -140040,10 +140055,10 @@
    "gmpHistory": [
     {
      "date": "2026-12-21",
-     "gmp": 90.0,
-     "est": 515.0,
-     "pct": 21.18,
-     "kostakSauda": "2400/33600"
+     "gmp": 96.0,
+     "est": 521.0,
+     "pct": 22.59,
+     "kostakSauda": "2600/36400"
     },
     {
      "date": "2026-12-20",
@@ -140112,15 +140127,15 @@
      "retailBidCr": 2766.57
     },
     {
-     "asOf": "2026-12-21T12:10:00+05:30",
-     "qib": 1.29,
-     "nii": 21.78,
-     "bnii": 24.55,
-     "snii": 16.25,
-     "retail": 4.32,
-     "total": 7.2,
-     "bidCr": 18499.75,
-     "retailBidCr": 5554.94
+     "asOf": "2026-12-21T17:10:00+05:30",
+     "qib": 178.0,
+     "nii": 46.57,
+     "bnii": 53.71,
+     "snii": 32.29,
+     "retail": 7.83,
+     "total": 64.75,
+     "bidCr": 166478.37,
+     "retailBidCr": 10070.46
     }
    ],
    "company": {
@@ -140131,7 +140146,7 @@
   },
   "2350": {
    "name": "Apar Advertisers",
-   "fetchedAt": "2026-12-21T12:46:51+05:30",
+   "fetchedAt": "2026-12-21T17:38:40+05:30",
    "about": [
     "Apar Advertisers Limited is engaged in providing advertising and publicity services, primarily focusing on Out-of-Home (OOH) advertising solutions across India. Its advertising formats include outdoor hoardings, railway and bus branding, kiosks, mall branding and digital media. The Company also offers media planning, advertising space allocation, campaign execution and client management services. It operates a network of more than 150 hoardings in Mumbai and over 500 hoardings across various locations in India, catering to advertising requirements in urban and rural markets. The Company serves clients across multiple sectors, including financial services, education, FMCG, real estate and automotive industries. Its operations are supported by an associate network that facilitates campaign execution across different locations. It also uses data analytics, audience targeting and digital OOH solutions to enhance advertising campaign planning and delivery. Revenue is primarily generated through the sale of advertising space and execution of campaigns. Competitive Strengths Established presence in the OOH advertising industry. Extensive hoarding network across Mumbai and other Indian locations. Diverse advertising formats, including outdoor, transit, mall and digital media. Pan-India campaign execution capabilities supported by an associate network. Diversified clientele across multiple industries. Participation in Indian Railways advertising tenders. Comprehensive services covering media planning, campaign execution and client management."
    ],
@@ -140364,15 +140379,15 @@
      "retailBidCr": 10.44
     },
     {
-     "asOf": "2026-12-21T12:12:00+05:30",
+     "asOf": "2026-12-21T17:09:00+05:30",
      "qib": 1.68,
-     "nii": 2.13,
-     "bnii": 2.28,
-     "snii": 1.83,
-     "retail": 2.34,
-     "total": 2.11,
-     "bidCr": 26.44,
-     "retailBidCr": 14.69
+     "nii": 4.62,
+     "bnii": 5.14,
+     "snii": 3.59,
+     "retail": 3.28,
+     "total": 3.12,
+     "bidCr": 39.05,
+     "retailBidCr": 20.57
     }
    ],
    "company": {
@@ -140383,7 +140398,7 @@
   },
   "2221": {
    "name": "Harit Industries",
-   "fetchedAt": "2026-12-21T12:46:51+05:30",
+   "fetchedAt": "2026-12-21T17:38:40+05:30",
    "about": [
     "Apar Advertisers Limited is engaged in advertising and publicity services, primarily specialising in Out-of-Home (OOH) advertising across India. Its offerings include outdoor hoardings, railway and bus branding, kiosks, mall branding and digital advertising, along with media planning and campaign execution. The Company operates more than 150 hoardings in Mumbai and over 500 hoardings across various locations in India. The Company caters to clients across financial services, education, FMCG, real estate and automotive sectors. Its operations are supported by an associate network, data analytics and audience targeting capabilities to execute advertising campaigns across different markets. Revenue is primarily derived from the sale of advertising space and campaign execution services. The Company also participates in Indian Railways tenders for advertising and media display rights, undertaking the development, operation and maintenance of awarded advertising spaces. Further, it entered into a Non-Compete Agreement dated May 13, 2026, with Promoter Tejen Bharat Botadra to address potential conflicts of interest arising from his involvement in a similar business. Competitive Strengths Established presence in the OOH advertising industry. Extensive advertising hoarding network across India. Diverse outdoor, transit, retail and digital media formats. Pan-India campaign execution capabilities. Diversified client base across multiple industries. Participation in Indian Railways advertising tenders. Integrated media planning and campaign management services."
    ],
@@ -140614,10 +140629,10 @@
    "gmpHistory": [
     {
      "date": "2026-12-21",
-     "gmp": 2.5,
-     "est": 122.5,
-     "pct": 2.08,
-     "kostakSauda": "2300"
+     "gmp": 0.0,
+     "est": 120.0,
+     "pct": 0.0,
+     "kostakSauda": "--"
     },
     {
      "date": "2026-12-20",
@@ -140665,15 +140680,15 @@
      "retailBidCr": 7.6
     },
     {
-     "asOf": "2026-12-21T12:11:00+05:30",
-     "qib": 31.38,
-     "nii": 6.42,
-     "bnii": 9.12,
-     "snii": 1.05,
-     "retail": 0.42,
-     "total": 2.22,
-     "bidCr": 147.89,
-     "retailBidCr": 20.79
+     "asOf": "2026-12-21T17:12:00+05:30",
+     "qib": 61.44,
+     "nii": 13.07,
+     "bnii": 18.8,
+     "snii": 1.63,
+     "retail": 0.7,
+     "total": 4.39,
+     "bidCr": 291.6,
+     "retailBidCr": 34.62
     }
    ],
    "company": {
@@ -140684,7 +140699,7 @@
   },
   "1634": {
    "name": "Ecofuel Systems India",
-   "fetchedAt": "2026-12-21T12:46:51+05:30",
+   "fetchedAt": "2026-12-21T17:38:40+05:30",
    "about": [
     "Eco Fuel Systems (India) Limited is engaged in the trading, distribution, installation, retrofitting, integration, and testing of alternative fuel systems. Its product portfolio includes LPG, CNG, and LNG conversion kits designed for three-wheelers, passenger vehicles, and heavy-duty commercial vehicles. The company operates through both B2B partnerships and retail channels across India. The company holds exclusive distribution rights in India for the promotion, marketing, distribution, installation, and after-sales support of LPG, CNG, and LNG conversion systems under the LOVATO brand. The company reported revenue from operations of ₹4,647.13 lakhs for the period ended September 2024, compared with ₹7,539.08 lakhs in FY 2024, ₹4,702.39 lakhs in FY 2023, and ₹16,471.92 lakhs in FY 2022. Competitive Strengths Experienced management team with knowledge of the alternative fuel systems industry. Positioned to benefit from the expanding adoption of CNG-powered vehicles in India. Exclusive distribution arrangement with Landi Renzo S.p.A. Diverse customer reach through dealers, distributors, government tenders, retail customers, and corporate clients. Product distribution strategy aligned with customer requirements and market demand."
    ],
@@ -140892,15 +140907,15 @@
    ],
    "bidding": [
     {
-     "asOf": "2026-12-21T12:11:00+05:30",
+     "asOf": "2026-12-21T17:11:00+05:30",
      "qib": 3.33,
-     "nii": 0.59,
-     "bnii": 0.74,
-     "snii": 0.27,
-     "retail": 0.04,
-     "total": 0.26,
-     "bidCr": 16.14,
-     "retailBidCr": 1.4
+     "nii": 0.97,
+     "bnii": 0.97,
+     "snii": 0.96,
+     "retail": 0.1,
+     "total": 0.43,
+     "bidCr": 26.72,
+     "retailBidCr": 3.76
     }
    ],
    "company": {
@@ -140911,7 +140926,7 @@
   },
   "1629": {
    "name": "Neptune Holidays",
-   "fetchedAt": "2026-12-21T12:46:51+05:30",
+   "fetchedAt": "2026-12-21T17:38:40+05:30",
    "about": [
     "Neptune Holidays Limited operates as a B2B travel solutions provider, offering customized travel management services primarily to corporate customers and travel agencies. Its service portfolio covers hotel reservations, air and rail ticketing, domestic and international holiday packages, tour arrangements, MICE (Meetings, Incentives, Conferences and Exhibitions) events, destination weddings, and cab services. In addition to its core travel offerings, the company provides various value-added services, including tour guides, travel insurance, passport and visa assistance, activity bookings, and traditional guest reception arrangements. Its travel operations cover destinations across Bhutan, East and North-East India, and Rajasthan. The company also caters to B2C customers through domestic and international holiday packages. Through its subsidiary, it extends its service offerings to ticketing, MICE events, weddings, and other travel-related arrangements across India and overseas. Neptune Holidays Limited maintains branch offices across Rajasthan, Himachal Pradesh, Sikkim, and Odisha, enabling it to serve corporate clients and provide travel solutions for employees, businesses, and individual travellers. Its specialised travel offerings include spiritual tourism, sports tourism, adventure tours, jungle safaris, educational trips, and destination weddings. Competitive Strengths Diversified portfolio of travel products and services catering to varied customer requirements. Promoters and Board of Directors supported by an experienced senior management team. Skilled and experienced workforce for efficient execution of travel services. Scalable business model with opportunities to expand into new markets, service segments, and travel products. Focus on customer satisfaction through personalised and assisted travel management services."
    ],
@@ -141160,15 +141175,15 @@
    ],
    "bidding": [
     {
-     "asOf": "2026-12-21T12:10:00+05:30",
+     "asOf": "2026-12-21T17:08:00+05:30",
      "qib": 0.0,
      "nii": 0.01,
      "bnii": 0.0,
      "snii": 0.03,
-     "retail": 0.01,
-     "total": 0.01,
-     "bidCr": 0.29,
-     "retailBidCr": 0.21
+     "retail": 0.02,
+     "total": 0.02,
+     "bidCr": 0.54,
+     "retailBidCr": 0.46
     }
    ],
    "company": {
