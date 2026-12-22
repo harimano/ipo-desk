@@ -1,6 +1,6 @@
 {
  "meta": {
-  "asOf": "2026-12-23T00:45:04+05:30",
+  "asOf": "2026-12-23T01:11:45+05:30",
   "awaitingData": [
    "ILJIN Electronics",
    "SJVN Green Energy",
@@ -18,7 +18,7 @@
    "Bajaj Energy",
    "Gretex Share Broking"
   ],
-  "label": "23 Dec 2026, 00:45 IST",
+  "label": "23 Dec 2026, 01:11 IST",
   "marketNotes": [
    "9 Sep refresh: Trendlyne MCP attached (7 calls — 8 parent prices at the 8 Sep close, SAST logs for RELIANCE, COALINDIA, EDELWEISS, HEROMOTOCO). Collector feed still unconfigured. Superinvestor move prices and the quota pipeline are carried from 8 Sep.",
    "Six mainboard issues opened today (ARCIL, LCC Projects, Karamtara, Rentomojo, Manipal Payment, Steamhouse) plus SME Amtech Esters, Vinod Texworld and Infrax Renewable. Pranav Constructions and Apana Logistics close today; Qualiance International closed 8 Sep and lists 11 Sep.",
@@ -39,15 +39,13 @@
   ],
   "quotaSourceNote": "Quota pipeline fully re-verified 7 Sep 2026 (Monday sweep: every approved/DRHP/awaited row, last-10-day search, plus a new-filing search for listed-parent subsidiaries) against dated reports (Business Standard, Business Today, Moneycontrol, ET, Upstox, SEBI/BSE filings); source links on each row.",
   "unresolved": [
-   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics",
-   "[gmp] gmp: no grey-market print found for open issue NDR InvIT Trust InvIT",
    "[gmp] gmp: no grey-market print found for open issue Krishna Buildspace",
    "[gmp] gmp: no grey-market print found for open issue Supreet Chemicals",
-   "[gmp] gmp: no grey-market print found for open issue Apar Advertisers",
    "[gmp] gmp: no grey-market print found for open issue Ecofuel Systems India",
    "[gmp] gmp: no grey-market print found for open issue Neptune Holidays",
    "[gmp] gmp: no grey-market print found for open issue Maharaja Polyfab",
-   "[details] no InvestorGain record matched (name + opening date): Oravel Stays"
+   "[details] no InvestorGain record matched (name + opening date): Oravel Stays",
+   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics"
   ]
  },
  "expected": [
@@ -2447,7 +2445,7 @@
    "ofsCr": 205.98,
    "gmp": 26.0,
    "gmpPct": 3.17,
-   "gmpTrend": "up",
+   "gmpTrend": "flat",
    "sub": {
     "qib": 12.43,
     "nii": 11.86,
@@ -2593,7 +2591,7 @@
    "ofsCr": 3672.8,
    "gmp": 90.0,
    "gmpPct": 21.18,
-   "gmpTrend": "down",
+   "gmpTrend": "flat",
    "sub": {
     "qib": 178.0,
     "nii": 46.58,
@@ -2881,7 +2879,7 @@
    "ofsCr": 111.42,
    "gmp": 5.0,
    "gmpPct": 3.27,
-   "gmpTrend": "down",
+   "gmpTrend": "flat",
    "sub": {
     "qib": 14.38,
     "nii": 16.35,
@@ -3014,7 +3012,7 @@
    "name": "Anjali Labtech",
    "slug": "anjali-labtech",
    "type": "Mainboard",
-   "status": "Open",
+   "status": "Closed",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "allotment": "2026-12-23",
@@ -3027,7 +3025,7 @@
    "ofsCr": 175.0,
    "gmp": 303.0,
    "gmpPct": 56.22,
-   "gmpTrend": "up",
+   "gmpTrend": "flat",
    "sub": {
     "qib": 226.58,
     "nii": 121.03,
@@ -3150,14 +3148,14 @@
      "received": 5993678,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-23T00:44:55+05:30"
+    "asOf": "2026-12-23T01:09:53+05:30"
    }
   },
   {
    "name": "NDR InvIT Trust InvIT",
    "slug": "ndr-invit-trust-invit",
    "type": "Mainboard",
-   "status": "Open",
+   "status": "Closed",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "allotment": "2026-12-28",
@@ -3176,7 +3174,7 @@
     "nii": null,
     "retail": null,
     "total": 1.29,
-    "asOf": "2026-12-23T00:45:00+05:30",
+    "asOf": "2026-12-23T01:09:58+05:30",
     "src": "nse"
    },
    "shareholderQuota": {
@@ -3255,7 +3253,7 @@
      "received": 0,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-23T00:45:01+05:30"
+    "asOf": "2026-12-23T01:09:58+05:30"
    }
   },
   {
@@ -3300,7 +3298,7 @@
    "igId": "2091",
    "bseIpoNo": "8163",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-23T00:44:46+05:30",
+   "igFetchedAt": "2026-12-23T01:09:37+05:30",
    "refund": "2026-12-29",
    "sector": "Real Estate related services",
    "anchorShares": 2970000,
@@ -3394,7 +3392,7 @@
      "received": 15473,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-23T00:45:02+05:30"
+    "asOf": "2026-12-23T01:10:04+05:30"
    }
   },
   {
@@ -3442,7 +3440,7 @@
    "bseScripCode": null,
    "gmpSrc": "ipowatch",
    "gmpWitness": null,
-   "igFetchedAt": "2026-12-23T00:44:46+05:30",
+   "igFetchedAt": "2026-12-23T01:09:37+05:30",
    "refund": "2026-12-29",
    "sector": "Aerospace & Defense",
    "anchorShares": 153905452,
@@ -3551,7 +3549,7 @@
      "received": 61075,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-23T00:45:02+05:30"
+    "asOf": "2026-12-23T01:10:10+05:30"
    }
   },
   {
@@ -3596,7 +3594,7 @@
    "igId": "1882",
    "bseIpoNo": "8166",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-23T00:44:46+05:30",
+   "igFetchedAt": "2026-12-23T01:09:37+05:30",
    "refund": "2026-12-29",
    "sector": "Specialty Chemicals",
    "anchorShares": 8450703,
@@ -3691,7 +3689,7 @@
      "received": 41444,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-23T00:45:03+05:30"
+    "asOf": "2026-12-23T01:10:16+05:30"
    }
   },
   {
@@ -3893,7 +3891,7 @@
    "ofsCr": 429.07,
    "gmp": 7.0,
    "gmpPct": 2.64,
-   "gmpTrend": "down",
+   "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
     "flag": false,
@@ -3909,7 +3907,7 @@
    "symbol": "TRANSLINE",
    "series": "EQUITY",
    "igId": "1863",
-   "bseIpoNo": null,
+   "bseIpoNo": "8172",
    "bseScripCode": null,
    "gmpSrc": "ipowatch",
    "gmpWitness": null,
@@ -4021,7 +4019,7 @@
     "note": "BSE public issues list",
     "url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new.aspx",
     "bseIpoNo": "8170",
-    "status": "upcoming"
+    "status": "open-holders"
    },
    {
     "name": "Omega Ag-seeds Punjab",
@@ -4103,7 +4101,7 @@
     "url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new.aspx",
     "type": "Tender / open offer",
     "bseIpoNo": "8155",
-    "status": "live"
+    "status": "closed"
    },
    {
     "name": "Oscar Global",
@@ -4347,7 +4345,7 @@
     "status": "live"
    }
   ],
-  "asOf": "2026-12-22"
+  "asOf": "2026-12-23"
  },
  "recent": [
   {
@@ -5395,7 +5393,7 @@
    "name": "Apar Advertisers",
    "slug": "apar-advertisers",
    "type": "BSE SME",
-   "status": "Open",
+   "status": "Closed",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "allotment": "2026-12-23",
@@ -5416,7 +5414,7 @@
     "snii": 12.33,
     "retail": 10.62,
     "total": 10.17,
-    "asOf": "2026-12-23T00:45:03+05:30",
+    "asOf": "2026-12-23T01:10:16+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5522,7 +5520,7 @@
      "received": 3318,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-23T00:45:03+05:30"
+    "asOf": "2026-12-23T01:10:16+05:30"
    }
   },
   {
@@ -5550,7 +5548,7 @@
     "snii": 1.3,
     "retail": 0.76,
     "total": 1.03,
-    "asOf": "2026-12-23T00:45:04+05:30",
+    "asOf": "2026-12-23T01:10:17+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5569,7 +5567,7 @@
    "igId": "1634",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-23T00:44:46+05:30",
+   "igFetchedAt": "2026-12-23T01:09:37+05:30",
    "refund": "2026-12-28",
    "sector": "Auto Components & Equipments",
    "anchorShares": 0,
@@ -5655,7 +5653,7 @@
      "received": 1322,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-23T00:45:04+05:30"
+    "asOf": "2026-12-23T01:10:17+05:30"
    }
   },
   {
@@ -5682,7 +5680,7 @@
     "snii": 0.03,
     "retail": 0.05,
     "total": 0.09,
-    "asOf": "2026-12-23T00:45:04+05:30",
+    "asOf": "2026-12-23T01:10:17+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5701,7 +5699,7 @@
    "igId": "1629",
    "bseIpoNo": "8162",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-23T00:44:46+05:30",
+   "igFetchedAt": "2026-12-23T01:09:37+05:30",
    "refund": "2026-12-28",
    "sector": "Tour, Travel Related Services",
    "anchorShares": 0,
@@ -5787,7 +5785,7 @@
      "received": 50,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-23T00:45:04+05:30"
+    "asOf": "2026-12-23T01:10:17+05:30"
    }
   },
   {
@@ -5812,7 +5810,7 @@
     "other": 0.33,
     "retail": 0.4,
     "total": 0.36,
-    "asOf": "2026-12-23T00:45:04+05:30",
+    "asOf": "2026-12-23T01:10:17+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5831,7 +5829,7 @@
    "igId": "2417",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-23T00:44:46+05:30",
+   "igFetchedAt": "2026-12-23T01:09:37+05:30",
    "refund": "2026-12-29",
    "sector": "Packaging",
    "anchorShares": 0,
@@ -5902,7 +5900,7 @@
      "received": 322,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-23T00:45:04+05:30"
+    "asOf": "2026-12-23T01:10:17+05:30"
    }
   },
   {
@@ -5917,7 +5915,7 @@
    "bandLow": 77.0,
    "bandHigh": 81.0,
    "lotSize": 1600,
-   "issueSizeCr": 20.01,
+   "issueSizeCr": 21.07,
    "freshCr": 20.01,
    "ofsCr": null,
    "gmp": 20.0,
@@ -6005,7 +6003,7 @@
    "sme": true,
    "total": 21.92,
    "ret": 0.0,
-   "retClose": null,
+   "retClose": 5.0,
    "qib": 24.72,
    "nii": 33.96,
    "retail": 15.15,
@@ -6019,7 +6017,7 @@
    "sme": true,
    "total": 1.14,
    "ret": 0.08,
-   "retClose": null,
+   "retClose": 0.57,
    "qib": 1.06,
    "nii": 1.97,
    "retail": 0.33,
@@ -6033,7 +6031,7 @@
    "sme": true,
    "total": 64.52,
    "ret": -20.0,
-   "retClose": null,
+   "retClose": -16.12,
    "nii": 58.6,
    "retail": 70.44
   },
@@ -6044,7 +6042,7 @@
    "sme": true,
    "total": 2.12,
    "ret": -7.22,
-   "retClose": null,
+   "retClose": -11.86,
    "qib": 3.76,
    "nii": 2.13,
    "retail": 2.1,
@@ -20935,7 +20933,7 @@
    ],
    "nsdl": {
     "asOf": "2026-12-22",
-    "checkedAt": "2026-12-22T12:46:37+00:00",
+    "checkedAt": "2026-12-22T19:41:42+00:00",
     "years": [
      [
       "2015-16",
@@ -21146,8 +21144,8 @@
    "gmp": null,
    "gmpImplied": null,
    "listing": 118.0,
-   "close1": null,
-   "ltp": 0.0,
+   "close1": 123.9,
+   "ltp": 123.9,
    "bseCode": null,
    "gmpEve": 2.0,
    "gmpEveAsOf": "2026-12-21T12:02:00+05:30"
@@ -21161,8 +21159,8 @@
    "gmp": null,
    "gmpImplied": null,
    "listing": 100.08,
-   "close1": null,
-   "ltp": 0.0,
+   "close1": 100.57,
+   "ltp": 100.57,
    "bseCode": "545072",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-12-21T11:56:00+05:30"
@@ -21176,8 +21174,8 @@
    "gmp": null,
    "gmpImplied": null,
    "listing": 61.6,
-   "close1": null,
-   "ltp": 0.0,
+   "close1": 64.59,
+   "ltp": 64.59,
    "bseCode": "545071",
    "gmpEve": 4.0,
    "gmpEveAsOf": "2026-12-21T12:02:00+05:30"
@@ -21191,8 +21189,8 @@
    "gmp": null,
    "gmpImplied": null,
    "listing": 180.0,
-   "close1": null,
-   "ltp": 0.0,
+   "close1": 171.0,
+   "ltp": 171.0,
    "bseCode": null,
    "gmpEve": 2.0,
    "gmpEveAsOf": "2026-12-21T12:02:00+05:30"
@@ -21207,7 +21205,7 @@
    "gmpImplied": null,
    "listing": 166.0,
    "close1": 178.07,
-   "ltp": 171.31,
+   "ltp": 168.42,
    "bseCode": "545070",
    "gmpEve": 48.5,
    "gmpEveAsOf": "2026-12-17T21:37:00+05:30"
@@ -21222,7 +21220,7 @@
    "gmpImplied": null,
    "listing": 13.5,
    "close1": 14.72,
-   "ltp": 15.1,
+   "ltp": 15.11,
    "bseCode": "545069",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-12-17T21:37:00+05:30"
@@ -21237,7 +21235,7 @@
    "gmpImplied": null,
    "listing": 142.4,
    "close1": 135.3,
-   "ltp": 128.55,
+   "ltp": 122.15,
    "bseCode": "545068",
    "gmpEve": 1.0,
    "gmpEveAsOf": "2026-12-17T21:37:00+05:30"
@@ -21252,7 +21250,7 @@
    "gmpImplied": null,
    "listing": 177.95,
    "close1": 193.24,
-   "ltp": 197.74,
+   "ltp": 198.5,
    "bseCode": "545067",
    "gmpEve": 2.0,
    "gmpEveAsOf": "2026-12-16T15:37:00+05:30"
@@ -21267,7 +21265,7 @@
    "gmpImplied": null,
    "listing": 530.05,
    "close1": 540.85,
-   "ltp": 492.6,
+   "ltp": 489.25,
    "bseCode": "545066",
    "gmpEve": 102.0,
    "gmpEveAsOf": "2026-12-16T15:37:00+05:30"
@@ -21282,7 +21280,7 @@
    "gmpImplied": null,
    "listing": 105.9,
    "close1": 105.8,
-   "ltp": 98.6,
+   "ltp": 103.5,
    "bseCode": null,
    "gmpEve": 0.5,
    "gmpEveAsOf": "2026-12-15T12:37:00+05:30"
@@ -21297,7 +21295,7 @@
    "gmpImplied": null,
    "listing": 129.8,
    "close1": 141.09,
-   "ltp": 148.26,
+   "ltp": 141.91,
    "bseCode": "545063",
    "gmpEve": 0.5,
    "gmpEveAsOf": "2026-12-15T12:37:00+05:30"
@@ -21327,7 +21325,7 @@
    "gmpImplied": null,
    "listing": 270.0,
    "close1": 268.9,
-   "ltp": 230.75,
+   "ltp": 226.12,
    "bseCode": "545055",
    "gmpEve": 24.0,
    "gmpEveAsOf": "2026-12-14T20:37:00+05:30"
@@ -21342,7 +21340,7 @@
    "gmpImplied": null,
    "listing": 45.0,
    "close1": 47.25,
-   "ltp": 51.73,
+   "ltp": 49.15,
    "bseCode": "545054",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-12-14T20:37:00+05:30"
@@ -21357,7 +21355,7 @@
    "gmpImplied": null,
    "listing": 227.0,
    "close1": 230.48,
-   "ltp": 229.92,
+   "ltp": 231.8,
    "bseCode": "545056",
    "gmpEve": 7.0,
    "gmpEveAsOf": "2026-12-14T20:37:00+05:30"
@@ -21387,7 +21385,7 @@
    "gmpImplied": null,
    "listing": 81.0,
    "close1": 76.95,
-   "ltp": 59.65,
+   "ltp": 56.7,
    "bseCode": null,
    "gmpEve": 1.0,
    "gmpEveAsOf": "2026-12-13T18:02:00+05:30"
@@ -21402,7 +21400,7 @@
    "gmpImplied": null,
    "listing": 152.0,
    "close1": 151.05,
-   "ltp": 164.4,
+   "ltp": 167.7,
    "bseCode": "545052",
    "gmpEve": 0.5,
    "gmpEveAsOf": "2026-12-13T17:37:00+05:30"
@@ -21417,7 +21415,7 @@
    "gmpImplied": null,
    "listing": 79.95,
    "close1": 81.45,
-   "ltp": 75.8,
+   "ltp": 76.25,
    "bseCode": null,
    "gmpEve": 3.0,
    "gmpEveAsOf": "2026-12-13T17:37:00+05:30"
@@ -21432,7 +21430,7 @@
    "gmpImplied": null,
    "listing": 114.0,
    "close1": 119.7,
-   "ltp": 132.4,
+   "ltp": 139.0,
    "bseCode": null,
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-12-10T20:31:00+05:30"
@@ -21447,7 +21445,7 @@
    "gmpImplied": null,
    "listing": 700.0,
    "close1": 770.0,
-   "ltp": 782.25,
+   "ltp": 753.1,
    "bseCode": "545049",
    "gmpEve": 14.0,
    "gmpEveAsOf": "2026-12-10T20:37:00+05:30"
@@ -21462,7 +21460,7 @@
    "gmpImplied": null,
    "listing": 173.9,
    "close1": 169.09,
-   "ltp": 168.19,
+   "ltp": 160.04,
    "bseCode": "545051",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-12-10T20:37:00+05:30"
@@ -21477,7 +21475,7 @@
    "gmpImplied": null,
    "listing": 481.0,
    "close1": 503.55,
-   "ltp": 508.9,
+   "ltp": 529.95,
    "bseCode": "545050",
    "gmpEve": 15.5,
    "gmpEveAsOf": "2026-12-10T20:37:00+05:30"
@@ -21492,7 +21490,7 @@
    "gmpImplied": null,
    "listing": 96.0,
    "close1": 100.8,
-   "ltp": 137.51,
+   "ltp": 130.64,
    "bseCode": "545048",
    "gmpEve": 1.0,
    "gmpEveAsOf": "2026-12-09T17:02:00+05:30"
@@ -21507,7 +21505,7 @@
    "gmpImplied": null,
    "listing": 945.0,
    "close1": 996.75,
-   "ltp": 1004.25,
+   "ltp": 1008.55,
    "bseCode": "545047",
    "gmpEve": 222.0,
    "gmpEveAsOf": "2026-12-09T17:02:00+05:30"
@@ -21522,7 +21520,7 @@
    "gmpImplied": null,
    "listing": 112.1,
    "close1": 107.27,
-   "ltp": 89.43,
+   "ltp": 88.67,
    "bseCode": "545046",
    "gmpEve": 1.0,
    "gmpEveAsOf": "2026-12-08T20:37:00+05:30"
@@ -21537,7 +21535,7 @@
    "gmpImplied": null,
    "listing": 77.0,
    "close1": 84.62,
-   "ltp": 87.01,
+   "ltp": 88.21,
    "bseCode": "545045",
    "gmpEve": 13.0,
    "gmpEveAsOf": "2026-12-08T20:37:00+05:30"
@@ -21552,7 +21550,7 @@
    "gmpImplied": null,
    "listing": 172.0,
    "close1": 181.6,
-   "ltp": 139.2,
+   "ltp": 140.66,
    "bseCode": "545038",
    "gmpEve": 13.0,
    "gmpEveAsOf": "2026-12-07T15:37:00+05:30"
@@ -21567,7 +21565,7 @@
    "gmpImplied": null,
    "listing": 200.0,
    "close1": 210.0,
-   "ltp": 221.0,
+   "ltp": 210.8,
    "bseCode": null,
    "gmpEve": 9.0,
    "gmpEveAsOf": "2026-12-07T15:37:00+05:30"
@@ -21582,7 +21580,7 @@
    "gmpImplied": null,
    "listing": 99.9,
    "close1": 100.2,
-   "ltp": 76.1,
+   "ltp": 74.0,
    "bseCode": null,
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-12-03T15:37:00+05:30"
@@ -21597,7 +21595,7 @@
    "gmpImplied": null,
    "listing": 192.0,
    "close1": 191.68,
-   "ltp": 183.78,
+   "ltp": 179.84,
    "bseCode": "545033",
    "gmpEve": 1.0,
    "gmpEveAsOf": "2026-12-02T15:37:00+05:30"
@@ -21612,7 +21610,7 @@
    "gmpImplied": null,
    "listing": 141.0,
    "close1": 133.95,
-   "ltp": 58.7,
+   "ltp": 55.8,
    "bseCode": null,
    "gmpEve": 1.0,
    "gmpEveAsOf": "2026-12-01T12:37:00+05:30"
@@ -21627,7 +21625,7 @@
    "gmpImplied": null,
    "listing": 134.0,
    "close1": 132.6,
-   "ltp": 135.55,
+   "ltp": 133.0,
    "bseCode": "545032",
    "gmpEve": 1.0,
    "gmpEveAsOf": "2026-11-26T15:02:00+05:30"
@@ -21642,7 +21640,7 @@
    "gmpImplied": null,
    "listing": 243.0,
    "close1": 251.0,
-   "ltp": 226.0,
+   "ltp": 215.95,
    "bseCode": null,
    "gmpEve": 22.0,
    "gmpEveAsOf": "2026-11-26T15:02:00+05:30"
@@ -21657,7 +21655,7 @@
    "gmpImplied": null,
    "listing": 278.0,
    "close1": 277.85,
-   "ltp": 219.18,
+   "ltp": 206.41,
    "bseCode": "545031",
    "gmpEve": 18.0,
    "gmpEveAsOf": "2026-11-25T15:37:00+05:30"
@@ -21672,7 +21670,7 @@
    "gmpImplied": null,
    "listing": 52.8,
    "close1": 50.16,
-   "ltp": 25.93,
+   "ltp": 24.41,
    "bseCode": "545024",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-11-10T09:30:00+05:30"
@@ -21687,7 +21685,7 @@
    "gmpImplied": null,
    "listing": 94.0,
    "close1": 89.3,
-   "ltp": 41.55,
+   "ltp": 43.45,
    "bseCode": null,
    "gmpEve": 1.0,
    "gmpEveAsOf": "2026-11-08T22:37:00+05:30"
@@ -21702,7 +21700,7 @@
    "gmpImplied": null,
    "listing": 238.5,
    "close1": 237.7,
-   "ltp": 264.3,
+   "ltp": 261.0,
    "bseCode": "545021",
    "gmpEve": 8.0,
    "gmpEveAsOf": "2026-11-05T12:37:00+05:30"
@@ -21717,7 +21715,7 @@
    "gmpImplied": null,
    "listing": 160.0,
    "close1": 168.0,
-   "ltp": 147.25,
+   "ltp": 143.5,
    "bseCode": null,
    "gmpEve": 38.0,
    "gmpEveAsOf": "2026-11-05T12:37:00+05:30"
@@ -21732,7 +21730,7 @@
    "gmpImplied": null,
    "listing": 106.0,
    "close1": 107.5,
-   "ltp": 105.3,
+   "ltp": 105.0,
    "bseCode": "545020",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-11-05T12:33:00+05:30"
@@ -21747,7 +21745,7 @@
    "gmpImplied": null,
    "listing": 300.2,
    "close1": 315.2,
-   "ltp": 354.75,
+   "ltp": 340.85,
    "bseCode": null,
    "gmpEve": 117.0,
    "gmpEveAsOf": "2026-11-05T12:37:00+05:30"
@@ -21762,7 +21760,7 @@
    "gmpImplied": null,
    "listing": 91.0,
    "close1": 94.81,
-   "ltp": 82.36,
+   "ltp": 81.58,
    "bseCode": "545018",
    "gmpEve": 8.5,
    "gmpEveAsOf": "2026-11-04T15:37:00+05:30"
@@ -21777,7 +21775,7 @@
    "gmpImplied": null,
    "listing": 90.0,
    "close1": 94.5,
-   "ltp": 106.5,
+   "ltp": 106.25,
    "bseCode": "545015",
    "gmpEve": 3.0,
    "gmpEveAsOf": "2026-11-03T15:37:00+05:30"
@@ -21792,7 +21790,7 @@
    "gmpImplied": null,
    "listing": 171.0,
    "close1": 162.2,
-   "ltp": 166.66,
+   "ltp": 165.0,
    "bseCode": "545017",
    "gmpEve": 10.5,
    "gmpEveAsOf": "2026-11-03T15:37:00+05:30"
@@ -21807,7 +21805,7 @@
    "gmpImplied": null,
    "listing": 203.0,
    "close1": 192.85,
-   "ltp": 47.88,
+   "ltp": 50.27,
    "bseCode": "545016",
    "gmpEve": 1.0,
    "gmpEveAsOf": "2026-11-03T15:37:00+05:30"
@@ -21822,7 +21820,7 @@
    "gmpImplied": null,
    "listing": 204.0,
    "close1": 203.55,
-   "ltp": 214.9,
+   "ltp": 217.65,
    "bseCode": "545010"
   },
   {
@@ -21835,7 +21833,7 @@
    "gmpImplied": null,
    "listing": 248.0,
    "close1": 269.3,
-   "ltp": 334.4,
+   "ltp": 315.95,
    "bseCode": "545011"
   },
   {
@@ -21848,7 +21846,7 @@
    "gmpImplied": null,
    "listing": 355.1,
    "close1": 426.1,
-   "ltp": 453.25,
+   "ltp": 466.35,
    "bseCode": "545009"
   },
   {
@@ -21861,7 +21859,7 @@
    "gmpImplied": null,
    "listing": 1675.5,
    "close1": 1727.8,
-   "ltp": 1865.7,
+   "ltp": 1861.6,
    "bseCode": "545008"
   },
   {
@@ -21874,7 +21872,7 @@
    "gmpImplied": null,
    "listing": 74.4,
    "close1": 78.12,
-   "ltp": 68.94,
+   "ltp": 68.0,
    "bseCode": "545007",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-10-29T20:54:00+05:30"
@@ -21889,7 +21887,7 @@
    "gmpImplied": null,
    "listing": 1358.0,
    "close1": 1417.5,
-   "ltp": 1373.0,
+   "ltp": 1368.8,
    "bseCode": "545004",
    "gmpEve": 248.0,
    "gmpEveAsOf": "2026-10-27T21:02:00+05:30"
@@ -21904,7 +21902,7 @@
    "gmpImplied": null,
    "listing": 720.0,
    "close1": 737.15,
-   "ltp": 901.5,
+   "ltp": 898.55,
    "bseCode": "545005",
    "gmpEve": 16.0,
    "gmpEveAsOf": "2026-10-27T21:02:00+05:30"
@@ -21919,7 +21917,7 @@
    "gmpImplied": null,
    "listing": 1160.0,
    "close1": 1133.8,
-   "ltp": 1727.4,
+   "ltp": 1897.7,
    "bseCode": "544999",
    "gmpEve": 443.0,
    "gmpEveAsOf": "2026-10-22T19:37:00+05:30"
@@ -21934,7 +21932,7 @@
    "gmpImplied": null,
    "listing": 159.25,
    "close1": 138.3,
-   "ltp": 244.98,
+   "ltp": 249.71,
    "bseCode": "545000",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-10-22T19:37:00+05:30"
@@ -21949,7 +21947,7 @@
    "gmpImplied": null,
    "listing": 179.0,
    "close1": 170.05,
-   "ltp": 195.05,
+   "ltp": 175.6,
    "bseCode": "544998",
    "gmpEve": 7.0,
    "gmpEveAsOf": "2026-10-22T19:37:00+05:30"
@@ -21964,7 +21962,7 @@
    "gmpImplied": null,
    "listing": 586.0,
    "close1": 576.35,
-   "ltp": 721.2,
+   "ltp": 687.55,
    "bseCode": "544996",
    "gmpEve": 65.0,
    "gmpEveAsOf": "2026-10-22T19:37:00+05:30"
@@ -21979,7 +21977,7 @@
    "gmpImplied": null,
    "listing": 371.15,
    "close1": 378.2,
-   "ltp": 576.8,
+   "ltp": 641.95,
    "bseCode": "545001",
    "gmpEve": 17.0,
    "gmpEveAsOf": "2026-10-22T19:37:00+05:30"
@@ -21994,7 +21992,7 @@
    "gmpImplied": null,
    "listing": 112.0,
    "close1": 113.7,
-   "ltp": 94.0,
+   "ltp": 93.0,
    "bseCode": null,
    "gmpEve": 1.0,
    "gmpEveAsOf": "2026-10-21T19:37:00+05:30"
@@ -22009,7 +22007,7 @@
    "gmpImplied": null,
    "listing": 305.0,
    "close1": 289.75,
-   "ltp": 269.85,
+   "ltp": 262.05,
    "bseCode": "544995",
    "gmpEve": 15.0,
    "gmpEveAsOf": "2026-10-21T19:37:00+05:30"
@@ -22024,7 +22022,7 @@
    "gmpImplied": null,
    "listing": 52.9,
    "close1": 53.05,
-   "ltp": 47.3,
+   "ltp": 48.85,
    "bseCode": null,
    "gmpEve": 3.0,
    "gmpEveAsOf": "2026-10-20T15:37:00+05:30"
@@ -22039,7 +22037,7 @@
    "gmpImplied": null,
    "listing": 335.0,
    "close1": 307.2,
-   "ltp": 304.25,
+   "ltp": 292.7,
    "bseCode": "544994",
    "gmpEve": 63.0,
    "gmpEveAsOf": "2026-10-20T15:37:00+05:30"
@@ -22054,7 +22052,7 @@
    "gmpImplied": null,
    "listing": 80.0,
    "close1": 76.0,
-   "ltp": 51.9,
+   "ltp": 53.0,
    "bseCode": null,
    "gmpEve": 1.5,
    "gmpEveAsOf": "2026-10-11T17:37:00+05:30"
@@ -22069,7 +22067,7 @@
    "gmpImplied": null,
    "listing": 56.0,
    "close1": 58.8,
-   "ltp": 41.04,
+   "ltp": 40.0,
    "bseCode": "544983",
    "gmpEve": 2.0,
    "gmpEveAsOf": "2026-10-08T11:37:00+05:30"
@@ -22084,7 +22082,7 @@
    "gmpImplied": null,
    "listing": 221.0,
    "close1": 232.05,
-   "ltp": 139.3,
+   "ltp": 142.0,
    "bseCode": "544981",
    "gmpEve": 48.0,
    "gmpEveAsOf": "2026-10-08T11:37:00+05:30"
@@ -22099,7 +22097,7 @@
    "gmpImplied": null,
    "listing": 115.0,
    "close1": 109.25,
-   "ltp": 58.91,
+   "ltp": 53.65,
    "bseCode": "544982",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-10-08T11:32:00+05:30"
@@ -22114,7 +22112,7 @@
    "gmpImplied": null,
    "listing": 319.0,
    "close1": 319.05,
-   "ltp": 351.0,
+   "ltp": 360.0,
    "bseCode": "544976",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-10-07T22:28:00+05:30"
@@ -22129,7 +22127,7 @@
    "gmpImplied": null,
    "listing": 60.0,
    "close1": 57.0,
-   "ltp": 48.99,
+   "ltp": 49.0,
    "bseCode": "544978",
    "gmpEve": 2.0,
    "gmpEveAsOf": "2026-10-07T22:37:00+05:30"
@@ -22159,7 +22157,7 @@
    "gmpImplied": null,
    "listing": 111.0,
    "close1": 105.45,
-   "ltp": 55.5,
+   "ltp": 55.0,
    "bseCode": null,
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-10-07T22:35:00+05:30"
@@ -22174,7 +22172,7 @@
    "gmpImplied": null,
    "listing": 80.0,
    "close1": 84.15,
-   "ltp": 58.53,
+   "ltp": 61.09,
    "bseCode": "544974",
    "gmpEve": 1.0,
    "gmpEveAsOf": "2026-10-07T22:37:00+05:30"
@@ -22189,7 +22187,7 @@
    "gmpImplied": null,
    "listing": 74.2,
    "close1": 73.01,
-   "ltp": 90.0,
+   "ltp": 88.1,
    "bseCode": "544980",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-10-07T22:55:00+05:30"
@@ -22204,7 +22202,7 @@
    "gmpImplied": null,
    "listing": 110.3,
    "close1": 104.8,
-   "ltp": 85.0,
+   "ltp": 81.0,
    "bseCode": "544975",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-10-07T22:33:00+05:30"
@@ -22234,7 +22232,7 @@
    "gmpImplied": null,
    "listing": 215.0,
    "close1": 204.25,
-   "ltp": 114.14,
+   "ltp": 114.56,
    "bseCode": "544973",
    "gmpEve": 2.0,
    "gmpEveAsOf": "2026-10-07T22:37:00+05:30"
@@ -22249,7 +22247,7 @@
    "gmpImplied": null,
    "listing": 224.2,
    "close1": 235.4,
-   "ltp": 614.55,
+   "ltp": 602.3,
    "bseCode": "544971",
    "gmpEve": 103.0,
    "gmpEveAsOf": "2026-10-06T19:37:00+05:30"
@@ -22264,7 +22262,7 @@
    "gmpImplied": null,
    "listing": 89.0,
    "close1": 84.55,
-   "ltp": 71.0,
+   "ltp": 75.25,
    "bseCode": null,
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-10-06T19:29:00+05:30"
@@ -22279,7 +22277,7 @@
    "gmpImplied": null,
    "listing": 72.3,
    "close1": 68.75,
-   "ltp": 45.2,
+   "ltp": 43.95,
    "bseCode": null,
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-10-06T19:32:00+05:30"
@@ -22294,7 +22292,7 @@
    "gmpImplied": null,
    "listing": 200.0,
    "close1": 206.3,
-   "ltp": 101.0,
+   "ltp": 94.15,
    "bseCode": "544972",
    "gmpEve": 22.0,
    "gmpEveAsOf": "2026-10-06T19:37:00+05:30"
@@ -22309,7 +22307,7 @@
    "gmpImplied": null,
    "listing": 101.0,
    "close1": 106.05,
-   "ltp": 98.15,
+   "ltp": 101.99,
    "bseCode": "544964",
    "gmpEve": 11.0,
    "gmpEveAsOf": "2026-10-03T06:02:00+05:30"
@@ -22324,7 +22322,7 @@
    "gmpImplied": null,
    "listing": 148.0,
    "close1": 155.09,
-   "ltp": 102.12,
+   "ltp": 101.08,
    "bseCode": "544965",
    "gmpEve": 53.0,
    "gmpEveAsOf": "2026-10-03T06:02:00+05:30"
@@ -22339,7 +22337,7 @@
    "gmpImplied": null,
    "listing": 62.0,
    "close1": 58.9,
-   "ltp": 29.5,
+   "ltp": 28.03,
    "bseCode": "544967",
    "gmpEve": 1.0,
    "gmpEveAsOf": "2026-10-03T11:37:00+05:30"
@@ -22354,7 +22352,7 @@
    "gmpImplied": null,
    "listing": 171.0,
    "close1": 173.79,
-   "ltp": 130.01,
+   "ltp": 129.52,
    "bseCode": "544963",
    "gmpEve": 15.25,
    "gmpEveAsOf": "2026-10-03T06:02:00+05:30"
@@ -22369,7 +22367,7 @@
    "gmpImplied": null,
    "listing": 79.2,
    "close1": 75.24,
-   "ltp": 21.5,
+   "ltp": 20.75,
    "bseCode": "544966",
    "gmpEve": 1.0,
    "gmpEveAsOf": "2026-10-03T06:02:00+05:30"
@@ -22384,7 +22382,7 @@
    "gmpImplied": null,
    "listing": 110.0,
    "close1": 115.5,
-   "ltp": 204.65,
+   "ltp": 204.0,
    "bseCode": null,
    "gmpEve": 25.0,
    "gmpEveAsOf": "2026-10-03T06:02:00+05:30"
@@ -22399,7 +22397,7 @@
    "gmpImplied": null,
    "listing": 25.0,
    "close1": 25.0,
-   "ltp": 7.3,
+   "ltp": 6.95,
    "bseCode": "544961",
    "gmpEve": 0.5,
    "gmpEveAsOf": "2026-10-03T06:02:00+05:30"
@@ -22414,7 +22412,7 @@
    "gmpImplied": null,
    "listing": 85.0,
    "close1": 84.85,
-   "ltp": 56.8,
+   "ltp": 52.3,
    "bseCode": null,
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-10-03T06:00:00+05:30"
@@ -22429,7 +22427,7 @@
    "gmpImplied": null,
    "listing": 133.8,
    "close1": 140.45,
-   "ltp": 109.3,
+   "ltp": 104.5,
    "bseCode": "544958",
    "gmpEve": 10.0,
    "gmpEveAsOf": "2026-10-03T06:02:00+05:30"
@@ -22444,7 +22442,7 @@
    "gmpImplied": null,
    "listing": 28.32,
    "close1": 26.1,
-   "ltp": 15.85,
+   "ltp": 15.47,
    "bseCode": "544962",
    "gmpEve": 0.6,
    "gmpEveAsOf": "2026-10-03T06:02:00+05:30"
@@ -22459,7 +22457,7 @@
    "gmpImplied": null,
    "listing": 450.0,
    "close1": 405.0,
-   "ltp": 350.0,
+   "ltp": 345.1,
    "bseCode": "544960",
    "gmpEve": 123.0,
    "gmpEveAsOf": "2026-10-03T06:02:00+05:30"
@@ -22474,7 +22472,7 @@
    "gmpImplied": null,
    "listing": 142.0,
    "close1": 128.33,
-   "ltp": 103.82,
+   "ltp": 108.0,
    "bseCode": "544957",
    "gmpEve": 11.5,
    "gmpEveAsOf": "2026-10-03T06:02:00+05:30"
@@ -22489,7 +22487,7 @@
    "gmpImplied": null,
    "listing": 305.0,
    "close1": 301.45,
-   "ltp": 279.93,
+   "ltp": 278.05,
    "bseCode": "544959",
    "gmpEve": -5.0,
    "gmpEveAsOf": "2026-10-03T06:02:00+05:30"
@@ -22504,7 +22502,7 @@
    "gmpImplied": null,
    "listing": 55.0,
    "close1": 54.03,
-   "ltp": 47.68,
+   "ltp": 46.94,
    "bseCode": "544953",
    "gmpEve": 14.0,
    "gmpEveAsOf": "2026-09-30T16:02:00+05:30"
@@ -22519,7 +22517,7 @@
    "gmpImplied": null,
    "listing": 100.05,
    "close1": 95.05,
-   "ltp": 29.15,
+   "ltp": 27.57,
    "bseCode": "544955",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-09-30T15:57:00+05:30"
@@ -22534,7 +22532,7 @@
    "gmpImplied": null,
    "listing": 121.6,
    "close1": 115.52,
-   "ltp": 112.35,
+   "ltp": 112.99,
    "bseCode": "544954",
    "gmpEve": 38.0,
    "gmpEveAsOf": "2026-09-30T16:02:00+05:30"
@@ -22549,7 +22547,7 @@
    "gmpImplied": null,
    "listing": 455.0,
    "close1": 417.0,
-   "ltp": 573.2,
+   "ltp": 524.05,
    "bseCode": "544952",
    "gmpEve": 38.0,
    "gmpEveAsOf": "2026-09-30T16:02:00+05:30"
@@ -22594,7 +22592,7 @@
    "gmpImplied": null,
    "listing": 235.0,
    "close1": 248.39,
-   "ltp": 154.37,
+   "ltp": 156.88,
    "bseCode": "544950",
    "gmpEve": 55.0,
    "gmpEveAsOf": "2026-09-29T22:37:00+05:30"
@@ -22609,7 +22607,7 @@
    "gmpImplied": null,
    "listing": 53.73,
    "close1": 51.05,
-   "ltp": 25.6,
+   "ltp": 25.0,
    "bseCode": "544946",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-09-29T22:31:00+05:30"
@@ -22624,7 +22622,7 @@
    "gmpImplied": null,
    "listing": 118.0,
    "close1": 123.9,
-   "ltp": 114.0,
+   "ltp": 117.5,
    "bseCode": null,
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-09-29T22:34:00+05:30"
@@ -22639,7 +22637,7 @@
    "gmpImplied": null,
    "listing": 355.1,
    "close1": 322.95,
-   "ltp": 299.5,
+   "ltp": 292.15,
    "bseCode": "544945",
    "gmpEve": 6.5,
    "gmpEveAsOf": "2026-09-29T23:02:00+05:30"
@@ -22654,7 +22652,7 @@
    "gmpImplied": null,
    "listing": 78.1,
    "close1": 78.9,
-   "ltp": 151.5,
+   "ltp": 152.0,
    "bseCode": null,
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-09-29T22:54:00+05:30"
@@ -22669,7 +22667,7 @@
    "gmpImplied": null,
    "listing": 200.0,
    "close1": 210.0,
-   "ltp": 187.47,
+   "ltp": 186.54,
    "bseCode": "544949",
    "gmpEve": 7.0,
    "gmpEveAsOf": "2026-09-29T23:02:00+05:30"
@@ -22684,7 +22682,7 @@
    "gmpImplied": null,
    "listing": 375.0,
    "close1": 300.0,
-   "ltp": 337.15,
+   "ltp": 344.15,
    "bseCode": "544951",
    "gmpEve": 6.0,
    "gmpEveAsOf": "2026-09-29T23:02:00+05:30"
@@ -22699,7 +22697,7 @@
    "gmpImplied": null,
    "listing": 72.1,
    "close1": 72.1,
-   "ltp": 69.5,
+   "ltp": 73.28,
    "bseCode": "544944",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-09-28T12:32:00+05:30"
@@ -22714,7 +22712,7 @@
    "gmpImplied": null,
    "listing": 118.0,
    "close1": 122.9,
-   "ltp": 122.45,
+   "ltp": 116.75,
    "bseCode": "544943",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-09-28T12:32:00+05:30"
@@ -22729,7 +22727,7 @@
    "gmpImplied": null,
    "listing": 155.0,
    "close1": 152.8,
-   "ltp": 136.99,
+   "ltp": 139.46,
    "bseCode": "544942",
    "gmpEve": 0.5,
    "gmpEveAsOf": "2026-09-26T06:02:00+05:30"
@@ -22744,7 +22742,7 @@
    "gmpImplied": null,
    "listing": 201.4,
    "close1": 211.45,
-   "ltp": 153.35,
+   "ltp": 152.0,
    "bseCode": "544940",
    "gmpEve": 84.0,
    "gmpEveAsOf": "2026-09-27T21:37:00+05:30"
@@ -22759,7 +22757,7 @@
    "gmpImplied": null,
    "listing": 38.0,
    "close1": 39.9,
-   "ltp": 50.71,
+   "ltp": 49.0,
    "bseCode": "544939",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-09-27T21:32:00+05:30"
@@ -22774,7 +22772,7 @@
    "gmpImplied": null,
    "listing": 123.05,
    "close1": 129.2,
-   "ltp": 116.25,
+   "ltp": 115.0,
    "bseCode": "544941",
    "gmpEve": 6.5,
    "gmpEveAsOf": "2026-09-27T21:37:00+05:30"
@@ -22789,7 +22787,7 @@
    "gmpImplied": null,
    "listing": 54.75,
    "close1": 54.05,
-   "ltp": 40.6,
+   "ltp": 41.3,
    "bseCode": null,
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-09-24T19:37:00+05:30"
@@ -22804,7 +22802,7 @@
    "gmpImplied": null,
    "listing": 1800.0,
    "close1": 1818.0,
-   "ltp": 2621.8,
+   "ltp": 2624.8,
    "bseCode": "544937",
    "gmpEve": 47.0,
    "gmpEveAsOf": "2026-09-23T21:37:00+05:30"
@@ -22819,7 +22817,7 @@
    "gmpImplied": null,
    "listing": 224.2,
    "close1": 235.4,
-   "ltp": 242.35,
+   "ltp": 245.95,
    "bseCode": null,
    "gmpEve": 81.0,
    "gmpEveAsOf": "2026-09-23T21:37:00+05:30"
@@ -22834,7 +22832,7 @@
    "gmpImplied": null,
    "listing": 102.31,
    "close1": 107.42,
-   "ltp": 127.88,
+   "ltp": 125.22,
    "bseCode": "544938",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-09-23T21:37:00+05:30"
@@ -22864,7 +22862,7 @@
    "gmpImplied": null,
    "listing": 624.0,
    "close1": 765.15,
-   "ltp": 619.85,
+   "ltp": 599.05,
    "bseCode": "544934",
    "gmpEve": 135.0,
    "gmpEveAsOf": "2026-09-22T15:02:00+05:30"
@@ -22879,7 +22877,7 @@
    "gmpImplied": null,
    "listing": 120.0,
    "close1": 127.99,
-   "ltp": 155.0,
+   "ltp": 149.74,
    "bseCode": "544935",
    "gmpEve": 27.0,
    "gmpEveAsOf": "2026-09-22T21:37:00+05:30"
@@ -22894,7 +22892,7 @@
    "gmpImplied": null,
    "listing": 82.0,
    "close1": 98.51,
-   "ltp": 104.48,
+   "ltp": 101.98,
    "bseCode": "544936",
    "gmpEve": -3.0,
    "gmpEveAsOf": "2026-09-22T21:37:00+05:30"
@@ -22909,7 +22907,7 @@
    "gmpImplied": null,
    "listing": 341.0,
    "close1": 323.95,
-   "ltp": 78.5,
+   "ltp": 79.0,
    "bseCode": "544931",
    "gmpEve": 3.0,
    "gmpEveAsOf": "2026-09-21T21:37:00+05:30"
@@ -22924,7 +22922,7 @@
    "gmpImplied": null,
    "listing": 58.9,
    "close1": 57.08,
-   "ltp": 42.75,
+   "ltp": 43.0,
    "bseCode": "544933",
    "gmpEve": 12.0,
    "gmpEveAsOf": "2026-09-21T21:37:00+05:30"
@@ -22939,7 +22937,7 @@
    "gmpImplied": null,
    "listing": 66.99,
    "close1": 63.65,
-   "ltp": 57.51,
+   "ltp": 58.85,
    "bseCode": "544932",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-09-21T21:35:00+05:30"
@@ -22954,7 +22952,7 @@
    "gmpImplied": null,
    "listing": 99.0,
    "close1": 95.95,
-   "ltp": 99.2,
+   "ltp": 98.9,
    "bseCode": "544930",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-09-20T15:30:00+05:30"
@@ -22969,7 +22967,7 @@
    "gmpImplied": null,
    "listing": 74.0,
    "close1": 73.92,
-   "ltp": 41.0,
+   "ltp": 40.0,
    "bseCode": "544928",
    "gmpEve": 0.0,
    "gmpEveAsOf": "2026-09-20T15:28:00+05:30"
@@ -22984,7 +22982,7 @@
    "gmpImplied": null,
    "listing": 43.0,
    "close1": 43.14,
-   "ltp": 43.87,
+   "ltp": 43.42,
    "bseCode": "544929",
    "gmpEve": 2.0,
    "gmpEveAsOf": "2026-09-20T15:37:00+05:30"
@@ -22999,7 +22997,7 @@
    "gmpImplied": null,
    "listing": 250.0,
    "close1": 262.5,
-   "ltp": 246.1,
+   "ltp": 243.3,
    "bseCode": "544925"
   },
   {
@@ -23012,7 +23010,7 @@
    "gmpImplied": null,
    "listing": 90.2,
    "close1": 90.77,
-   "ltp": 86.0,
+   "ltp": 87.7,
    "bseCode": "544922"
   },
   {
@@ -23025,7 +23023,7 @@
    "gmpImplied": null,
    "listing": 273.0,
    "close1": 286.6,
-   "ltp": 166.5,
+   "ltp": 161.2,
    "bseCode": "544924"
   },
   {
@@ -23038,7 +23036,7 @@
    "gmpImplied": null,
    "listing": 128.95,
    "close1": 122.55,
-   "ltp": 48.34,
+   "ltp": 45.93,
    "bseCode": "544926"
   },
   {
@@ -23051,7 +23049,7 @@
    "gmpImplied": null,
    "listing": 154.0,
    "close1": 146.3,
-   "ltp": 142.19,
+   "ltp": 142.06,
    "bseCode": "544923"
   },
   {
@@ -23064,7 +23062,7 @@
    "gmpImplied": null,
    "listing": 104.0,
    "close1": 105.5,
-   "ltp": 155.05,
+   "ltp": 152.1,
    "bseCode": "544919"
   },
   {
@@ -23077,7 +23075,7 @@
    "gmpImplied": null,
    "listing": 482.45,
    "close1": 534.25,
-   "ltp": 604.2,
+   "ltp": 595.3,
    "bseCode": "544915"
   },
   {
@@ -23090,7 +23088,7 @@
    "gmpImplied": null,
    "listing": 94.0,
    "close1": 89.3,
-   "ltp": 22.6,
+   "ltp": 22.0,
    "bseCode": null
   },
   {
@@ -23103,7 +23101,7 @@
    "gmpImplied": null,
    "listing": 139.0,
    "close1": 137.05,
-   "ltp": 117.45,
+   "ltp": 115.44,
    "bseCode": null
   },
   {
@@ -23116,7 +23114,7 @@
    "gmpImplied": null,
    "listing": 330.0,
    "close1": 345.75,
-   "ltp": 295.85,
+   "ltp": 288.45,
    "bseCode": "544916"
   },
   {
@@ -23129,7 +23127,7 @@
    "gmpImplied": null,
    "listing": 94.5,
    "close1": 102.55,
-   "ltp": 148.35,
+   "ltp": 145.35,
    "bseCode": "544914"
   },
   {
@@ -23142,7 +23140,7 @@
    "gmpImplied": null,
    "listing": 100.0,
    "close1": 105.0,
-   "ltp": 63.95,
+   "ltp": 62.0,
    "bseCode": "544920"
   },
   {
@@ -23155,7 +23153,7 @@
    "gmpImplied": null,
    "listing": 189.0,
    "close1": 170.1,
-   "ltp": 118.65,
+   "ltp": 119.13,
    "bseCode": null
   },
   {
@@ -23168,7 +23166,7 @@
    "gmpImplied": null,
    "listing": 320.0,
    "close1": 352.0,
-   "ltp": 361.6,
+   "ltp": 355.85,
    "bseCode": "544917"
   },
   {
@@ -23181,7 +23179,7 @@
    "gmpImplied": null,
    "listing": 685.5,
    "close1": 751.5,
-   "ltp": 898.9,
+   "ltp": 907.2,
    "bseCode": "544911"
   },
   {
@@ -23194,7 +23192,7 @@
    "gmpImplied": null,
    "listing": 610.0,
    "close1": 672.05,
-   "ltp": 695.4,
+   "ltp": 715.6,
    "bseCode": "544912"
   },
   {
@@ -23207,7 +23205,7 @@
    "gmpImplied": null,
    "listing": 194.0,
    "close1": 215.35,
-   "ltp": 235.85,
+   "ltp": 238.2,
    "bseCode": "544913"
   },
   {
@@ -23220,7 +23218,7 @@
    "gmpImplied": null,
    "listing": 60.0,
    "close1": 57.0,
-   "ltp": 22.05,
+   "ltp": 21.0,
    "bseCode": "544910"
   },
   {
@@ -23233,7 +23231,7 @@
    "gmpImplied": null,
    "listing": 165.0,
    "close1": 132.0,
-   "ltp": 81.2,
+   "ltp": 80.69,
    "bseCode": "544909"
   },
   {
@@ -23246,7 +23244,7 @@
    "gmpImplied": null,
    "listing": 224.9,
    "close1": 236.1,
-   "ltp": 121.45,
+   "ltp": 117.75,
    "bseCode": null
   },
   {
@@ -23259,7 +23257,7 @@
    "gmpImplied": null,
    "listing": 81.6,
    "close1": 77.55,
-   "ltp": 36.06,
+   "ltp": 35.16,
    "bseCode": "544904"
   },
   {
@@ -23272,7 +23270,7 @@
    "gmpImplied": null,
    "listing": 221.0,
    "close1": 194.37,
-   "ltp": 170.88,
+   "ltp": 165.33,
    "bseCode": "544903"
   },
   {
@@ -23285,7 +23283,7 @@
    "gmpImplied": null,
    "listing": 239.0,
    "close1": 228.34,
-   "ltp": 294.45,
+   "ltp": 254.85,
    "bseCode": "544906"
   },
   {
@@ -23298,7 +23296,7 @@
    "gmpImplied": null,
    "listing": 112.1,
    "close1": 106.5,
-   "ltp": 33.92,
+   "ltp": 36.79,
    "bseCode": "544905"
   },
   {
@@ -23311,7 +23309,7 @@
    "gmpImplied": null,
    "listing": 140.0,
    "close1": 147.0,
-   "ltp": 111.35,
+   "ltp": 108.5,
    "bseCode": null
   },
   {
@@ -23324,7 +23322,7 @@
    "gmpImplied": null,
    "listing": 157.7,
    "close1": 165.55,
-   "ltp": 166.0,
+   "ltp": 161.95,
    "bseCode": null
   },
   {
@@ -23337,7 +23335,7 @@
    "gmpImplied": null,
    "listing": 56.0,
    "close1": 58.8,
-   "ltp": 31.87,
+   "ltp": 31.9,
    "bseCode": "544902"
   },
   {
@@ -23350,7 +23348,7 @@
    "gmpImplied": null,
    "listing": 535.0,
    "close1": 568.55,
-   "ltp": 531.05,
+   "ltp": 491.75,
    "bseCode": "544901"
   },
   {
@@ -23363,7 +23361,7 @@
    "gmpImplied": null,
    "listing": 139.0,
    "close1": 145.95,
-   "ltp": 188.25,
+   "ltp": 180.25,
    "bseCode": "544900"
   },
   {
@@ -23376,7 +23374,7 @@
    "gmpImplied": null,
    "listing": 46.8,
    "close1": 49.14,
-   "ltp": 32.58,
+   "ltp": 31.6,
    "bseCode": "544897"
   },
   {
@@ -23389,7 +23387,7 @@
    "gmpImplied": null,
    "listing": 230.0,
    "close1": 241.5,
-   "ltp": 228.8,
+   "ltp": 220.15,
    "bseCode": "544899"
   },
   {
@@ -23402,7 +23400,7 @@
    "gmpImplied": null,
    "listing": 757.0,
    "close1": 908.4,
-   "ltp": 1044.7,
+   "ltp": 1024.4,
    "bseCode": "544898"
   },
   {
@@ -23415,7 +23413,7 @@
    "gmpImplied": null,
    "listing": 150.0,
    "close1": 157.5,
-   "ltp": 101.5,
+   "ltp": 99.45,
    "bseCode": "544895"
   },
   {
@@ -23428,7 +23426,7 @@
    "gmpImplied": null,
    "listing": 110.0,
    "close1": 110.39,
-   "ltp": 85.54,
+   "ltp": 84.34,
    "bseCode": "544894"
   },
   {
@@ -23441,7 +23439,7 @@
    "gmpImplied": null,
    "listing": 111.0,
    "close1": 110.45,
-   "ltp": 103.2,
+   "ltp": 100.5,
    "bseCode": null
   },
   {
@@ -23454,7 +23452,7 @@
    "gmpImplied": null,
    "listing": 72.0,
    "close1": 77.9,
-   "ltp": 36.2,
+   "ltp": 36.04,
    "bseCode": "544893"
   },
   {
@@ -23467,7 +23465,7 @@
    "gmpImplied": null,
    "listing": 988.0,
    "close1": 1097.7,
-   "ltp": 1695.8,
+   "ltp": 1701.9,
    "bseCode": "544889"
   },
   {
@@ -23480,7 +23478,7 @@
    "gmpImplied": null,
    "listing": 100.0,
    "close1": 95.0,
-   "ltp": 79.85,
+   "ltp": 79.15,
    "bseCode": null
   },
   {
@@ -23493,7 +23491,7 @@
    "gmpImplied": null,
    "listing": 75.0,
    "close1": 78.75,
-   "ltp": 76.42,
+   "ltp": 78.4,
    "bseCode": "544891"
   },
   {
@@ -23506,7 +23504,7 @@
    "gmpImplied": null,
    "listing": 99.0,
    "close1": 94.05,
-   "ltp": 29.6,
+   "ltp": 31.05,
    "bseCode": null
   },
   {
@@ -23519,7 +23517,7 @@
    "gmpImplied": null,
    "listing": 124.0,
    "close1": 125.65,
-   "ltp": 120.43,
+   "ltp": 114.52,
    "bseCode": "544890"
   },
   {
@@ -23532,7 +23530,7 @@
    "gmpImplied": null,
    "listing": 961.0,
    "close1": 908.15,
-   "ltp": 878.15,
+   "ltp": 855.35,
    "bseCode": "544888"
   },
   {
@@ -23545,7 +23543,7 @@
    "gmpImplied": null,
    "listing": 634.0,
    "close1": 586.8,
-   "ltp": 587.2,
+   "ltp": 597.45,
    "bseCode": "544886"
   },
   {
@@ -23558,7 +23556,7 @@
    "gmpImplied": null,
    "listing": 99.0,
    "close1": 94.05,
-   "ltp": 28.12,
+   "ltp": 28.0,
    "bseCode": "544884"
   },
   {
@@ -23571,7 +23569,7 @@
    "gmpImplied": null,
    "listing": 137.0,
    "close1": 130.15,
-   "ltp": 25.74,
+   "ltp": 23.19,
    "bseCode": "544883"
   },
   {
@@ -23584,7 +23582,7 @@
    "gmpImplied": null,
    "listing": 185.0,
    "close1": 168.7,
-   "ltp": 120.64,
+   "ltp": 118.52,
    "bseCode": "544885"
   },
   {
@@ -23597,7 +23595,7 @@
    "gmpImplied": null,
    "listing": 103.3,
    "close1": 95.03,
-   "ltp": 66.49,
+   "ltp": 68.33,
    "bseCode": "544882"
   },
   {
@@ -23610,7 +23608,7 @@
    "gmpImplied": null,
    "listing": 395.9,
    "close1": 369.2,
-   "ltp": 579.4,
+   "ltp": 463.55,
    "bseCode": "544881"
   },
   {
@@ -23623,7 +23621,7 @@
    "gmpImplied": null,
    "listing": 60.25,
    "close1": 58.16,
-   "ltp": 43.66,
+   "ltp": 42.94,
    "bseCode": "544880"
   },
   {
@@ -23636,7 +23634,7 @@
    "gmpImplied": null,
    "listing": 120.8,
    "close1": 114.8,
-   "ltp": 145.8,
+   "ltp": 147.0,
    "bseCode": null
   },
   {
@@ -23649,7 +23647,7 @@
    "gmpImplied": null,
    "listing": 265.0,
    "close1": 248.44,
-   "ltp": 270.05,
+   "ltp": 282.25,
    "bseCode": "544879"
   },
   {
@@ -23662,7 +23660,7 @@
    "gmpImplied": null,
    "listing": 230.0,
    "close1": 241.5,
-   "ltp": 396.0,
+   "ltp": 389.15,
    "bseCode": "544877"
   },
   {
@@ -23675,7 +23673,7 @@
    "gmpImplied": null,
    "listing": 96.0,
    "close1": 100.8,
-   "ltp": 134.65,
+   "ltp": 135.4,
    "bseCode": "544876"
   },
   {
@@ -23688,7 +23686,7 @@
    "gmpImplied": null,
    "listing": 74.0,
    "close1": 70.3,
-   "ltp": 18.9,
+   "ltp": 19.25,
    "bseCode": null
   },
   {
@@ -23701,7 +23699,7 @@
    "gmpImplied": null,
    "listing": 359.1,
    "close1": 377.05,
-   "ltp": 425.1,
+   "ltp": 418.75,
    "bseCode": null
   },
   {
@@ -23714,7 +23712,7 @@
    "gmpImplied": null,
    "listing": 115.0,
    "close1": 109.25,
-   "ltp": 39.33,
+   "ltp": 37.37,
    "bseCode": "544872"
   },
   {
@@ -23727,7 +23725,7 @@
    "gmpImplied": null,
    "listing": 120.0,
    "close1": 121.65,
-   "ltp": 90.25,
+   "ltp": 91.7,
    "bseCode": null
   },
   {
@@ -23740,7 +23738,7 @@
    "gmpImplied": null,
    "listing": 465.0,
    "close1": 502.55,
-   "ltp": 373.2,
+   "ltp": 368.7,
    "bseCode": "544870"
   },
   {
@@ -23753,7 +23751,7 @@
    "gmpImplied": null,
    "listing": 131.0,
    "close1": 143.5,
-   "ltp": 116.66,
+   "ltp": 116.52,
    "bseCode": "544871"
   },
   {
@@ -23779,7 +23777,7 @@
    "gmpImplied": null,
    "listing": 165.0,
    "close1": 181.5,
-   "ltp": 307.45,
+   "ltp": 305.25,
    "bseCode": "544868"
   },
   {
@@ -23792,7 +23790,7 @@
    "gmpImplied": null,
    "listing": 1200.0,
    "close1": 1187.5,
-   "ltp": 1919.2,
+   "ltp": 1875.6,
    "bseCode": "544867"
   },
   {
@@ -23805,7 +23803,7 @@
    "gmpImplied": null,
    "listing": 980.0,
    "close1": 1041.7,
-   "ltp": 1406.4,
+   "ltp": 1450.4,
    "bseCode": "544866"
   },
   {
@@ -23818,7 +23816,7 @@
    "gmpImplied": null,
    "listing": 180.0,
    "close1": 189.0,
-   "ltp": 162.6,
+   "ltp": 160.8,
    "bseCode": null
   },
   {
@@ -23831,7 +23829,7 @@
    "gmpImplied": null,
    "listing": 165.9,
    "close1": 145.1,
-   "ltp": 153.71,
+   "ltp": 152.98,
    "bseCode": "544865"
   },
   {
@@ -23844,7 +23842,7 @@
    "gmpImplied": null,
    "listing": 284.0,
    "close1": 311.15,
-   "ltp": 579.2,
+   "ltp": 519.25,
    "bseCode": "544864"
   },
   {
@@ -23857,7 +23855,7 @@
    "gmpImplied": null,
    "listing": 135.0,
    "close1": 128.29,
-   "ltp": 105.3,
+   "ltp": 101.0,
    "bseCode": "544863"
   },
   {
@@ -23883,7 +23881,7 @@
    "gmpImplied": null,
    "listing": 72.0,
    "close1": 67.13,
-   "ltp": 36.2,
+   "ltp": 35.55,
    "bseCode": "544860"
   },
   {
@@ -23909,7 +23907,7 @@
    "gmpImplied": null,
    "listing": 329.65,
    "close1": 346.1,
-   "ltp": 378.3,
+   "ltp": 375.3,
    "bseCode": null
   },
   {
@@ -23922,7 +23920,7 @@
    "gmpImplied": null,
    "listing": 170.0,
    "close1": 166.75,
-   "ltp": 178.15,
+   "ltp": 180.0,
    "bseCode": "544856"
   },
   {
@@ -23935,7 +23933,7 @@
    "gmpImplied": null,
    "listing": 110.0,
    "close1": 111.68,
-   "ltp": 97.1,
+   "ltp": 93.1,
    "bseCode": "544854"
   },
   {
@@ -23948,7 +23946,7 @@
    "gmpImplied": null,
    "listing": 520.0,
    "close1": 624.0,
-   "ltp": 682.55,
+   "ltp": 685.5,
    "bseCode": "544851"
   },
   {
@@ -23961,7 +23959,7 @@
    "gmpImplied": null,
    "listing": 120.0,
    "close1": 126.0,
-   "ltp": 134.85,
+   "ltp": 136.0,
    "bseCode": "544852"
   },
   {
@@ -23974,7 +23972,7 @@
    "gmpImplied": null,
    "listing": 245.0,
    "close1": 259.71,
-   "ltp": 253.12,
+   "ltp": 255.37,
    "bseCode": "544853"
   },
   {
@@ -23987,7 +23985,7 @@
    "gmpImplied": null,
    "listing": 652.0,
    "close1": 666.95,
-   "ltp": 778.15,
+   "ltp": 777.25,
    "bseCode": "544847"
   },
   {
@@ -24000,7 +23998,7 @@
    "gmpImplied": null,
    "listing": 90.0,
    "close1": 87.97,
-   "ltp": 60.3,
+   "ltp": 58.9,
    "bseCode": "544848"
   },
   {
@@ -24013,7 +24011,7 @@
    "gmpImplied": null,
    "listing": 470.0,
    "close1": 493.5,
-   "ltp": 1220.8,
+   "ltp": 1239.3,
    "bseCode": "544844"
   },
   {
@@ -24026,7 +24024,7 @@
    "gmpImplied": null,
    "listing": 55.2,
    "close1": 57.15,
-   "ltp": 65.0,
+   "ltp": 67.0,
    "bseCode": null
   },
   {
@@ -24039,7 +24037,7 @@
    "gmpImplied": null,
    "listing": 94.0,
    "close1": 89.3,
-   "ltp": 74.87,
+   "ltp": 74.2,
    "bseCode": "544843"
   },
   {
@@ -24052,7 +24050,7 @@
    "gmpImplied": null,
    "listing": 155.0,
    "close1": 156.96,
-   "ltp": 153.71,
+   "ltp": 153.59,
    "bseCode": "543899"
   },
   {
@@ -24065,7 +24063,7 @@
    "gmpImplied": null,
    "listing": 132.9,
    "close1": 126.55,
-   "ltp": 110.0,
+   "ltp": 114.9,
    "bseCode": "544840"
   },
   {
@@ -24078,7 +24076,7 @@
    "gmpImplied": null,
    "listing": 136.0,
    "close1": 129.2,
-   "ltp": 212.15,
+   "ltp": 208.45,
    "bseCode": "544838"
   },
   {
@@ -24091,7 +24089,7 @@
    "gmpImplied": null,
    "listing": 461.0,
    "close1": 494.65,
-   "ltp": 490.0,
+   "ltp": 484.05,
    "bseCode": "544839"
   },
   {
@@ -24104,7 +24102,7 @@
    "gmpImplied": null,
    "listing": 700.0,
    "close1": 741.8,
-   "ltp": 1569.1,
+   "ltp": 1519.4,
    "bseCode": "544837"
   },
   {
@@ -24130,7 +24128,7 @@
    "gmpImplied": null,
    "listing": 87.0,
    "close1": 83.05,
-   "ltp": 178.15,
+   "ltp": 171.8,
    "bseCode": null
   },
   {
@@ -24143,7 +24141,7 @@
    "gmpImplied": null,
    "listing": 100.0,
    "close1": 95.0,
-   "ltp": 30.6,
+   "ltp": 29.07,
    "bseCode": "544834"
   },
   {
@@ -24156,7 +24154,7 @@
    "gmpImplied": null,
    "listing": 500.25,
    "close1": 528.5,
-   "ltp": 553.0,
+   "ltp": 545.9,
    "bseCode": "544833"
   },
   {
@@ -24169,7 +24167,7 @@
    "gmpImplied": null,
    "listing": 205.0,
    "close1": 215.25,
-   "ltp": 209.6,
+   "ltp": 199.1,
    "bseCode": "544832"
   },
   {
@@ -24182,7 +24180,7 @@
    "gmpImplied": null,
    "listing": 613.3,
    "close1": 609.9,
-   "ltp": 532.15,
+   "ltp": 519.9,
    "bseCode": "544829"
   },
   {
@@ -24195,7 +24193,7 @@
    "gmpImplied": null,
    "listing": 628.9,
    "close1": 660.3,
-   "ltp": 805.7,
+   "ltp": 806.3,
    "bseCode": "544826"
   },
   {
@@ -24208,7 +24206,7 @@
    "gmpImplied": null,
    "listing": 105.0,
    "close1": 99.75,
-   "ltp": 36.88,
+   "ltp": 35.74,
    "bseCode": "544825"
   },
   {
@@ -24221,7 +24219,7 @@
    "gmpImplied": null,
    "listing": 196.15,
    "close1": 205.95,
-   "ltp": 381.9,
+   "ltp": 388.35,
    "bseCode": "544823"
   },
   {
@@ -24234,7 +24232,7 @@
    "gmpImplied": null,
    "listing": 68.0,
    "close1": 68.5,
-   "ltp": 56.2,
+   "ltp": 56.0,
    "bseCode": null
   },
   {
@@ -24247,7 +24245,7 @@
    "gmpImplied": null,
    "listing": 250.0,
    "close1": 262.85,
-   "ltp": 203.92,
+   "ltp": 200.22,
    "bseCode": "544822"
   },
   {
@@ -24260,7 +24258,7 @@
    "gmpImplied": null,
    "listing": 569.0,
    "close1": 604.45,
-   "ltp": 531.95,
+   "ltp": 535.9,
    "bseCode": "544821"
   },
   {
@@ -24273,7 +24271,7 @@
    "gmpImplied": null,
    "listing": 166.0,
    "close1": 174.3,
-   "ltp": 118.25,
+   "ltp": 112.8,
    "bseCode": null
   },
   {
@@ -24286,7 +24284,7 @@
    "gmpImplied": null,
    "listing": 188.0,
    "close1": 182.98,
-   "ltp": 191.77,
+   "ltp": 182.29,
    "bseCode": "544814"
   },
   {
@@ -24299,7 +24297,7 @@
    "gmpImplied": null,
    "listing": 192.0,
    "close1": 182.4,
-   "ltp": 161.35,
+   "ltp": 161.65,
    "bseCode": "544811"
   },
   {
@@ -24312,7 +24310,7 @@
    "gmpImplied": null,
    "listing": 158.0,
    "close1": 147.25,
-   "ltp": 57.75,
+   "ltp": 54.9,
    "bseCode": null
   },
   {
@@ -24325,7 +24323,7 @@
    "gmpImplied": null,
    "listing": 89.0,
    "close1": 93.45,
-   "ltp": 114.0,
+   "ltp": 108.35,
    "bseCode": "544810"
   },
   {
@@ -24351,7 +24349,7 @@
    "gmpImplied": null,
    "listing": 69.0,
    "close1": 72.45,
-   "ltp": 141.0,
+   "ltp": 133.95,
    "bseCode": "544812"
   },
   {
@@ -24364,7 +24362,7 @@
    "gmpImplied": null,
    "listing": 418.0,
    "close1": 438.9,
-   "ltp": 208.0,
+   "ltp": 208.95,
    "bseCode": null
   },
   {
@@ -24377,7 +24375,7 @@
    "gmpImplied": null,
    "listing": 78.25,
    "close1": 82.16,
-   "ltp": 91.0,
+   "ltp": 90.0,
    "bseCode": "544809"
   },
   {
@@ -24390,7 +24388,7 @@
    "gmpImplied": null,
    "listing": 130.0,
    "close1": 136.49,
-   "ltp": 20.43,
+   "ltp": 20.6,
    "bseCode": "544808"
   },
   {
@@ -24403,7 +24401,7 @@
    "gmpImplied": null,
    "listing": 44.0,
    "close1": 45.67,
-   "ltp": 56.95,
+   "ltp": 55.1,
    "bseCode": "544807"
   },
   {
@@ -24416,7 +24414,7 @@
    "gmpImplied": null,
    "listing": 113.0,
    "close1": 107.35,
-   "ltp": 76.32,
+   "ltp": 75.33,
    "bseCode": "544806"
   },
   {
@@ -24442,7 +24440,7 @@
    "gmpImplied": null,
    "listing": 190.0,
    "close1": 179.46,
-   "ltp": 294.65,
+   "ltp": 280.6,
    "bseCode": "544803"
   },
   {
@@ -24455,7 +24453,7 @@
    "gmpImplied": null,
    "listing": 84.8,
    "close1": 80.6,
-   "ltp": 107.0,
+   "ltp": 106.25,
    "bseCode": "544804"
   },
   {
@@ -24468,7 +24466,7 @@
    "gmpImplied": null,
    "listing": 500.0,
    "close1": 668.1,
-   "ltp": 86.98,
+   "ltp": 83.65,
    "bseCode": "544802"
   },
   {
@@ -24481,7 +24479,7 @@
    "gmpImplied": null,
    "listing": 54.4,
    "close1": 57.1,
-   "ltp": 196.0,
+   "ltp": 198.0,
    "bseCode": null
   },
   {
@@ -24507,7 +24505,7 @@
    "gmpImplied": null,
    "listing": 134.9,
    "close1": 135.4,
-   "ltp": 55.99,
+   "ltp": 54.82,
    "bseCode": "544799"
   },
   {
@@ -24520,7 +24518,7 @@
    "gmpImplied": null,
    "listing": 395.2,
    "close1": 414.95,
-   "ltp": 243.0,
+   "ltp": 240.0,
    "bseCode": null
   },
   {
@@ -24533,7 +24531,7 @@
    "gmpImplied": null,
    "listing": 211.0,
    "close1": 221.55,
-   "ltp": 149.05,
+   "ltp": 149.85,
    "bseCode": null
   },
   {
@@ -24572,7 +24570,7 @@
    "gmpImplied": null,
    "listing": 22.0,
    "close1": 23.1,
-   "ltp": 14.5,
+   "ltp": 14.2,
    "bseCode": "544797"
   },
   {
@@ -24598,7 +24596,7 @@
    "gmpImplied": null,
    "listing": 186.0,
    "close1": 195.3,
-   "ltp": 182.55,
+   "ltp": 174.9,
    "bseCode": "544793"
   },
   {
@@ -24611,7 +24609,7 @@
    "gmpImplied": null,
    "listing": 66.0,
    "close1": 62.7,
-   "ltp": 42.35,
+   "ltp": 44.15,
    "bseCode": null
   },
   {
@@ -24624,7 +24622,7 @@
    "gmpImplied": null,
    "listing": 92.8,
    "close1": 97.4,
-   "ltp": 76.0,
+   "ltp": 72.65,
    "bseCode": null
   },
   {
@@ -24637,7 +24635,7 @@
    "gmpImplied": null,
    "listing": 48.25,
    "close1": 53.19,
-   "ltp": 56.78,
+   "ltp": 56.18,
    "bseCode": "544785"
   },
   {
@@ -24650,7 +24648,7 @@
    "gmpImplied": null,
    "listing": 132.8,
    "close1": 126.2,
-   "ltp": 26.6,
+   "ltp": 26.46,
    "bseCode": "544779"
   },
   {
@@ -24663,7 +24661,7 @@
    "gmpImplied": null,
    "listing": 70.0,
    "close1": 66.5,
-   "ltp": 39.99,
+   "ltp": 39.0,
    "bseCode": "544778"
   },
   {
@@ -24676,7 +24674,7 @@
    "gmpImplied": null,
    "listing": 268.0,
    "close1": 247.9,
-   "ltp": 190.57,
+   "ltp": 190.02,
    "bseCode": "544777"
   },
   {
@@ -24689,7 +24687,7 @@
    "gmpImplied": null,
    "listing": 283.1,
    "close1": 297.25,
-   "ltp": 382.05,
+   "ltp": 378.9,
    "bseCode": "544773"
   },
   {
@@ -24702,7 +24700,7 @@
    "gmpImplied": null,
    "listing": 102.95,
    "close1": 103.05,
-   "ltp": 67.25,
+   "ltp": 71.0,
    "bseCode": "544774"
   },
   {
@@ -24715,7 +24713,7 @@
    "gmpImplied": null,
    "listing": 70.0,
    "close1": 66.5,
-   "ltp": 59.45,
+   "ltp": 60.4,
    "bseCode": "544772"
   },
   {
@@ -24728,7 +24726,7 @@
    "gmpImplied": null,
    "listing": 63.0,
    "close1": 60.57,
-   "ltp": 18.25,
+   "ltp": 17.8,
    "bseCode": "544771"
   },
   {
@@ -24741,7 +24739,7 @@
    "gmpImplied": null,
    "listing": 83.0,
    "close1": 87.05,
-   "ltp": 110.7,
+   "ltp": 113.05,
    "bseCode": "544770"
   },
   {
@@ -24767,7 +24765,7 @@
    "gmpImplied": null,
    "listing": 42.55,
    "close1": 41.13,
-   "ltp": 23.9,
+   "ltp": 24.4,
    "bseCode": "544768"
   },
   {
@@ -24780,7 +24778,7 @@
    "gmpImplied": null,
    "listing": 452.0,
    "close1": 474.6,
-   "ltp": 338.45,
+   "ltp": 336.7,
    "bseCode": null
   },
   {
@@ -24793,7 +24791,7 @@
    "gmpImplied": null,
    "listing": 43.0,
    "close1": 45.15,
-   "ltp": 100.85,
+   "ltp": 95.85,
    "bseCode": "544767"
   },
   {
@@ -24806,7 +24804,7 @@
    "gmpImplied": null,
    "listing": 111.2,
    "close1": 115.8,
-   "ltp": 145.0,
+   "ltp": 153.0,
    "bseCode": null
   },
   {
@@ -24819,7 +24817,7 @@
    "gmpImplied": null,
    "listing": 118.1,
    "close1": 124.0,
-   "ltp": 360.0,
+   "ltp": 350.75,
    "bseCode": "544765"
   },
   {
@@ -24832,7 +24830,7 @@
    "gmpImplied": null,
    "listing": 75.0,
    "close1": 72.75,
-   "ltp": 187.7,
+   "ltp": 181.1,
    "bseCode": null
   },
   {
@@ -24845,7 +24843,7 @@
    "gmpImplied": null,
    "listing": 54.5,
    "close1": 51.8,
-   "ltp": 19.0,
+   "ltp": 19.2,
    "bseCode": null
   },
   {
@@ -24858,7 +24856,7 @@
    "gmpImplied": null,
    "listing": 52.5,
    "close1": 55.1,
-   "ltp": 149.5,
+   "ltp": 146.5,
    "bseCode": null
   },
   {
@@ -24871,7 +24869,7 @@
    "gmpImplied": null,
    "listing": 59.75,
    "close1": 56.77,
-   "ltp": 27.0,
+   "ltp": 26.21,
    "bseCode": "544759"
   },
   {
@@ -24897,7 +24895,7 @@
    "gmpImplied": null,
    "listing": 103.5,
    "close1": 103.66,
-   "ltp": 108.01,
+   "ltp": 107.69,
    "bseCode": "544758"
   },
   {
@@ -24910,7 +24908,7 @@
    "gmpImplied": null,
    "listing": 213.1,
    "close1": 223.75,
-   "ltp": 278.0,
+   "ltp": 274.95,
    "bseCode": "544755"
   },
   {
@@ -24923,7 +24921,7 @@
    "gmpImplied": null,
    "listing": 78.4,
    "close1": 82.3,
-   "ltp": 98.1,
+   "ltp": 99.0,
    "bseCode": null
   },
   {
@@ -24936,7 +24934,7 @@
    "gmpImplied": null,
    "listing": 190.0,
    "close1": 208.63,
-   "ltp": 314.25,
+   "ltp": 309.1,
    "bseCode": "544754"
   },
   {
@@ -24949,7 +24947,7 @@
    "gmpImplied": null,
    "listing": 134.5,
    "close1": 135.15,
-   "ltp": 97.9,
+   "ltp": 98.95,
    "bseCode": null
   },
   {
@@ -24962,7 +24960,7 @@
    "gmpImplied": null,
    "listing": 205.0,
    "close1": 215.25,
-   "ltp": 246.4,
+   "ltp": 236.35,
    "bseCode": null
   },
   {
@@ -24975,7 +24973,7 @@
    "gmpImplied": null,
    "listing": 104.6,
    "close1": 106.23,
-   "ltp": 113.01,
+   "ltp": 113.27,
    "bseCode": "544753"
   },
   {
@@ -24988,7 +24986,7 @@
    "gmpImplied": null,
    "listing": 999900.01,
    "close1": 1035000.0,
-   "ltp": 999999.0,
+   "ltp": 1000000.0,
    "bseCode": "544752"
   },
   {
@@ -25001,7 +24999,7 @@
    "gmpImplied": null,
    "listing": 108.0,
    "close1": 109.94,
-   "ltp": 114.0,
+   "ltp": 113.0,
    "bseCode": "544751"
   },
   {
@@ -25014,7 +25012,7 @@
    "gmpImplied": null,
    "listing": 178.0,
    "close1": 193.38,
-   "ltp": 140.97,
+   "ltp": 138.02,
    "bseCode": "544750"
   },
   {
@@ -25040,7 +25038,7 @@
    "gmpImplied": null,
    "listing": 83.0,
    "close1": 78.99,
-   "ltp": 64.5,
+   "ltp": 65.79,
    "bseCode": "544746"
   },
   {
@@ -25053,7 +25051,7 @@
    "gmpImplied": null,
    "listing": 565.0,
    "close1": 563.05,
-   "ltp": 867.9,
+   "ltp": 817.0,
    "bseCode": null
   },
   {
@@ -25066,7 +25064,7 @@
    "gmpImplied": null,
    "listing": 125.0,
    "close1": 129.75,
-   "ltp": 344.0,
+   "ltp": 335.05,
    "bseCode": "544741"
   },
   {
@@ -25079,7 +25077,7 @@
    "gmpImplied": null,
    "listing": 400.0,
    "close1": 406.4,
-   "ltp": 458.95,
+   "ltp": 451.8,
    "bseCode": "544742"
   },
   {
@@ -25092,7 +25090,7 @@
    "gmpImplied": null,
    "listing": 366.0,
    "close1": 390.0,
-   "ltp": 454.95,
+   "ltp": 457.45,
    "bseCode": "544744"
   },
   {
@@ -25105,7 +25103,7 @@
    "gmpImplied": null,
    "listing": 200.0,
    "close1": 180.0,
-   "ltp": 282.8,
+   "ltp": 260.95,
    "bseCode": "544743"
   },
   {
@@ -25118,7 +25116,7 @@
    "gmpImplied": null,
    "listing": 89.25,
    "close1": 84.79,
-   "ltp": 489.95,
+   "ltp": 467.2,
    "bseCode": "544740"
   },
   {
@@ -25131,7 +25129,7 @@
    "gmpImplied": null,
    "listing": 160.0,
    "close1": 154.06,
-   "ltp": 215.84,
+   "ltp": 216.94,
    "bseCode": "544739"
   },
   {
@@ -25144,7 +25142,7 @@
    "gmpImplied": null,
    "listing": 124.0,
    "close1": 125.9,
-   "ltp": 134.0,
+   "ltp": 137.85,
    "bseCode": "544738"
   },
   {
@@ -25157,7 +25155,7 @@
    "gmpImplied": null,
    "listing": 146.0,
    "close1": 146.65,
-   "ltp": 211.35,
+   "ltp": 213.5,
    "bseCode": "544735"
   },
   {
@@ -25170,7 +25168,7 @@
    "gmpImplied": null,
    "listing": 107.0,
    "close1": 106.83,
-   "ltp": 118.13,
+   "ltp": 117.94,
    "bseCode": "544734"
   },
   {
@@ -25183,7 +25181,7 @@
    "gmpImplied": null,
    "listing": 328.0,
    "close1": 356.25,
-   "ltp": 527.45,
+   "ltp": 534.85,
    "bseCode": "544733"
   },
   {
@@ -25196,7 +25194,7 @@
    "gmpImplied": null,
    "listing": 467.7,
    "close1": 374.2,
-   "ltp": 213.35,
+   "ltp": 205.1,
    "bseCode": "544732"
   },
   {
@@ -25209,7 +25207,7 @@
    "gmpImplied": null,
    "listing": 122.0,
    "close1": 113.03,
-   "ltp": 163.73,
+   "ltp": 160.19,
    "bseCode": "544731"
   },
   {
@@ -25222,7 +25220,7 @@
    "gmpImplied": null,
    "listing": 153.0,
    "close1": 160.65,
-   "ltp": 618.6,
+   "ltp": 606.25,
    "bseCode": null
   },
   {
@@ -25235,7 +25233,7 @@
    "gmpImplied": null,
    "listing": 100.05,
    "close1": 104.4,
-   "ltp": 246.0,
+   "ltp": 252.0,
    "bseCode": null
   },
   {
@@ -25248,7 +25246,7 @@
    "gmpImplied": null,
    "listing": 47.3,
    "close1": 47.6,
-   "ltp": 87.0,
+   "ltp": 88.0,
    "bseCode": "544724"
   },
   {
@@ -25261,7 +25259,7 @@
    "gmpImplied": null,
    "listing": 1535.0,
    "close1": 1452.1,
-   "ltp": 3709.5,
+   "ltp": 3790.0,
    "bseCode": "544723"
   },
   {
@@ -25274,7 +25272,7 @@
    "gmpImplied": null,
    "listing": 112.0,
    "close1": 117.6,
-   "ltp": 132.0,
+   "ltp": 115.9,
    "bseCode": null
   },
   {
@@ -25287,7 +25285,7 @@
    "gmpImplied": null,
    "listing": 70.0,
    "close1": 66.5,
-   "ltp": 54.05,
+   "ltp": 55.0,
    "bseCode": null
   },
   {
@@ -25313,7 +25311,7 @@
    "gmpImplied": null,
    "listing": 202.0,
    "close1": 205.15,
-   "ltp": 632.65,
+   "ltp": 664.25,
    "bseCode": "544720"
   },
   {
@@ -25326,7 +25324,7 @@
    "gmpImplied": null,
    "listing": 375.0,
    "close1": 413.95,
-   "ltp": 509.95,
+   "ltp": 511.15,
    "bseCode": "544718"
   },
   {
@@ -25339,7 +25337,7 @@
    "gmpImplied": null,
    "listing": 50.0,
    "close1": 52.5,
-   "ltp": 77.25,
+   "ltp": 75.78,
    "bseCode": "544710"
   },
   {
@@ -25365,7 +25363,7 @@
    "gmpImplied": null,
    "listing": 960.0,
    "close1": 867.9,
-   "ltp": 1312.1,
+   "ltp": 1339.8,
    "bseCode": "544717"
   },
   {
@@ -25378,7 +25376,7 @@
    "gmpImplied": null,
    "listing": 68.0,
    "close1": 73.45,
-   "ltp": 38.78,
+   "ltp": 38.7,
    "bseCode": "544716"
   },
   {
@@ -25391,7 +25389,7 @@
    "gmpImplied": null,
    "listing": 123.0,
    "close1": 116.85,
-   "ltp": 55.0,
+   "ltp": 53.0,
    "bseCode": "544711"
   },
   {
@@ -25417,7 +25415,7 @@
    "gmpImplied": null,
    "listing": 83.0,
    "close1": 80.48,
-   "ltp": 87.02,
+   "ltp": 88.16,
    "bseCode": "544709"
   },
   {
@@ -25430,7 +25428,7 @@
    "gmpImplied": null,
    "listing": 88.0,
    "close1": 83.6,
-   "ltp": 38.14,
+   "ltp": 37.65,
    "bseCode": "544708"
   },
   {
@@ -25443,7 +25441,7 @@
    "gmpImplied": null,
    "listing": 229.0,
    "close1": 217.55,
-   "ltp": 213.2,
+   "ltp": 214.7,
    "bseCode": "544707"
   },
   {
@@ -25456,7 +25454,7 @@
    "gmpImplied": null,
    "listing": 120.0,
    "close1": 114.0,
-   "ltp": 106.0,
+   "ltp": 101.25,
    "bseCode": null
   },
   {
@@ -25469,7 +25467,7 @@
    "gmpImplied": null,
    "listing": 876.0,
    "close1": 847.4,
-   "ltp": 849.8,
+   "ltp": 835.55,
    "bseCode": "544700"
   },
   {
@@ -25482,7 +25480,7 @@
    "gmpImplied": null,
    "listing": 129.0,
    "close1": 128.91,
-   "ltp": 113.53,
+   "ltp": 111.37,
    "bseCode": "544699"
   },
   {
@@ -25508,7 +25506,7 @@
    "gmpImplied": null,
    "listing": 111.0,
    "close1": 105.5,
-   "ltp": 46.25,
+   "ltp": 45.95,
    "bseCode": null
   },
   {
@@ -25521,7 +25519,7 @@
    "gmpImplied": null,
    "listing": 96.0,
    "close1": 100.8,
-   "ltp": 488.0,
+   "ltp": 493.95,
    "bseCode": null
   },
   {
@@ -25534,7 +25532,7 @@
    "gmpImplied": null,
    "listing": 178.5,
    "close1": 192.15,
-   "ltp": 140.0,
+   "ltp": 140.8,
    "bseCode": null
   },
   {
@@ -25547,7 +25545,7 @@
    "gmpImplied": null,
    "listing": 163.0,
    "close1": 171.15,
-   "ltp": 40.8,
+   "ltp": 38.8,
    "bseCode": null
   },
   {
@@ -25560,7 +25558,7 @@
    "gmpImplied": null,
    "listing": 191.0,
    "close1": 191.2,
-   "ltp": 373.35,
+   "ltp": 361.25,
    "bseCode": "544694"
   },
   {
@@ -25573,7 +25571,7 @@
    "gmpImplied": null,
    "listing": 144.0,
    "close1": 150.3,
-   "ltp": 213.0,
+   "ltp": 206.0,
    "bseCode": "544695"
   },
   {
@@ -25586,7 +25584,7 @@
    "gmpImplied": null,
    "listing": 58.4,
    "close1": 55.48,
-   "ltp": 25.0,
+   "ltp": 23.54,
    "bseCode": "544693"
   },
   {
@@ -25599,7 +25597,7 @@
    "gmpImplied": null,
    "listing": 64.0,
    "close1": 63.16,
-   "ltp": 48.01,
+   "ltp": 45.61,
    "bseCode": "544688"
   },
   {
@@ -25612,7 +25610,7 @@
    "gmpImplied": null,
    "listing": 65.0,
    "close1": 68.25,
-   "ltp": 104.0,
+   "ltp": 104.15,
    "bseCode": "544687"
   },
   {
@@ -25625,7 +25623,7 @@
    "gmpImplied": null,
    "listing": 144.0,
    "close1": 151.0,
-   "ltp": 229.5,
+   "ltp": 226.0,
    "bseCode": "544686"
   },
   {
@@ -25638,7 +25636,7 @@
    "gmpImplied": null,
    "listing": 172.1,
    "close1": 180.7,
-   "ltp": 220.05,
+   "ltp": 209.1,
    "bseCode": null
   },
   {
@@ -25651,7 +25649,7 @@
    "gmpImplied": null,
    "listing": 83.2,
    "close1": 79.05,
-   "ltp": 175.35,
+   "ltp": 177.85,
    "bseCode": "544684"
   },
   {
@@ -25664,7 +25662,7 @@
    "gmpImplied": null,
    "listing": 112.6,
    "close1": 109.98,
-   "ltp": 326.1,
+   "ltp": 316.45,
    "bseCode": "544685"
   },
   {
@@ -25703,7 +25701,7 @@
    "gmpImplied": null,
    "listing": 318.0,
    "close1": 348.25,
-   "ltp": 546.95,
+   "ltp": 578.3,
    "bseCode": "544679"
   },
   {
@@ -25716,7 +25714,7 @@
    "gmpImplied": null,
    "listing": 495.0,
    "close1": 470.25,
-   "ltp": 292.8,
+   "ltp": 278.2,
    "bseCode": "544680"
   },
   {
@@ -25729,7 +25727,7 @@
    "gmpImplied": null,
    "listing": 149.0,
    "close1": 154.8,
-   "ltp": 321.25,
+   "ltp": 315.1,
    "bseCode": "544681"
   },
   {
@@ -25742,7 +25740,7 @@
    "gmpImplied": null,
    "listing": 96.0,
    "close1": 91.2,
-   "ltp": 178.95,
+   "ltp": 179.2,
    "bseCode": "544682"
   },
   {
@@ -25755,7 +25753,7 @@
    "gmpImplied": null,
    "listing": 77.5,
    "close1": 80.3,
-   "ltp": 132.45,
+   "ltp": 126.05,
    "bseCode": null
   },
   {
@@ -25781,7 +25779,7 @@
    "gmpImplied": null,
    "listing": 45.0,
    "close1": 40.66,
-   "ltp": 28.24,
+   "ltp": 29.43,
    "bseCode": "544678"
   },
   {
@@ -25794,7 +25792,7 @@
    "gmpImplied": null,
    "listing": 34.45,
    "close1": 32.75,
-   "ltp": 14.5,
+   "ltp": 14.4,
    "bseCode": null
   },
   {
@@ -25807,7 +25805,7 @@
    "gmpImplied": null,
    "listing": 139.2,
    "close1": 132.25,
-   "ltp": 44.28,
+   "ltp": 45.5,
    "bseCode": "544676"
   },
   {
@@ -25820,7 +25818,7 @@
    "gmpImplied": null,
    "listing": 89.0,
    "close1": 93.41,
-   "ltp": 107.0,
+   "ltp": 103.0,
    "bseCode": "544675"
   },
   {
@@ -25833,7 +25831,7 @@
    "gmpImplied": null,
    "listing": 99.5,
    "close1": 94.99,
-   "ltp": 50.5,
+   "ltp": 52.0,
    "bseCode": "544673"
   },
   {
@@ -25846,7 +25844,7 @@
    "gmpImplied": null,
    "listing": 330.6,
    "close1": 327.8,
-   "ltp": 228.6,
+   "ltp": 236.5,
    "bseCode": null
   },
   {
@@ -40191,9 +40189,34 @@
  ],
  "news": [
   {
+   "title": "Sebi examining mutual fund managers' investments in Sagar Defence IPO",
+   "url": "https://www.business-standard.com/markets/news/sebi-examining-mutual-fund-managers-investments-in-sagar-defence-ipo-126122201254_1.html",
+   "date": "2026-12-22T23:06:35+05:30"
+  },
+  {
+   "title": "Oswal Cables to launch ₹435-crore IPO on Dec 28, price band at ₹100-106",
+   "url": "https://www.business-standard.com/markets/ipo/oswal-cables-to-launch-435-crore-ipo-on-december-28-sets-price-band-126122200177_1.html",
+   "date": "2026-12-22T20:33:41+05:30"
+  },
+  {
+   "title": "Sebi to probe SpiceJet auditors resignation, Chairman Tuhin Kanta Pandey says",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-probe-spicejet-auditors-resignation-chairman-tuhin-kanta-pandey-says/articleshow/136955039.cms",
+   "date": "2026-12-22T20:05:20+05:30"
+  },
+  {
+   "title": "Sebi eases FPI disclosure norms, shifts onus to company promoters",
+   "url": "https://www.business-standard.com/markets/news/sebi-scraps-additional-fpi-disclosures-shifts-compliance-onus-to-promoters-126122201260_1.html",
+   "date": "2026-12-22T20:02:29+05:30"
+  },
+  {
+   "title": "Sebi approves scrapping additional FPI disclosures, reforms for SME listing",
+   "url": "https://www.business-standard.com/markets/news/sebi-cuts-minimum-sme-ipo-application-size-to-1-lakh-from-2-lakh-126122201034_1.html",
+   "date": "2026-12-22T18:06:31+05:30"
+  },
+  {
    "title": "Acko files papers for ₹2,700-3,000 cr IPO; Amazon, Lightspeed to exit part",
    "url": "https://www.business-standard.com/companies/news/acko-files-papers-for-2-700-3-000-cr-ipo-amazon-lightspeed-to-exit-part-126122200578_1.html",
-   "date": "2026-12-22T14:29:40+05:30"
+   "date": "2026-12-22T14:29:24+05:30"
   },
   {
    "title": "Acko is bringing its IPO to D-Street: 5 key things to know",
@@ -40208,7 +40231,7 @@
   {
    "title": "Bandhan Financial Services eyes IPO in 2027 after shelving stake sale plans",
    "url": "https://www.business-standard.com/companies/news/bandhan-financial-services-eyes-ipo-in-2027-after-shelving-stake-sale-plans-126122200088_1.html",
-   "date": "2026-12-22T10:34:48+05:30"
+   "date": "2026-12-22T10:34:08+05:30"
   },
   {
    "title": "Sagar Defence Engineering IPO: Why are brokerages mixed on ₹3,409-cr offer?",
@@ -40289,31 +40312,6 @@
    "title": "Svatantra Microfin IPO subscribed 2.31 times as QIBs lead investor demand",
    "url": "https://www.business-standard.com/markets/ipo/svatantra-microfin-ipo-subscribed-2-31-times-as-qibs-lead-investor-demand-126121801321_1.html",
    "date": "2026-12-18T21:17:18+05:30"
-  },
-  {
-   "title": "Celebrity endorsements in financial ads to require prior approval under Sebi's common code",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/celebrity-endorsements-in-financial-ads-to-require-prior-approval-under-sebis-common-code/articleshow/136855407.cms",
-   "date": "2026-12-18T19:56:55+05:30"
-  },
-  {
-   "title": "Fee squeeze leaves bankers with little to cheer amid India's IPO boom",
-   "url": "https://www.business-standard.com/finance/news/fee-squeeze-leaves-bankers-with-little-to-cheer-amid-india-s-ipo-boom-126121800308_1.html",
-   "date": "2026-12-18T11:44:17+05:30"
-  },
-  {
-   "title": "Multibagger IPOs: 11 stocks deliver up to 200% gains in 2026; do you own any?",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibagger-ipos-11-stocks-deliver-up-to-200-gains-in-2026-do-you-own-any/slideshow/136841388.cms",
-   "date": "2026-12-18T11:28:16+05:30"
-  },
-  {
-   "title": "Stellar listing! Atomberg Technologies shares debut at 31% premium",
-   "url": "https://www.business-standard.com/markets/news/stellar-listing-atomberg-technologies-shares-debut-at-31-premium-126121800174_1.html",
-   "date": "2026-12-18T10:09:18+05:30"
-  },
-  {
-   "title": "OYO shares off to a steady start, list at nearly 4% premium over IPO price",
-   "url": "https://www.business-standard.com/markets/news/oyo-shares-off-to-a-steady-start-list-at-nearly-4-premium-over-ipo-price-126121800168_1.html",
-   "date": "2026-12-18T10:02:51+05:30"
   }
  ],
  "priceHistory": {
@@ -40553,6 +40551,10 @@
    [
     "2026-12-21",
     29.6
+   ],
+   [
+    "2026-12-22",
+    31.05
    ]
   ],
   "Aegeus Technologies": [
@@ -41009,6 +41011,10 @@
    [
     "2026-12-21",
     36.88
+   ],
+   [
+    "2026-12-22",
+    35.74
    ]
   ],
   "Amtech Esters": [
@@ -41247,6 +41253,10 @@
    [
     "2026-12-21",
     63.95
+   ],
+   [
+    "2026-12-22",
+    62.0
    ]
   ],
   "Apana Logistics": [
@@ -41477,6 +41487,10 @@
    [
     "2026-12-18",
     22.05
+   ],
+   [
+    "2026-12-22",
+    21.0
    ]
   ],
   "Ardee Industries": [
@@ -41715,6 +41729,10 @@
    [
     "2026-12-21",
     36.2
+   ],
+   [
+    "2026-12-22",
+    35.55
    ]
   ],
   "Ashutosh Fibre": [
@@ -41953,6 +41971,10 @@
    [
     "2026-12-21",
     111.35
+   ],
+   [
+    "2026-12-22",
+    108.5
    ]
   ],
   "Asset Reconstruction Company (India)": [
@@ -42257,6 +42279,10 @@
    [
     "2026-12-21",
     878.15
+   ],
+   [
+    "2026-12-22",
+    855.35
    ]
   ],
   "Behari Lal Engineering": [
@@ -42495,6 +42521,10 @@
    [
     "2026-12-21",
     373.2
+   ],
+   [
+    "2026-12-22",
+    368.7
    ]
   ],
   "Caliber Mining": [
@@ -42733,6 +42763,10 @@
    [
     "2026-12-21",
     553.0
+   ],
+   [
+    "2026-12-22",
+    545.9
    ]
   ],
   "Cube Highways Trust InvIT": [
@@ -42971,6 +43005,10 @@
    [
     "2026-12-21",
     153.6
+   ],
+   [
+    "2026-12-22",
+    153.18
    ]
   ],
   "Deepa Jewellers": [
@@ -43209,6 +43247,10 @@
    [
     "2026-12-21",
     170.88
+   ],
+   [
+    "2026-12-22",
+    165.33
    ]
   ],
   "Dhoot Transmission": [
@@ -43447,6 +43489,10 @@
    [
     "2026-12-21",
     1919.2
+   ],
+   [
+    "2026-12-22",
+    1875.6
    ]
   ],
   "ESDS Software": [
@@ -43695,6 +43741,10 @@
    [
     "2026-12-21",
     120.64
+   ],
+   [
+    "2026-12-22",
+    118.52
    ]
   ],
   "Glass Wall Systems": [
@@ -43933,6 +43983,10 @@
    [
     "2026-12-21",
     235.85
+   ],
+   [
+    "2026-12-22",
+    238.2
    ]
   ],
   "H.R. Hygiene Products": [
@@ -44131,6 +44185,10 @@
    [
     "2026-12-21",
     60.3
+   ],
+   [
+    "2026-12-22",
+    58.9
    ]
   ],
   "Horizon Industrial Parks": [
@@ -44369,6 +44427,10 @@
    [
     "2026-12-21",
     43.66
+   ],
+   [
+    "2026-12-22",
+    42.94
    ]
   ],
   "Hy-Tech Engineers": [
@@ -44607,6 +44669,10 @@
    [
     "2026-12-21",
     76.51
+   ],
+   [
+    "2026-12-22",
+    78.42
    ]
   ],
   "Indo-MIM": [
@@ -44845,6 +44911,10 @@
    [
     "2026-12-21",
     1569.1
+   ],
+   [
+    "2026-12-22",
+    1519.4
    ]
   ],
   "Infrax Renewable": [
@@ -45083,6 +45153,10 @@
    [
     "2026-12-21",
     155.05
+   ],
+   [
+    "2026-12-22",
+    152.1
    ]
   ],
   "Juniper Green Energy": [
@@ -45321,6 +45395,10 @@
    [
     "2026-12-21",
     253.12
+   ],
+   [
+    "2026-12-22",
+    255.37
    ]
   ],
   "Kanohar Electricals": [
@@ -45559,6 +45637,10 @@
    [
     "2026-12-21",
     898.9
+   ],
+   [
+    "2026-12-22",
+    907.2
    ]
   ],
   "Karamtara Engineering": [
@@ -45797,6 +45879,10 @@
    [
     "2026-12-21",
     361.6
+   ],
+   [
+    "2026-12-22",
+    355.85
    ]
   ],
   "Kwick Forensic Solutions": [
@@ -46035,6 +46121,10 @@
    [
     "2026-12-21",
     101.5
+   ],
+   [
+    "2026-12-22",
+    99.45
    ]
   ],
   "LAPL Automotive": [
@@ -46265,6 +46355,10 @@
    [
     "2026-12-21",
     105.3
+   ],
+   [
+    "2026-12-22",
+    101.0
    ]
   ],
   "LCC Projects": [
@@ -46503,6 +46597,10 @@
    [
     "2026-12-21",
     118.65
+   ],
+   [
+    "2026-12-22",
+    119.13
    ]
   ],
   "LEAP India": [
@@ -46741,6 +46839,10 @@
    [
     "2026-12-21",
     153.71
+   ],
+   [
+    "2026-12-22",
+    152.98
    ]
   ],
   "Lalithaa Jewellery Mart": [
@@ -46979,6 +47081,10 @@
    [
     "2026-12-21",
     270.05
+   ],
+   [
+    "2026-12-22",
+    282.25
    ]
   ],
   "Lohia Corp": [
@@ -47217,6 +47323,10 @@
    [
     "2026-12-21",
     490.0
+   ],
+   [
+    "2026-12-22",
+    484.05
    ]
   ],
   "Lumino Industries": [
@@ -47455,6 +47565,10 @@
    [
     "2026-12-21",
     85.54
+   ],
+   [
+    "2026-12-22",
+    84.34
    ]
   ],
   "MV Electrosystems": [
@@ -47693,6 +47807,10 @@
    [
     "2026-12-21",
     682.55
+   ],
+   [
+    "2026-12-22",
+    685.5
    ]
   ],
   "Manipal Payment & Identity Solutions": [
@@ -47997,6 +48115,10 @@
    [
     "2026-12-21",
     178.15
+   ],
+   [
+    "2026-12-22",
+    171.8
    ]
   ],
   "Millworks Technologies": [
@@ -48235,6 +48357,10 @@
    [
     "2026-12-21",
     805.7
+   ],
+   [
+    "2026-12-22",
+    806.3
    ]
   ],
   "Molbio Diagnostics": [
@@ -48473,6 +48599,10 @@
    [
     "2026-12-21",
     1406.4
+   ],
+   [
+    "2026-12-22",
+    1450.4
    ]
   ],
   "Optimystix Entertainment": [
@@ -48711,6 +48841,10 @@
    [
     "2026-12-21",
     162.6
+   ],
+   [
+    "2026-12-22",
+    160.8
    ]
   ],
   "Phychem Technologies": [
@@ -48877,6 +49011,10 @@
    [
     "2026-12-21",
     31.87
+   ],
+   [
+    "2026-12-22",
+    31.9
    ]
   ],
   "Pranav Constructions": [
@@ -49115,6 +49253,10 @@
    [
     "2026-12-21",
     81.2
+   ],
+   [
+    "2026-12-22",
+    80.69
    ]
   ],
   "Prasol Chemicals": [
@@ -49353,6 +49495,10 @@
    [
     "2026-12-21",
     695.4
+   ],
+   [
+    "2026-12-22",
+    715.6
    ]
   ],
   "Priority Jewels": [
@@ -49591,6 +49737,10 @@
    [
     "2026-12-21",
     228.8
+   ],
+   [
+    "2026-12-22",
+    220.15
    ]
   ],
   "Purple Style Labs": [
@@ -49829,6 +49979,10 @@
    [
     "2026-12-21",
     531.05
+   ],
+   [
+    "2026-12-22",
+    491.75
    ]
   ],
   "Qualiance International": [
@@ -50067,6 +50221,10 @@
    [
     "2026-12-21",
     121.45
+   ],
+   [
+    "2026-12-22",
+    117.75
    ]
   ],
   "Rays of Belief": [
@@ -50305,6 +50463,10 @@
    [
     "2026-12-21",
     294.45
+   ],
+   [
+    "2026-12-22",
+    254.85
    ]
   ],
   "Rentomojo": [
@@ -50543,6 +50705,10 @@
    [
     "2026-12-21",
     604.2
+   ],
+   [
+    "2026-12-22",
+    595.3
    ]
   ],
   "SBI Funds Management": [
@@ -50781,6 +50947,10 @@
    [
     "2026-12-21",
     532.15
+   ],
+   [
+    "2026-12-22",
+    519.9
    ]
   ],
   "Shankesh Jewellers": [
@@ -51019,6 +51189,10 @@
    [
     "2026-12-21",
     66.49
+   ],
+   [
+    "2026-12-22",
+    68.33
    ]
   ],
   "Shanti Inorganics": [
@@ -51257,6 +51431,10 @@
    [
     "2026-12-21",
     166.0
+   ],
+   [
+    "2026-12-22",
+    161.95
    ]
   ],
   "Shiprocket": [
@@ -51495,6 +51673,10 @@
    [
     "2026-12-21",
     116.66
+   ],
+   [
+    "2026-12-22",
+    116.52
    ]
   ],
   "Sotefin Bharat": [
@@ -51733,6 +51915,10 @@
    [
     "2026-12-21",
     209.6
+   ],
+   [
+    "2026-12-22",
+    199.1
    ]
   ],
   "Steamhouse India": [
@@ -52037,6 +52223,10 @@
    [
     "2026-12-21",
     579.4
+   ],
+   [
+    "2026-12-22",
+    463.55
    ]
   ],
   "Symbiotec Pharmalab": [
@@ -52275,6 +52465,10 @@
    [
     "2026-12-21",
     1695.8
+   ],
+   [
+    "2026-12-22",
+    1701.9
    ]
   ],
   "Technocraft Ventures": [
@@ -52513,6 +52707,10 @@
    [
     "2026-12-21",
     579.2
+   ],
+   [
+    "2026-12-22",
+    519.25
    ]
   ],
   "Tempsens Instruments (India)": [
@@ -52751,6 +52949,10 @@
    [
     "2026-12-21",
     587.2
+   ],
+   [
+    "2026-12-22",
+    597.45
    ]
   ],
   "Vinod Texworld": [
@@ -52981,6 +53183,10 @@
    [
     "2026-12-18",
     22.6
+   ],
+   [
+    "2026-12-22",
+    22.0
    ]
   ],
   "Xtranet Technologies": [
@@ -53219,6 +53425,10 @@
    [
     "2026-12-21",
     212.15
+   ],
+   [
+    "2026-12-22",
+    208.45
    ]
   ],
   "Veegaland Developers": [
@@ -53457,6 +53667,10 @@
    [
     "2026-12-21",
     142.19
+   ],
+   [
+    "2026-12-22",
+    142.06
    ]
   ],
   "Manika Plastech": [
@@ -53695,6 +53909,10 @@
    [
     "2026-12-21",
     43.87
+   ],
+   [
+    "2026-12-22",
+    43.42
    ]
   ],
   "Asset Reconstruction": [
@@ -53933,6 +54151,10 @@
    [
     "2026-12-21",
     117.45
+   ],
+   [
+    "2026-12-22",
+    115.44
    ]
   ],
   "Om Power Transmission": [
@@ -54171,6 +54393,10 @@
    [
     "2026-12-21",
     140.97
+   ],
+   [
+    "2026-12-22",
+    138.02
    ]
   ],
   "ESDS Software Solution": [
@@ -54409,6 +54635,10 @@
    [
     "2026-12-21",
     1044.7
+   ],
+   [
+    "2026-12-22",
+    1024.4
    ]
   ],
   "Vinit Mobile": [
@@ -54627,6 +54857,10 @@
    [
     "2026-12-21",
     57.75
+   ],
+   [
+    "2026-12-22",
+    54.9
    ]
   ],
   "OnEMI Technology": [
@@ -54865,6 +55099,10 @@
    [
     "2026-12-21",
     314.25
+   ],
+   [
+    "2026-12-22",
+    309.1
    ]
   ],
   "Anawil Wire & Engineering": [
@@ -55103,6 +55341,10 @@
    [
     "2026-12-21",
     378.3
+   ],
+   [
+    "2026-12-22",
+    375.3
    ]
   ],
   "Aye Finance": [
@@ -55341,6 +55583,10 @@
    [
     "2026-12-21",
     113.53
+   ],
+   [
+    "2026-12-22",
+    111.37
    ]
   ],
   "Knack Packaging": [
@@ -55579,6 +55825,10 @@
    [
     "2026-12-21",
     191.77
+   ],
+   [
+    "2026-12-22",
+    182.29
    ]
   ],
   "Shreedhar Spinners": [
@@ -55793,6 +56043,10 @@
    [
     "2026-12-21",
     196.0
+   ],
+   [
+    "2026-12-22",
+    198.0
    ]
   ],
   "IC Electricals": [
@@ -56031,6 +56285,10 @@
    [
     "2026-12-21",
     118.25
+   ],
+   [
+    "2026-12-22",
+    112.8
    ]
   ],
   "Turtlemint Fintech Solutions": [
@@ -56269,6 +56527,10 @@
    [
     "2026-12-21",
     55.99
+   ],
+   [
+    "2026-12-22",
+    54.82
    ]
   ],
   "Happy Steels": [
@@ -56495,6 +56757,10 @@
    [
     "2026-12-21",
     56.2
+   ],
+   [
+    "2026-12-22",
+    56.0
    ]
   ],
   "Sai Parenteral's": [
@@ -56733,6 +56999,10 @@
    [
     "2026-12-21",
     458.95
+   ],
+   [
+    "2026-12-22",
+    451.8
    ]
   ],
   "Clean Max Enviro Energy Solutions": [
@@ -56971,6 +57241,10 @@
    [
     "2026-12-21",
     1312.1
+   ],
+   [
+    "2026-12-22",
+    1339.8
    ]
   ],
   "Utkal Speciality": [
@@ -57185,6 +57459,10 @@
    [
     "2026-12-21",
     42.35
+   ],
+   [
+    "2026-12-22",
+    44.15
    ]
   ],
   "Laser Power & Infra": [
@@ -57423,6 +57701,10 @@
    [
     "2026-12-21",
     203.92
+   ],
+   [
+    "2026-12-22",
+    200.22
    ]
   ],
   "Advit Jewels": [
@@ -57661,6 +57943,10 @@
    [
     "2026-12-21",
     294.65
+   ],
+   [
+    "2026-12-22",
+    280.6
    ]
   ],
   "Fascinate Textiles": [
@@ -57899,6 +58185,10 @@
    [
     "2026-12-21",
     145.8
+   ],
+   [
+    "2026-12-22",
+    147.0
    ]
   ],
   "Clay Craft": [
@@ -58137,6 +58427,10 @@
    [
     "2026-12-21",
     149.05
+   ],
+   [
+    "2026-12-22",
+    149.85
    ]
   ],
   "Omnitech Engineering": [
@@ -58375,6 +58669,10 @@
    [
     "2026-12-21",
     632.65
+   ],
+   [
+    "2026-12-22",
+    664.25
    ]
   ],
   "PNGS Reva Diamond Jewellery": [
@@ -58613,6 +58911,10 @@
    [
     "2026-12-21",
     509.95
+   ],
+   [
+    "2026-12-22",
+    511.15
    ]
   ],
   "Amba Auto Sales & Services": [
@@ -58843,6 +59145,10 @@
    [
     "2026-12-21",
     97.9
+   ],
+   [
+    "2026-12-22",
+    98.95
    ]
   ],
   "Mobilise App": [
@@ -59405,6 +59711,10 @@
    [
     "2026-12-21",
     36.2
+   ],
+   [
+    "2026-12-22",
+    36.04
    ]
   ],
   "Avana Electrosystems": [
@@ -59639,6 +59949,10 @@
    [
     "2026-12-21",
     132.45
+   ],
+   [
+    "2026-12-22",
+    126.05
    ]
   ],
   "E to E Transportation Infrastructure": [
@@ -59877,6 +60191,10 @@
    [
     "2026-12-21",
     228.6
+   ],
+   [
+    "2026-12-22",
+    236.5
    ]
   ],
   "Pramodini Medicare": [
@@ -60111,6 +60429,10 @@
    [
     "2026-12-21",
     90.25
+   ],
+   [
+    "2026-12-22",
+    91.7
    ]
   ],
   "Grover Jewells": [
@@ -60317,6 +60639,10 @@
    [
     "2026-12-21",
     488.0
+   ],
+   [
+    "2026-12-22",
+    493.95
    ]
   ],
   "Skyways Air": [
@@ -60555,6 +60881,10 @@
    [
     "2026-12-21",
     120.43
+   ],
+   [
+    "2026-12-22",
+    114.52
    ]
   ],
   "Manilam Industries": [
@@ -60939,6 +61269,10 @@
    [
     "2026-12-21",
     18.9
+   ],
+   [
+    "2026-12-22",
+    19.25
    ]
   ],
   "Waterways Leisure Tourism": [
@@ -61177,6 +61511,10 @@
    [
     "2026-12-21",
     86.98
+   ],
+   [
+    "2026-12-22",
+    83.65
    ]
   ],
   "Fractal Analytics": [
@@ -61415,6 +61753,10 @@
    [
     "2026-12-21",
     849.8
+   ],
+   [
+    "2026-12-22",
+    835.55
    ]
   ],
   "Victory Electric Vehicles": [
@@ -61621,6 +61963,10 @@
    [
     "2026-12-21",
     14.5
+   ],
+   [
+    "2026-12-22",
+    14.4
    ]
   ],
   "Shree Ram Twistex": [
@@ -61859,6 +62205,10 @@
    [
     "2026-12-21",
     38.78
+   ],
+   [
+    "2026-12-22",
+    38.7
    ]
   ],
   "Vivid Electromech": [
@@ -62097,6 +62447,10 @@
    [
     "2026-12-21",
     867.9
+   ],
+   [
+    "2026-12-22",
+    817.0
    ]
   ],
   "Simca Advertising": [
@@ -62314,6 +62668,10 @@
    ],
    [
     "2026-12-18",
+    490.0
+   ],
+   [
+    "2026-12-22",
     490.0
    ]
   ],
@@ -62553,6 +62911,10 @@
    [
     "2026-12-21",
     295.85
+   ],
+   [
+    "2026-12-22",
+    288.45
    ]
   ],
   "Kusumgar": [
@@ -62791,6 +63153,10 @@
    [
     "2026-12-21",
     531.95
+   ],
+   [
+    "2026-12-22",
+    535.9
    ]
   ],
   "Hexagon Nutrition": [
@@ -63029,6 +63395,10 @@
    [
     "2026-12-21",
     56.78
+   ],
+   [
+    "2026-12-22",
+    56.18
    ]
   ],
   "Biopol Chemicals": [
@@ -63255,6 +63625,10 @@
    [
     "2026-12-21",
     46.25
+   ],
+   [
+    "2026-12-22",
+    45.95
    ]
   ],
   "Acetech E-Commerce": [
@@ -63381,6 +63755,10 @@
    [
     "2026-12-21",
     132.0
+   ],
+   [
+    "2026-12-22",
+    115.9
    ]
   ],
   "Bio Medica Laboratories": [
@@ -63575,6 +63953,10 @@
    [
     "2026-12-21",
     145.0
+   ],
+   [
+    "2026-12-22",
+    153.0
    ]
   ],
   "GSP Crop Science": [
@@ -63813,6 +64195,10 @@
    [
     "2026-12-21",
     527.45
+   ],
+   [
+    "2026-12-22",
+    534.85
    ]
   ],
   "SEDEMAC Mechatronics": [
@@ -64051,6 +64437,10 @@
    [
     "2026-12-21",
     3709.5
+   ],
+   [
+    "2026-12-22",
+    3790.0
    ]
   ],
   "Avience Biomedicals": [
@@ -64289,6 +64679,10 @@
    [
     "2026-12-21",
     243.0
+   ],
+   [
+    "2026-12-22",
+    240.0
    ]
   ],
   "Teamtech Formwork Solutions": [
@@ -64527,6 +64921,10 @@
    [
     "2026-12-21",
     187.7
+   ],
+   [
+    "2026-12-22",
+    181.1
    ]
   ],
   "Teja Engineering Industries": [
@@ -64733,6 +65131,10 @@
    [
     "2026-12-21",
     208.0
+   ],
+   [
+    "2026-12-22",
+    208.95
    ]
   ],
   "CKK Retail Mart": [
@@ -64935,6 +65337,10 @@
    [
     "2026-12-21",
     40.8
+   ],
+   [
+    "2026-12-22",
+    38.8
    ]
   ],
   "Central Mine Planning": [
@@ -65173,6 +65579,10 @@
    [
     "2026-12-21",
     215.84
+   ],
+   [
+    "2026-12-22",
+    216.94
    ]
   ],
   "Shadowfax Technologies": [
@@ -65411,6 +65821,10 @@
    [
     "2026-12-21",
     326.1
+   ],
+   [
+    "2026-12-22",
+    316.45
    ]
   ],
   "CMR Green Technologies": [
@@ -65649,6 +66063,10 @@
    [
     "2026-12-21",
     190.57
+   ],
+   [
+    "2026-12-22",
+    190.02
    ]
   ],
   "Amagi Media Labs": [
@@ -65887,6 +66305,10 @@
    [
     "2026-12-21",
     546.95
+   ],
+   [
+    "2026-12-22",
+    578.3
    ]
   ],
   "Amir Chand Jagdish Kumar": [
@@ -66125,6 +66547,10 @@
    [
     "2026-12-21",
     283.53
+   ],
+   [
+    "2026-12-22",
+    264.81
    ]
   ],
   "Value 360 Communications": [
@@ -66359,6 +66785,10 @@
    [
     "2026-12-21",
     98.1
+   ],
+   [
+    "2026-12-22",
+    99.0
    ]
   ],
   "Striders Impex": [
@@ -66493,6 +66923,10 @@
    [
     "2026-12-21",
     54.05
+   ],
+   [
+    "2026-12-22",
+    55.0
    ]
   ],
   "Steamhouse": [
@@ -66731,6 +67165,10 @@
    [
     "2026-12-21",
     148.35
+   ],
+   [
+    "2026-12-22",
+    145.35
    ]
   ],
   "Srinibas Pradhan Constructions": [
@@ -66929,6 +67367,10 @@
    [
     "2026-12-21",
     246.0
+   ],
+   [
+    "2026-12-22",
+    252.0
    ]
   ],
   "Brandman Retail": [
@@ -67147,6 +67589,10 @@
    [
     "2026-12-21",
     140.0
+   ],
+   [
+    "2026-12-22",
+    140.8
    ]
   ],
   "Gaudium IVF": [
@@ -67385,6 +67831,10 @@
    [
     "2026-12-21",
     87.02
+   ],
+   [
+    "2026-12-22",
+    88.16
    ]
   ],
   "RFBL Flexi Pack": [
@@ -67571,6 +68021,10 @@
    [
     "2026-12-21",
     149.5
+   ],
+   [
+    "2026-12-22",
+    146.5
    ]
   ],
   "Rajputana Stainless": [
@@ -67809,6 +68263,10 @@
    [
     "2026-12-21",
     163.73
+   ],
+   [
+    "2026-12-22",
+    160.19
    ]
   ],
   "Credent Connect": [
@@ -68047,6 +68505,10 @@
    [
     "2026-12-21",
     425.1
+   ],
+   [
+    "2026-12-22",
+    418.75
    ]
   ],
   "Genxai Analytics": [
@@ -68285,6 +68747,10 @@
    [
     "2026-12-21",
     76.0
+   ],
+   [
+    "2026-12-22",
+    72.65
    ]
   ],
   "Adisoft Technologies": [
@@ -68523,6 +68989,10 @@
    [
     "2026-12-21",
     246.4
+   ],
+   [
+    "2026-12-22",
+    236.35
    ]
   ],
   "Apsis Aerocom": [
@@ -68761,6 +69231,10 @@
    [
     "2026-12-21",
     618.6
+   ],
+   [
+    "2026-12-22",
+    606.25
    ]
   ],
   "Yaap Digital": [
@@ -68998,6 +69472,10 @@
    ],
    [
     "2026-12-21",
+    73.95
+   ],
+   [
+    "2026-12-22",
     73.95
    ]
   ],
@@ -69237,6 +69715,10 @@
    [
     "2026-12-21",
     76.32
+   ],
+   [
+    "2026-12-22",
+    75.33
    ]
   ],
   "Marushika Technology": [
@@ -69423,6 +69905,10 @@
    [
     "2026-12-18",
     106.0
+   ],
+   [
+    "2026-12-22",
+    101.25
    ]
   ],
   "KRM Ayurveda": [
@@ -69661,6 +70147,10 @@
    [
     "2026-12-21",
     220.05
+   ],
+   [
+    "2026-12-22",
+    209.1
    ]
   ],
   "Milky Mist Dairy Food": [
@@ -69899,6 +70389,10 @@
    [
     "2026-12-21",
     307.45
+   ],
+   [
+    "2026-12-22",
+    305.25
    ]
   ],
   "Manipal Health Enterprises": [
@@ -70137,6 +70631,10 @@
    [
     "2026-12-21",
     778.15
+   ],
+   [
+    "2026-12-22",
+    777.25
    ]
   ],
   "Powerica": [
@@ -70375,6 +70873,10 @@
    [
     "2026-12-21",
     454.95
+   ],
+   [
+    "2026-12-22",
+    457.45
    ]
   ],
   "Propshop Events & Exhibitions": [
@@ -70525,6 +71027,10 @@
    [
     "2026-12-21",
     65.0
+   ],
+   [
+    "2026-12-22",
+    67.0
    ]
   ],
   "NFP Sampoorna Foods": [
@@ -70743,6 +71249,10 @@
    [
     "2026-12-21",
     19.0
+   ],
+   [
+    "2026-12-22",
+    19.2
    ]
   ],
   "Innovision": [
@@ -70981,6 +71491,10 @@
    [
     "2026-12-21",
     213.35
+   ],
+   [
+    "2026-12-22",
+    205.1
    ]
   ],
   "Q-Line Biotec": [
@@ -71219,6 +71733,10 @@
    [
     "2026-12-21",
     338.45
+   ],
+   [
+    "2026-12-22",
+    336.7
    ]
   ],
   "Aastha Spintex": [
@@ -71457,6 +71975,10 @@
    [
     "2026-12-21",
     20.43
+   ],
+   [
+    "2026-12-22",
+    20.6
    ]
   ],
   "Madhur Knit": [
@@ -71695,6 +72217,10 @@
    [
     "2026-12-21",
     79.85
+   ],
+   [
+    "2026-12-22",
+    79.15
    ]
   ],
   "Sumax Engineering": [
@@ -71933,6 +72459,10 @@
    [
     "2026-12-21",
     103.2
+   ],
+   [
+    "2026-12-22",
+    100.5
    ]
   ],
   "Bharat Coking Coal": [
@@ -72171,6 +72701,10 @@
    [
     "2026-12-21",
     28.24
+   ],
+   [
+    "2026-12-22",
+    29.43
    ]
   ],
   "Propshare Celestia": [
@@ -72313,6 +72847,10 @@
    [
     "2026-12-18",
     999999.0
+   ],
+   [
+    "2026-12-22",
+    1000000.0
    ]
   ],
   "G.V. Electricals": [
@@ -72546,6 +73084,10 @@
    ],
    [
     "2026-12-21",
+    82.0
+   ],
+   [
+    "2026-12-22",
     82.0
    ]
   ],
@@ -72987,6 +73529,10 @@
    [
     "2026-12-21",
     77.25
+   ],
+   [
+    "2026-12-22",
+    75.78
    ]
   ],
   "Mehul Telecom": [
@@ -73185,6 +73731,10 @@
    [
     "2026-12-21",
     114.0
+   ],
+   [
+    "2026-12-22",
+    113.0
    ]
   ],
   "Highness Microelectronics": [
@@ -73395,6 +73945,10 @@
    [
     "2026-12-21",
     344.0
+   ],
+   [
+    "2026-12-22",
+    335.05
    ]
   ],
   "Digilogic Systems": [
@@ -73633,6 +74187,10 @@
    [
     "2026-12-21",
     175.35
+   ],
+   [
+    "2026-12-22",
+    177.85
    ]
   ],
   "Poojaa Precision Engg.": [
@@ -73871,6 +74429,10 @@
    [
     "2026-12-21",
     1220.8
+   ],
+   [
+    "2026-12-22",
+    1239.3
    ]
   ],
   "Novus Loyalty": [
@@ -74109,6 +74671,10 @@
    [
     "2026-12-21",
     211.35
+   ],
+   [
+    "2026-12-22",
+    213.5
    ]
   ],
   "Defrail Technologies": [
@@ -74226,6 +74792,10 @@
    ],
    [
     "2026-12-14",
+    67.0
+   ],
+   [
+    "2026-12-22",
     67.0
    ]
   ],
@@ -74441,6 +75011,10 @@
    [
     "2026-12-21",
     18.25
+   ],
+   [
+    "2026-12-22",
+    17.8
    ]
   ],
   "Seemax Resources": [
@@ -74809,6 +75383,10 @@
    [
     "2026-12-21",
     50.5
+   ],
+   [
+    "2026-12-22",
+    52.0
    ]
   ],
   "Hannah Joseph Hospital": [
@@ -75035,6 +75613,10 @@
    [
     "2026-12-21",
     104.0
+   ],
+   [
+    "2026-12-22",
+    104.15
    ]
   ],
   "Elfin Agro India": [
@@ -75229,6 +75811,10 @@
    [
     "2026-12-21",
     87.0
+   ],
+   [
+    "2026-12-22",
+    88.0
    ]
   ],
   "Horizon Reclaim (India)": [
@@ -75466,6 +76052,10 @@
    ],
    [
     "2026-12-21",
+    133.0
+   ],
+   [
+    "2026-12-22",
     133.0
    ]
   ],
@@ -75705,6 +76295,10 @@
    [
     "2026-12-21",
     161.35
+   ],
+   [
+    "2026-12-22",
+    161.65
    ]
   ],
   "GRE Renew Enertech": [
@@ -75911,6 +76505,10 @@
    [
     "2026-12-21",
     178.95
+   ],
+   [
+    "2026-12-22",
+    179.2
    ]
   ],
   "Silverstorm Parks & Resorts": [
@@ -76125,6 +76723,10 @@
    [
     "2026-12-21",
     110.0
+   ],
+   [
+    "2026-12-22",
+    114.9
    ]
   ],
   "Technocrats Plasma Systems": [
@@ -76363,6 +76965,10 @@
    [
     "2026-12-21",
     396.0
+   ],
+   [
+    "2026-12-22",
+    389.15
    ]
   ],
   "Riyaasat Lifestyle": [
@@ -76593,6 +77199,10 @@
    [
     "2026-12-21",
     107.0
+   ],
+   [
+    "2026-12-22",
+    106.25
    ]
   ],
   "Vahh Chemicals": [
@@ -76727,6 +77337,10 @@
    [
     "2026-12-21",
     39.99
+   ],
+   [
+    "2026-12-22",
+    39.0
    ]
   ],
   "SMR Jewels": [
@@ -76965,6 +77579,10 @@
    [
     "2026-12-21",
     67.25
+   ],
+   [
+    "2026-12-22",
+    71.0
    ]
   ],
   "Farm Peace": [
@@ -77191,6 +77809,10 @@
    [
     "2026-12-21",
     33.92
+   ],
+   [
+    "2026-12-22",
+    36.79
    ]
   ],
   "Merritronix": [
@@ -77429,6 +78051,10 @@
    [
     "2026-12-21",
     382.05
+   ],
+   [
+    "2026-12-22",
+    378.9
    ]
   ],
   "Sampark India Logistics": [
@@ -77639,6 +78265,10 @@
    [
     "2026-12-21",
     114.0
+   ],
+   [
+    "2026-12-22",
+    108.35
    ]
   ],
   "Adon Agro Commodities": [
@@ -77873,6 +78503,10 @@
    [
     "2026-12-21",
     91.0
+   ],
+   [
+    "2026-12-22",
+    90.0
    ]
   ],
   "Atharva Polyplast": [
@@ -78099,6 +78733,10 @@
    [
     "2026-12-21",
     141.0
+   ],
+   [
+    "2026-12-22",
+    133.95
    ]
   ],
   "Susan Electricals India": [
@@ -78337,6 +78975,10 @@
    [
     "2026-12-21",
     182.55
+   ],
+   [
+    "2026-12-22",
+    174.9
    ]
   ],
   "Advance Technoforge": [
@@ -78571,6 +79213,10 @@
    [
     "2026-12-21",
     74.87
+   ],
+   [
+    "2026-12-22",
+    74.2
    ]
   ],
   "Kanishk Aluminium India": [
@@ -78733,6 +79379,10 @@
    [
     "2026-12-17",
     25.0
+   ],
+   [
+    "2026-12-22",
+    23.54
    ]
   ],
   "Goldline Pharmaceutical": [
@@ -78923,6 +79573,10 @@
    [
     "2026-12-21",
     27.0
+   ],
+   [
+    "2026-12-22",
+    26.21
    ]
   ],
   "Maharaja & Speedex India": [
@@ -79161,6 +79815,10 @@
    [
     "2026-12-21",
     246.1
+   ],
+   [
+    "2026-12-22",
+    243.3
    ]
   ],
   "Recode Studios": [
@@ -79399,6 +80057,10 @@
    [
     "2026-12-21",
     278.0
+   ],
+   [
+    "2026-12-22",
+    274.95
    ]
   ],
   "Citius Transnet InvIT": [
@@ -79637,6 +80299,10 @@
    [
     "2026-12-21",
     113.0
+   ],
+   [
+    "2026-12-22",
+    113.99
    ]
   ],
   "Fusion Klassroom Edutech": [
@@ -79847,6 +80513,10 @@
    [
     "2026-12-21",
     178.15
+   ],
+   [
+    "2026-12-22",
+    180.0
    ]
   ],
   "UHM Vacation": [
@@ -80073,6 +80743,10 @@
    [
     "2026-12-21",
     26.6
+   ],
+   [
+    "2026-12-22",
+    26.46
    ]
   ],
   "Kiaasa Retail": [
@@ -80311,6 +80985,10 @@
    [
     "2026-12-21",
     55.0
+   ],
+   [
+    "2026-12-22",
+    53.0
    ]
   ],
   "Aureate Tradde": [
@@ -80513,6 +81191,10 @@
    [
     "2026-12-21",
     59.45
+   ],
+   [
+    "2026-12-22",
+    60.4
    ]
   ],
   "Yaashvi Jewellers": [
@@ -80743,6 +81425,10 @@
    [
     "2026-12-21",
     110.7
+   ],
+   [
+    "2026-12-22",
+    113.05
    ]
   ],
   "Jivial Industries": [
@@ -81139,6 +81825,10 @@
    [
     "2026-12-21",
     38.14
+   ],
+   [
+    "2026-12-22",
+    37.65
    ]
   ],
   "Paluck Technologies": [
@@ -81377,6 +82067,10 @@
    [
     "2026-12-21",
     32.58
+   ],
+   [
+    "2026-12-22",
+    31.6
    ]
   ],
   "Oneindig Technologies": [
@@ -81539,6 +82233,10 @@
    [
     "2026-12-21",
     134.85
+   ],
+   [
+    "2026-12-22",
+    136.0
    ]
   ],
   "Emiac Technologies": [
@@ -81923,6 +82621,10 @@
    [
     "2026-12-21",
     229.5
+   ],
+   [
+    "2026-12-22",
+    226.0
    ]
   ],
   "Gabion Technologies": [
@@ -82157,6 +82859,10 @@
    [
     "2026-12-21",
     107.0
+   ],
+   [
+    "2026-12-22",
+    103.0
    ]
   ],
   "Tipco Engineering": [
@@ -82395,6 +83101,10 @@
    [
     "2026-12-21",
     489.95
+   ],
+   [
+    "2026-12-22",
+    467.2
    ]
   ],
   "Shree Balaji Mala": [
@@ -82779,6 +83489,10 @@
    [
     "2026-12-21",
     64.5
+   ],
+   [
+    "2026-12-22",
+    65.79
    ]
   ],
   "Bagmane REIT": [
@@ -83017,6 +83731,10 @@
    [
     "2026-12-21",
     108.01
+   ],
+   [
+    "2026-12-22",
+    107.65
    ]
   ],
   "Mopshop Distribution": [
@@ -83239,6 +83957,10 @@
    [
     "2026-12-16",
     25.74
+   ],
+   [
+    "2026-12-22",
+    23.19
    ]
   ],
   "Fly-Hi Maritime": [
@@ -83469,6 +84191,10 @@
    [
     "2026-12-21",
     36.06
+   ],
+   [
+    "2026-12-22",
+    35.16
    ]
   ],
   "Anubhav Plast": [
@@ -83853,6 +84579,10 @@
    [
     "2026-12-21",
     360.0
+   ],
+   [
+    "2026-12-22",
+    350.75
    ]
   ],
   "Aritas Vinyl": [
@@ -84193,6 +84923,10 @@
    [
     "2026-12-21",
     23.9
+   ],
+   [
+    "2026-12-22",
+    24.4
    ]
   ],
   "Fractal Industries": [
@@ -84375,6 +85109,10 @@
    [
     "2026-12-21",
     213.2
+   ],
+   [
+    "2026-12-22",
+    214.7
    ]
   ],
   "Q&T Foods": [
@@ -84609,6 +85347,10 @@
    [
     "2026-12-21",
     39.33
+   ],
+   [
+    "2026-12-22",
+    37.37
    ]
   ],
   "PAN HR Solutions": [
@@ -84750,6 +85492,10 @@
    ],
    [
     "2026-12-21",
+    46.0
+   ],
+   [
+    "2026-12-22",
     46.0
    ]
   ],
@@ -84989,6 +85735,10 @@
    [
     "2026-12-21",
     321.25
+   ],
+   [
+    "2026-12-22",
+    315.1
    ]
   ],
   "Panchatv Bharat": [
@@ -85159,6 +85909,10 @@
    [
     "2026-12-21",
     48.34
+   ],
+   [
+    "2026-12-22",
+    45.93
    ]
   ],
   "Raksan Transformers": [
@@ -85397,6 +86151,10 @@
    [
     "2026-12-21",
     166.5
+   ],
+   [
+    "2026-12-22",
+    161.2
    ]
   ],
   "Devson Catalyst": [
@@ -85635,6 +86393,10 @@
    [
     "2026-12-21",
     381.9
+   ],
+   [
+    "2026-12-22",
+    388.35
    ]
   ],
   "ENS Enterprises": [
@@ -85869,6 +86631,10 @@
    [
     "2026-12-21",
     134.65
+   ],
+   [
+    "2026-12-22",
+    135.4
    ]
   ],
   "Dhanwel Hybrid Seeds": [
@@ -86079,6 +86845,10 @@
    [
     "2026-12-21",
     28.12
+   ],
+   [
+    "2026-12-22",
+    28.0
    ]
   ],
   "Crazy Snacks": [
@@ -86193,6 +86963,10 @@
    [
     "2026-12-18",
     56.95
+   ],
+   [
+    "2026-12-22",
+    55.1
    ]
   ],
   "Harikanta Overseas": [
@@ -86601,6 +87375,10 @@
    [
     "2026-12-21",
     97.1
+   ],
+   [
+    "2026-12-22",
+    93.1
    ]
   ],
   "Diksha Polymers": [
@@ -86893,6 +87671,10 @@
    [
     "2026-12-21",
     48.01
+   ],
+   [
+    "2026-12-22",
+    45.61
    ]
   ],
   "Om Galaxy": [
@@ -87119,6 +87901,10 @@
    [
     "2026-12-21",
     86.0
+   ],
+   [
+    "2026-12-22",
+    87.7
    ]
   ],
   "Autofurnish": [
@@ -87273,6 +88059,10 @@
    [
     "2026-12-17",
     100.85
+   ],
+   [
+    "2026-12-22",
+    95.85
    ]
   ],
   "Raajmarg Infra Investment Trust": [
@@ -87511,6 +88301,10 @@
    [
     "2026-12-21",
     118.5
+   ],
+   [
+    "2026-12-22",
+    118.0
    ]
   ],
   "Liotech Industries": [
@@ -87733,6 +88527,10 @@
    [
     "2026-12-21",
     105.45
+   ],
+   [
+    "2026-12-22",
+    105.45
    ]
   ],
   "Accretion Nutraveda": [
@@ -87871,6 +88669,10 @@
    [
     "2026-12-15",
     373.35
+   ],
+   [
+    "2026-12-22",
+    361.25
    ]
   ],
   "Leapfrog Engineering": [
@@ -88077,6 +88879,10 @@
    [
     "2026-12-21",
     14.5
+   ],
+   [
+    "2026-12-22",
+    14.2
    ]
   ],
   "Gulf Lloyds": [
@@ -88299,6 +89105,10 @@
    [
     "2026-12-21",
     30.6
+   ],
+   [
+    "2026-12-22",
+    29.07
    ]
   ],
   "Msafe Equipments": [
@@ -88537,6 +89347,10 @@
    [
     "2026-12-21",
     213.0
+   ],
+   [
+    "2026-12-22",
+    206.0
    ]
   ],
   "Complete Sports and Management": [
@@ -88771,6 +89585,10 @@
    [
     "2026-12-21",
     188.25
+   ],
+   [
+    "2026-12-22",
+    180.25
    ]
   ],
   "Speciality Medicines": [
@@ -88969,6 +89787,10 @@
    [
     "2026-12-21",
     134.0
+   ],
+   [
+    "2026-12-22",
+    137.85
    ]
   ],
   "Yajur Fibres": [
@@ -89207,6 +90029,10 @@
    [
     "2026-12-21",
     44.28
+   ],
+   [
+    "2026-12-22",
+    45.5
    ]
   ],
   "Narmadesh Brass Industries": [
@@ -89277,6 +90103,10 @@
    [
     "2026-12-17",
     292.8
+   ],
+   [
+    "2026-12-22",
+    278.2
    ]
   ],
   "Hero Motors": [
@@ -89515,6 +90345,10 @@
    [
     "2026-12-21",
     104.48
+   ],
+   [
+    "2026-12-22",
+    101.98
    ]
   ],
   "Jindal Supreme (India)": [
@@ -89827,6 +90661,10 @@
    [
     "2026-12-21",
     619.85
+   ],
+   [
+    "2026-12-22",
+    599.05
    ]
   ],
   "Jindal Supreme": [
@@ -90065,6 +90903,10 @@
    [
     "2026-12-21",
     155.0
+   ],
+   [
+    "2026-12-22",
+    149.74
    ]
   ],
   "Sonaselection India": [
@@ -90303,6 +91145,10 @@
    [
     "2026-12-21",
     127.88
+   ],
+   [
+    "2026-12-22",
+    125.22
    ]
   ],
   "Axiom Gas Engineering": [
@@ -90533,6 +91379,10 @@
    [
     "2026-12-21",
     40.6
+   ],
+   [
+    "2026-12-22",
+    41.3
    ]
   ],
   "Kheria Autocomp": [
@@ -90766,6 +91616,10 @@
    ],
    [
     "2026-12-21",
+    91.95
+   ],
+   [
+    "2026-12-22",
     91.95
    ]
   ],
@@ -91005,6 +91859,10 @@
    [
     "2026-12-21",
     242.35
+   ],
+   [
+    "2026-12-22",
+    245.95
    ]
   ],
   "NSE": [
@@ -91243,6 +92101,10 @@
    [
     "2026-12-21",
     2621.8
+   ],
+   [
+    "2026-12-22",
+    2624.8
    ]
   ],
   "Varmora Granito": [
@@ -91469,6 +92331,10 @@
    [
     "2026-12-21",
     136.99
+   ],
+   [
+    "2026-12-22",
+    139.46
    ]
   ],
   "Himalaya Nutravedics": [
@@ -91691,6 +92557,10 @@
    [
     "2026-12-18",
     122.45
+   ],
+   [
+    "2026-12-22",
+    116.75
    ]
   ],
   "Adroit Industries": [
@@ -91913,6 +92783,10 @@
    [
     "2026-12-21",
     154.37
+   ],
+   [
+    "2026-12-22",
+    156.88
    ]
   ],
   "ArMee Infotech": [
@@ -92135,6 +93009,10 @@
    [
     "2026-12-21",
     337.15
+   ],
+   [
+    "2026-12-22",
+    344.15
    ]
   ],
   "Elevate Campuses": [
@@ -92357,6 +93235,10 @@
    [
     "2026-12-21",
     299.5
+   ],
+   [
+    "2026-12-22",
+    292.15
    ]
   ],
   "Swastika Infra": [
@@ -92579,6 +93461,10 @@
    [
     "2026-12-21",
     187.47
+   ],
+   [
+    "2026-12-22",
+    186.54
    ]
   ],
   "Core Integra Consulting": [
@@ -92785,6 +93671,10 @@
    [
     "2026-12-18",
     151.5
+   ],
+   [
+    "2026-12-22",
+    152.0
    ]
   ],
   "Pooja Logistics": [
@@ -93007,6 +93897,10 @@
    [
     "2026-12-21",
     114.0
+   ],
+   [
+    "2026-12-22",
+    117.5
    ]
   ],
   "A-One Steels": [
@@ -93225,6 +94119,10 @@
    [
     "2026-12-21",
     573.2
+   ],
+   [
+    "2026-12-22",
+    524.05
    ]
   ],
   "Moneyview": [
@@ -93443,6 +94341,10 @@
    [
     "2026-12-21",
     47.68
+   ],
+   [
+    "2026-12-22",
+    46.94
    ]
   ],
   "Acevector": [
@@ -93657,6 +94559,10 @@
    [
     "2026-12-21",
     15.85
+   ],
+   [
+    "2026-12-22",
+    15.47
    ]
   ],
   "German Green Steel": [
@@ -93871,6 +94777,10 @@
    [
     "2026-12-21",
     103.82
+   ],
+   [
+    "2026-12-22",
+    108.0
    ]
   ],
   "Orient Cables": [
@@ -94085,6 +94995,10 @@
    [
     "2026-12-21",
     350.0
+   ],
+   [
+    "2026-12-22",
+    345.1
    ]
   ],
   "Runwal Enterprises": [
@@ -94299,6 +95213,10 @@
    [
     "2026-12-21",
     279.93
+   ],
+   [
+    "2026-12-22",
+    278.05
    ]
   ],
   "SRIT India": [
@@ -94509,6 +95427,10 @@
    [
     "2026-12-21",
     102.12
+   ],
+   [
+    "2026-12-22",
+    101.08
    ]
   ],
   "Shah Investor's Home": [
@@ -94719,6 +95641,10 @@
    [
     "2026-12-21",
     130.01
+   ],
+   [
+    "2026-12-22",
+    129.52
    ]
   ],
   "Himalayan Solar": [
@@ -94913,6 +95839,10 @@
    [
     "2026-12-21",
     56.8
+   ],
+   [
+    "2026-12-22",
+    52.3
    ]
   ],
   "Bench Mark Infotech Services": [
@@ -95123,6 +96053,10 @@
    [
     "2026-12-21",
     204.65
+   ],
+   [
+    "2026-12-22",
+    204.0
    ]
   ],
   "Green Asia Impex": [
@@ -95301,6 +96235,10 @@
    [
     "2026-12-18",
     71.0
+   ],
+   [
+    "2026-12-22",
+    75.25
    ]
   ],
   "Papadmalji Agro Foods": [
@@ -95447,6 +96385,10 @@
    [
     "2026-12-21",
     45.2
+   ],
+   [
+    "2026-12-22",
+    43.95
    ]
   ],
   "Nityas Gems & Jewellery": [
@@ -95649,6 +96591,10 @@
    [
     "2026-12-21",
     58.53
+   ],
+   [
+    "2026-12-22",
+    61.09
    ]
   ],
   "Vishal Nirmiti": [
@@ -95851,6 +96797,10 @@
    [
     "2026-12-21",
     114.14
+   ],
+   [
+    "2026-12-22",
+    114.56
    ]
   ],
   "Eventions": [
@@ -96053,6 +97003,10 @@
    [
     "2026-12-21",
     55.5
+   ],
+   [
+    "2026-12-22",
+    55.0
    ]
   ],
   "R.K.Fashion Accessories": [
@@ -96235,6 +97189,10 @@
    [
     "2026-12-21",
     51.9
+   ],
+   [
+    "2026-12-22",
+    53.0
    ]
   ],
   "HD Fire Protect": [
@@ -96409,6 +97367,10 @@
    [
     "2026-12-21",
     304.25
+   ],
+   [
+    "2026-12-22",
+    292.7
    ]
   ],
   "Vaibhav Vyapaar": [
@@ -96567,6 +97529,10 @@
    [
     "2026-12-21",
     47.3
+   ],
+   [
+    "2026-12-22",
+    48.85
    ]
   ],
   "Fusion CX": [
@@ -96737,6 +97703,10 @@
    [
     "2026-12-21",
     269.85
+   ],
+   [
+    "2026-12-22",
+    262.05
    ]
   ],
   "Ravita Engineering Services": [
@@ -96903,6 +97873,10 @@
    [
     "2026-12-21",
     94.0
+   ],
+   [
+    "2026-12-22",
+    93.0
    ]
   ],
   "Bonfigloli Transmissions": [
@@ -97155,6 +98129,10 @@
    [
     "2026-12-21",
     576.8
+   ],
+   [
+    "2026-12-22",
+    641.95
    ]
   ],
   "Tonbo Imaging India": [
@@ -97321,6 +98299,10 @@
    [
     "2026-12-21",
     1727.4
+   ],
+   [
+    "2026-12-22",
+    1897.7
    ]
   ],
   "Zetwerk": [
@@ -97487,6 +98469,10 @@
    [
     "2026-12-21",
     244.98
+   ],
+   [
+    "2026-12-22",
+    249.71
    ]
   ],
   "Bonfiglioli Transmissions": [
@@ -97649,6 +98635,10 @@
    [
     "2026-12-21",
     721.2
+   ],
+   [
+    "2026-12-22",
+    687.55
    ]
   ],
   "Jio Platforms": [
@@ -97803,6 +98793,10 @@
    [
     "2026-12-21",
     1373.0
+   ],
+   [
+    "2026-12-22",
+    1368.8
    ]
   ],
   "Paras Healthcare": [
@@ -97957,6 +98951,10 @@
    [
     "2026-12-21",
     901.5
+   ],
+   [
+    "2026-12-22",
+    898.55
    ]
   ],
   "EAAA India Alternatives": [
@@ -98099,6 +99097,10 @@
    [
     "2026-12-21",
     1865.7
+   ],
+   [
+    "2026-12-22",
+    1861.6
    ]
   ],
   "SFC Environmental Technologies": [
@@ -98237,6 +99239,10 @@
    [
     "2026-12-21",
     453.25
+   ],
+   [
+    "2026-12-22",
+    466.35
    ]
   ],
   "BLS Polymers": [
@@ -98375,6 +99381,10 @@
    [
     "2026-12-21",
     334.4
+   ],
+   [
+    "2026-12-22",
+    315.95
    ]
   ],
   "Bombay Coated and Special Steels": [
@@ -98505,6 +99515,10 @@
    [
     "2026-12-21",
     82.36
+   ],
+   [
+    "2026-12-22",
+    81.58
    ]
   ],
   "Maxwell Engineering Solutions": [
@@ -98627,6 +99641,10 @@
    [
     "2026-12-21",
     354.75
+   ],
+   [
+    "2026-12-22",
+    340.85
    ]
   ],
   "HGS (India)": [
@@ -98749,6 +99767,10 @@
    [
     "2026-12-21",
     147.25
+   ],
+   [
+    "2026-12-22",
+    143.5
    ]
   ],
   "Vedant Poly Fabs": [
@@ -98867,6 +99889,10 @@
    [
     "2026-12-21",
     41.55
+   ],
+   [
+    "2026-12-22",
+    43.45
    ]
   ],
   "Vectras Enprocon": [
@@ -98985,6 +100011,10 @@
    [
     "2026-12-21",
     41.55
+   ],
+   [
+    "2026-12-22",
+    43.45
    ]
   ],
   "Crystal Crop Protection": [
@@ -99207,6 +100237,10 @@
    [
     "2026-12-21",
     226.0
+   ],
+   [
+    "2026-12-22",
+    215.95
    ]
   ],
   "Foodlink F&B Holdings": [
@@ -99323,6 +100357,10 @@
    [
     "2026-12-21",
     58.7
+   ],
+   [
+    "2026-12-22",
+    55.8
    ]
   ],
   "Airpro Technology": [
@@ -99373,6 +100411,10 @@
    [
     "2026-12-21",
     76.1
+   ],
+   [
+    "2026-12-22",
+    74.0
    ]
   ],
   "Matangi Rubber": [
@@ -99461,6 +100503,10 @@
    [
     "2026-12-21",
     221.0
+   ],
+   [
+    "2026-12-22",
+    210.8
    ]
   ],
   "Monomark Engineering": [
@@ -99715,6 +100761,10 @@
    [
     "2026-12-21",
     132.4
+   ],
+   [
+    "2026-12-22",
+    139.0
    ]
   ],
   "Gujarat Victory Forging": [
@@ -99771,6 +100821,10 @@
    [
     "2026-12-21",
     75.8
+   ],
+   [
+    "2026-12-22",
+    76.25
    ]
   ],
   "Yogiraj Powertech": [
@@ -99797,6 +100851,10 @@
    [
     "2026-12-21",
     59.65
+   ],
+   [
+    "2026-12-22",
+    56.7
    ]
   ],
   "Mehta Hitech": [
@@ -99911,6 +100969,10 @@
    [
     "2026-12-21",
     98.6
+   ],
+   [
+    "2026-12-22",
+    103.5
    ]
   ],
   "Lalbaba Engineering": [
@@ -99999,224 +101061,225 @@
    [
     "2026-12-21",
     15.1
+   ],
+   [
+    "2026-12-22",
+    15.1
+   ]
+  ],
+  "Dasra Healthcare": [
+   [
+    "2026-12-22",
+    171.0
+   ]
+  ],
+  "Alps Digital Devices": [
+   [
+    "2026-12-22",
+    123.9
    ]
   ]
  },
  "integrity": {
-  "asOf": "2026-12-23T00:45:04+05:30",
+  "asOf": "2026-12-23T01:11:45+05:30",
   "checks": [
+   {
+    "area": "calendar",
+    "method": "investorgain:ok",
+    "status": "ok",
+    "asOf": "2026-12-23T01:09:35+05:30",
+    "elapsed": 5.36,
+    "calls": 5,
+    "note": "investorgain list=21 carried=5 +nse=6 +bse=5 exchange-only=0: 15 mainboard, 11 sme; 6 open, 4 upcoming",
+    "lastOk": "2026-12-23T01:11:45+05:30",
+    "dueBy": "2026-12-23T07:28:00+05:30"
+   },
    {
     "area": "gmp",
     "method": "investorgain:changed, ipowatch:ok",
     "status": "ok",
     "asOf": null,
-    "elapsed": 2.45,
+    "elapsed": 2.44,
     "calls": 2,
-    "note": "gmp: 6 board rows patched via ipowatch; 13 active, 3 of them matched",
-    "lastOk": "2026-12-23T00:45:04+05:30",
+    "note": "gmp: 6 board rows patched via ipowatch; 10 active, 2 of them matched",
+    "lastOk": "2026-12-23T01:11:45+05:30",
     "dueBy": "2026-12-23T07:28:00+05:30"
    },
    {
     "area": "details",
     "method": "investorgain-list:ok, investorgain:ok",
     "status": "ok",
-    "asOf": "2026-12-23T00:44:46+05:30",
-    "elapsed": 7.22,
+    "asOf": "2026-12-23T01:09:37+05:30",
+    "elapsed": 9.06,
     "calls": 7,
     "note": "6 records fetched for 24 identified listings (1 without an id); 0 anchor books updated, 136 on file",
-    "lastOk": "2026-12-23T00:45:04+05:30",
+    "lastOk": "2026-12-23T01:11:45+05:30",
     "dueBy": "2026-12-23T07:28:00+05:30"
    },
    {
     "area": "subscription",
     "method": "narada+nse:ok",
     "status": "ok",
-    "asOf": "2026-12-23T00:45:04+05:30",
-    "elapsed": 10.95,
-    "calls": 15,
+    "asOf": "2026-12-23T01:10:17+05:30",
+    "elapsed": 30.68,
+    "calls": 14,
     "note": "9/9 rows patched via narada, nse",
-    "lastOk": "2026-12-23T00:45:04+05:30",
+    "lastOk": "2026-12-23T01:11:45+05:30",
     "dueBy": "2026-12-23T07:28:00+05:30"
-   },
-   {
-    "area": "calendar",
-    "method": "investorgain:ok",
-    "status": "ok",
-    "asOf": "2026-12-22T18:14:24+05:30",
-    "elapsed": 3.88,
-    "calls": 5,
-    "note": "investorgain list=21 carried=5 +nse=8 +bse=6 exchange-only=0: 15 mainboard, 11 sme; 9 open, 4 upcoming",
-    "lastOk": "2026-12-22T18:16:40+05:30",
-    "dueBy": "2026-12-23T07:28:00+05:30",
-    "carried": true
    },
    {
     "area": "listings",
     "method": "yahoo:ok",
     "status": "ok",
     "asOf": "2026-12-22",
-    "elapsed": 18.58,
+    "elapsed": 15.98,
     "calls": 0,
     "note": "19 names priced, 0 moved to recent, 0 history points",
-    "lastOk": "2026-12-22T18:16:40+05:30",
-    "dueBy": "2026-12-23T07:28:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-23T01:11:45+05:30",
+    "dueBy": "2026-12-23T07:28:00+05:30"
    },
    {
     "area": "history",
     "method": "investorgain-566:ok, investorgain:ok",
     "status": "ok",
-    "asOf": "2026-12-22",
-    "elapsed": 3.03,
+    "asOf": "2026-12-23",
+    "elapsed": 2.72,
     "calls": 2,
     "note": "1447 listings since 2022 (1015 SME); fetched 2026: 344; QIB on file for 133 of 432 mainboard issues; shareholder-quota books frozen for 1",
-    "lastOk": "2026-12-22T18:16:40+05:30",
-    "dueBy": "2026-12-23T07:28:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-23T01:11:45+05:30",
+    "dueBy": "2026-12-23T07:28:00+05:30"
    },
    {
     "area": "tape",
     "method": "nsearchives:ok",
     "status": "ok",
-    "asOf": "2026-12-21",
-    "elapsed": 0.01,
-    "calls": 0,
-    "note": "247 listings with an NSE symbol; 0 NSE file(s) read, 0 closes added; 185 trading days on file, 0 still to fill · 97 BSE-only listings; 0 BSE file(s) read, 0 closes added, 185 days on file",
-    "lastOk": "2026-12-22T18:16:40+05:30",
-    "dueBy": "2026-12-23T07:28:00+05:30",
-    "carried": true
+    "asOf": "2026-12-22",
+    "elapsed": 1.48,
+    "calls": 2,
+    "note": "247 listings with an NSE symbol; 1 NSE file(s) read, 182 closes added; 185 trading days on file, 0 still to fill · 97 BSE-only listings; 1 BSE file(s) read, 87 closes added, 185 days on file",
+    "lastOk": "2026-12-23T01:11:45+05:30",
+    "dueBy": "2026-12-23T07:28:00+05:30"
    },
    {
     "area": "anchorbook",
     "method": "investorgain:ok",
     "status": "ok",
-    "asOf": "2026-12-22",
-    "elapsed": 0.11,
+    "asOf": "2026-12-23",
+    "elapsed": 0.01,
     "calls": 0,
     "note": "0 anchor books read (0 without an anchor table, 0 failed); 949 on file, 589 partial (feed gave only the first names); 0 of 1447 listings still to fetch",
-    "lastOk": "2026-12-22T18:16:40+05:30",
-    "dueBy": "2026-12-23T07:28:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-23T01:11:45+05:30",
+    "dueBy": "2026-12-23T07:28:00+05:30"
    },
    {
     "area": "evidence",
     "method": "computed:ok",
     "status": "ok",
-    "asOf": "2026-12-22",
+    "asOf": "2026-12-23",
     "elapsed": 0.11,
     "calls": 0,
-    "note": "track records: 949 of 949 anchor books have an outcome; 957 of 1560 investors with 2+; 1447 listings; windows: mainboard 135, SME 223; 4 warnings",
-    "lastOk": "2026-12-22T18:16:40+05:30",
-    "dueBy": "2026-12-23T07:28:00+05:30",
-    "carried": true
+    "note": "track records: 949 of 949 anchor books have an outcome; 957 of 1560 investors with 2+; 1447 listings; windows: mainboard 135, SME 222; 4 warnings",
+    "lastOk": "2026-12-23T01:11:45+05:30",
+    "dueBy": "2026-12-23T07:28:00+05:30"
    },
    {
     "area": "players",
     "method": "investorgain:ok",
     "status": "ok",
-    "asOf": "2026-12-22",
-    "elapsed": 37.64,
+    "asOf": "2026-12-23",
+    "elapsed": 34.62,
     "calls": 54,
     "note": "53 of 2832 anchor investors read (0 failed); names found for 6 of 21 unlisted issues",
-    "lastOk": "2026-12-22T18:16:40+05:30",
-    "dueBy": "2026-12-23T07:28:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-23T01:11:45+05:30",
+    "dueBy": "2026-12-23T07:28:00+05:30"
    },
    {
     "area": "parents",
     "method": "yahoo:ok",
     "status": "ok",
-    "asOf": "2026-12-22",
-    "elapsed": 11.41,
+    "asOf": "2026-12-21",
+    "elapsed": 9.38,
     "calls": 0,
     "note": "5/5 parent prices; 31/35 investor stocks priced",
-    "lastOk": "2026-12-22T18:16:40+05:30",
-    "dueBy": "2026-12-23T07:28:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-23T01:11:45+05:30",
+    "dueBy": "2026-12-23T07:28:00+05:30"
    },
    {
     "area": "filings",
     "method": "bse_ann:ok, sebi:ok, nse_ann:ok",
     "status": "ok",
-    "asOf": "2026-12-22",
-    "elapsed": 6.58,
+    "asOf": "2026-12-23",
+    "elapsed": 6.92,
     "calls": 7,
-    "note": "bse_ann: feed of 8268 announcements today, 2/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: 1613 announcements scanned, 0 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 41 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 13 leads held; 18 rows patched, 15 kept previous stage",
-    "lastOk": "2026-12-22T18:16:40+05:30",
-    "dueBy": "2026-12-23T07:28:00+05:30",
-    "carried": true
+    "note": "bse_ann: feed of 14 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: 1237 announcements scanned, 0 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 41 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 13 leads held; 18 rows patched, 15 kept previous stage",
+    "lastOk": "2026-12-23T01:11:45+05:30",
+    "dueBy": "2026-12-23T07:28:00+05:30"
    },
    {
     "area": "planner",
     "method": "investorgain:ok",
     "status": "ok",
-    "asOf": "2026-12-22",
-    "elapsed": 3.26,
+    "asOf": "2026-12-23",
+    "elapsed": 3.13,
     "calls": 4,
-    "note": "262 events 2026-12-15..2027-02-05, 21 issues with terms, 11 from the report only",
-    "lastOk": "2026-12-22T18:16:40+05:30",
-    "dueBy": "2026-12-23T07:28:00+05:30",
-    "carried": true
+    "note": "242 events 2026-12-16..2027-02-06, 21 issues with terms, 8 from the report only",
+    "lastOk": "2026-12-23T01:11:45+05:30",
+    "dueBy": "2026-12-23T07:28:00+05:30"
    },
    {
     "area": "offers",
     "method": "bse:ok",
     "status": "ok",
-    "asOf": "2026-12-22",
-    "elapsed": 4.28,
+    "asOf": "2026-12-23",
+    "elapsed": 4.26,
     "calls": 3,
-    "note": "bse rows=18: 8 rights, 18 buybacks, 0 ofs, 2 ncd; 18 refreshed, 0 new, 0 closed windows dropped",
-    "lastOk": "2026-12-22T18:16:40+05:30",
-    "dueBy": "2026-12-23T07:28:00+05:30",
-    "carried": true
+    "note": "bse rows=17: 8 rights, 18 buybacks, 0 ofs, 2 ncd; 17 refreshed, 0 new, 0 closed windows dropped",
+    "lastOk": "2026-12-23T01:11:45+05:30",
+    "dueBy": "2026-12-23T07:28:00+05:30"
    },
    {
     "area": "flows",
     "method": "nse:ok",
     "status": "ok",
     "asOf": "2026-12-22",
-    "elapsed": 4.5,
+    "elapsed": 5.46,
     "calls": 4,
-    "note": "appended 2026-12-22; nsdl to 2026-12-22: 12 months, 12 years; FII -2,534 / DII +3,331 Cr",
-    "lastOk": "2026-12-22T18:16:40+05:30",
-    "dueBy": "2026-12-23T07:28:00+05:30",
-    "carried": true
+    "note": "2026-12-22 already in history; nsdl to 2026-12-22: 12 months, 12 years; FII -2,534 / DII +3,331 Cr",
+    "lastOk": "2026-12-23T01:11:45+05:30",
+    "dueBy": "2026-12-23T07:28:00+05:30"
    },
    {
     "area": "deals",
     "method": "nsearchives:ok",
     "status": "ok",
     "asOf": "2026-12-22",
-    "elapsed": 2.31,
+    "elapsed": 2.06,
     "calls": 4,
-    "note": "bulk.csv: 160 deals; block.csv: 6 deals; 0 tracked-investor deals of 166; 13 patterns; BSE bulk: 64 deals, 21 in this year's listings; BSE block: 2 deals, 0 in this year's listings; listing deals: 54 of today's 166 deals are in this year's listings (16 stocks); 1357 kept over 60 days; 246 of 344 listings have an NSE symbol; 265 with a BSE code",
-    "lastOk": "2026-12-22T18:16:40+05:30",
-    "dueBy": "2026-12-23T07:28:00+05:30",
-    "carried": true
+    "note": "bulk.csv: 160 deals; block.csv: 6 deals; 0 tracked-investor deals of 166; 13 patterns; BSE bulk: 64 deals, 21 in this year's listings; BSE block: 2 deals, 0 in this year's listings; listing deals: 54 of today's 166 deals are in this year's listings (16 stocks); 1316 kept over 60 days; 246 of 344 listings have an NSE symbol; 265 with a BSE code",
+    "lastOk": "2026-12-23T01:11:45+05:30",
+    "dueBy": "2026-12-23T07:28:00+05:30"
    },
    {
     "area": "news",
     "method": "rss:ok",
     "status": "ok",
-    "asOf": "2026-12-22T14:29:40+05:30",
-    "elapsed": 0.92,
+    "asOf": "2026-12-22T23:06:35+05:30",
+    "elapsed": 0.41,
     "calls": 3,
-    "note": "business-standard: 8/35 primary-market items; economic-times: 5/50 primary-market items; moneycontrol-ipo: 0/4 primary-market items; 13 fresh, 25 kept",
-    "lastOk": "2026-12-22T18:16:40+05:30",
-    "dueBy": "2026-12-23T07:28:00+05:30",
-    "carried": true
+    "note": "business-standard: 11/35 primary-market items; economic-times: 6/50 primary-market items; moneycontrol-ipo: blocked — HTTP 403; 17 fresh, 25 kept",
+    "lastOk": "2026-12-23T01:11:45+05:30",
+    "dueBy": "2026-12-23T07:28:00+05:30"
    },
    {
     "area": "logos",
     "method": "none:ok",
     "status": "ok",
-    "asOf": "2026-12-22",
+    "asOf": "2026-12-23",
     "elapsed": 0.0,
     "calls": 0,
     "note": "125 logos on file; none to fetch",
-    "lastOk": "2026-12-22T18:16:40+05:30",
-    "dueBy": "2026-12-23T07:28:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-23T01:11:45+05:30",
+    "dueBy": "2026-12-23T07:28:00+05:30"
    },
    {
     "area": "research layer",
@@ -100228,7 +101291,7 @@
     "area": "run",
     "method": "collector",
     "status": "ok",
-    "note": "21s, 24 calls, 3/3 modules ok"
+    "note": "136s, 111 calls, 18/18 modules ok"
    }
   ],
   "discrepancies": [
@@ -101772,28 +102835,28 @@
   "prices": {
    "IEX": {
     "symbol": "IEX",
-    "value": 107.56,
-    "asOf": "2026-12-22"
+    "value": 108.15,
+    "asOf": "2026-12-21"
    },
    "NLC India": {
     "symbol": "NLCINDIA",
-    "value": 220.71,
-    "asOf": "2026-12-22"
+    "value": 223.77,
+    "asOf": "2026-12-21"
    },
    "Coal India": {
     "symbol": "COALINDIA",
-    "value": 388.35,
-    "asOf": "2026-12-22"
+    "value": 386.9,
+    "asOf": "2026-12-21"
    },
    "Amber Enterprises": {
     "symbol": "AMBER",
-    "value": 6350.0,
-    "asOf": "2026-12-22"
+    "value": 6425.5,
+    "asOf": "2026-12-21"
    },
    "SJVN": {
     "symbol": "SJVN",
-    "value": 63.82,
-    "asOf": "2026-12-22"
+    "value": 53.19,
+    "asOf": "2026-12-21"
    },
    "Tata Motors": {
     "symbol": "TATAMOTORS",
@@ -101802,53 +102865,53 @@
    },
    "Reliance Industries": {
     "symbol": "RELIANCE",
-    "value": 1235.0,
-    "asOf": "2026-12-22"
+    "value": 1235.5,
+    "asOf": "2026-12-21"
    },
    "LIC": {
     "symbol": "LICI",
-    "value": 410.5,
-    "asOf": "2026-12-22"
+    "value": 407.0,
+    "asOf": "2026-12-21"
    },
    "NHPC": {
     "symbol": "NHPC",
-    "value": 77.1,
-    "asOf": "2026-12-22"
+    "value": 75.64,
+    "asOf": "2026-12-21"
    },
    "ONGC": {
     "symbol": "ONGC",
-    "value": 217.04,
-    "asOf": "2026-12-22"
+    "value": 216.87,
+    "asOf": "2026-12-21"
    },
    "HDFC Bank": {
     "symbol": "HDFCBANK",
-    "value": 864.7,
-    "asOf": "2026-12-22"
+    "value": 868.45,
+    "asOf": "2026-12-21"
    },
    "Kotak Mahindra Bank": {
     "symbol": "KOTAKBANK",
-    "value": 514.25,
-    "asOf": "2026-12-22"
+    "value": 522.0,
+    "asOf": "2026-12-21"
    },
    "Axis Bank": {
     "symbol": "AXISBANK",
-    "value": 1395.0,
-    "asOf": "2026-12-22"
+    "value": 1392.5,
+    "asOf": "2026-12-21"
    },
    "Bajaj Finserv": {
     "symbol": "BAJAJFINSV",
-    "value": 1817.0,
-    "asOf": "2026-12-22"
+    "value": 1835.0,
+    "asOf": "2026-12-21"
    },
    "Info Edge": {
     "symbol": "NAUKRI",
-    "value": 1220.2,
-    "asOf": "2026-12-22"
+    "value": 1237.2,
+    "asOf": "2026-12-21"
    },
    "Bajaj Hindusthan Sugar": {
     "symbol": "BAJAJHIND",
-    "value": 16.22,
-    "asOf": "2026-12-22"
+    "value": 16.35,
+    "asOf": "2026-12-21"
    },
    "Gretex Corporate Services": {
     "symbol": "GRETEX",
@@ -101857,73 +102920,73 @@
    },
    "Gaudium IVF and Women Health": {
     "symbol": "GAUDIUMIVF",
-    "value": 88.16,
-    "asOf": "2026-12-22"
+    "value": 87.02,
+    "asOf": "2026-12-21"
    },
    "Symbiotec Pharmalab": {
     "symbol": "SYMBIOTEC",
-    "value": 1701.9,
-    "asOf": "2026-12-22"
+    "value": 1695.8,
+    "asOf": "2026-12-21"
    },
    "Tempsens Instruments": {
     "symbol": "TEMPSENS",
-    "value": 597.45,
-    "asOf": "2026-12-22"
+    "value": 587.2,
+    "asOf": "2026-12-21"
    },
    "Milky Mist Dairy Food": {
     "symbol": "MILKYMIST",
-    "value": 305.25,
-    "asOf": "2026-12-22"
+    "value": 307.45,
+    "asOf": "2026-12-21"
    },
    "Shiprocket": {
     "symbol": "SHIPROCKET",
-    "value": 116.52,
-    "asOf": "2026-12-22"
+    "value": 116.66,
+    "asOf": "2026-12-21"
    },
    "ESDS Software Solution": {
     "symbol": "ESDS",
-    "value": 1024.4,
-    "asOf": "2026-12-22"
+    "value": 1044.7,
+    "asOf": "2026-12-21"
    },
    "Dhoot Transmission": {
     "symbol": "DHOOTTRANS",
-    "value": 1875.6,
-    "asOf": "2026-12-22"
+    "value": 1919.2,
+    "asOf": "2026-12-21"
    },
    "Molbio Diagnostics": {
     "symbol": "MOLBIO",
-    "value": 1450.4,
-    "asOf": "2026-12-22"
+    "value": 1406.4,
+    "asOf": "2026-12-21"
    },
    "Lumino Industries": {
     "symbol": "LUMINO",
-    "value": 84.34,
-    "asOf": "2026-12-22"
+    "value": 85.54,
+    "asOf": "2026-12-21"
    },
    "SBI Funds Management": {
     "symbol": "SBIFUNDS",
-    "value": 519.9,
-    "asOf": "2026-12-22"
+    "value": 532.15,
+    "asOf": "2026-12-21"
    },
    "Caliber Mining and Logistics": {
     "symbol": "CMLL",
-    "value": 545.9,
-    "asOf": "2026-12-22"
+    "value": 553.0,
+    "asOf": "2026-12-21"
    },
    "Indo-MIM": {
     "symbol": "INDOMIM",
-    "value": 1519.4,
-    "asOf": "2026-12-22"
+    "value": 1569.1,
+    "asOf": "2026-12-21"
    },
    "Behari Lal Engineering": {
     "symbol": "BLEL",
-    "value": 368.7,
-    "asOf": "2026-12-22"
+    "value": 373.2,
+    "asOf": "2026-12-21"
    },
    "Purple Style Labs (upcoming, not yet listed)": {
     "symbol": "PERNIASPOP",
-    "value": 491.75,
-    "asOf": "2026-12-22"
+    "value": 531.05,
+    "asOf": "2026-12-21"
    },
    "Ashutosh Fibre (upcoming)": {
     "symbol": "ASHUTOSH",
@@ -101932,8 +102995,8 @@
    },
    "Sahajanand Medical Technologies (upcoming)": {
     "symbol": "SMT",
-    "value": 641.95,
-    "asOf": "2026-12-22"
+    "value": 576.8,
+    "asOf": "2026-12-21"
    },
    "Indo SMC": {
     "symbol": null,
@@ -129876,7 +130939,7 @@
     "headline": "Indian Energy Exchange Limited has informed the Exchange about General Updates about Receipt of Observation Letter from SEBI by Indian Gas Exchange Limited, An Associate Company of IEX, for its Proposed Initial Public Offering.",
     "date": "2026-10-13"
    },
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "dropped",
@@ -129980,7 +131043,7 @@
      "url": "https://nsearchives.nseindia.in/corporate/NLCINDIA_19112026153229_SE_Intimation_DRHP_19_11_2026_Signed.pdf"
     }
    },
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "drhp",
@@ -130025,7 +131088,7 @@
      "url": "https://nsearchives.nseindia.com/corporate/COALINDIA_02112026120108_SECL.pdf"
     }
    },
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "drhp",
@@ -130047,7 +131110,7 @@
    "stage": "DRHP filed",
    "stageDate": "2026-11-07",
    "ticker": "AMBER",
-   "checkedAt": "2026-12-22",
+   "checkedAt": "2026-12-23",
    "needsReview": {
     "source": "nse_ann",
     "url": "https://nsearchives.nseindia.com/corporate/AMBER_07112026112953_StockExchangeIntimations_ILJINDRHPFiling.pdf",
@@ -130075,7 +131138,7 @@
    "stage": "DRHP awaited",
    "stageDate": null,
    "ticker": "SJVN",
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "awaited",
@@ -130097,7 +131160,7 @@
    "stage": "DRHP awaited",
    "stageDate": null,
    "ticker": "TATAMOTORS",
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "awaited",
@@ -130119,7 +131182,7 @@
    "stage": "DRHP awaited",
    "stageDate": null,
    "ticker": "RELIANCE",
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "awaited",
@@ -130141,7 +131204,7 @@
    "stage": "DRHP awaited",
    "stageDate": null,
    "ticker": "LICI",
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "awaited",
@@ -130163,7 +131226,7 @@
    "stage": "DRHP awaited",
    "stageDate": null,
    "ticker": "NHPC",
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "awaited",
@@ -130185,7 +131248,7 @@
    "stage": "DRHP awaited",
    "stageDate": null,
    "ticker": "ONGC",
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "awaited",
@@ -130207,7 +131270,7 @@
    "stage": "DRHP awaited",
    "stageDate": null,
    "ticker": "HDFCBANK",
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "awaited",
@@ -130229,7 +131292,7 @@
    "stage": "DRHP awaited",
    "stageDate": null,
    "ticker": "KOTAKBANK",
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "awaited",
@@ -130251,7 +131314,7 @@
    "stage": "DRHP awaited",
    "stageDate": null,
    "ticker": "AXISBANK",
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "awaited",
@@ -130273,7 +131336,7 @@
    "stage": "DRHP awaited",
    "stageDate": null,
    "ticker": "BAJAJFINSV",
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "awaited",
@@ -130295,7 +131358,7 @@
    "stage": "DRHP awaited",
    "stageDate": null,
    "ticker": "BAJAJFINSV",
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "awaited",
@@ -130317,7 +131380,7 @@
    "stage": "DRHP awaited",
    "stageDate": null,
    "ticker": "NAUKRI",
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "awaited",
@@ -130339,7 +131402,7 @@
    "stage": "DRHP awaited",
    "stageDate": null,
    "ticker": "BAJAJHIND",
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "awaited",
@@ -130361,7 +131424,7 @@
    "stage": "DRHP awaited",
    "stageDate": null,
    "ticker": "GRETEX",
-   "checkedAt": "2026-12-22"
+   "checkedAt": "2026-12-23"
   },
   {
    "bucket": "dropped",
@@ -133939,8 +135002,8 @@
    "metrics": [],
    "parent": "Reliance Industries",
    "parentPrice": {
-    "value": 1235.0,
-    "asOf": "2026-12-22"
+    "value": 1235.5,
+    "asOf": "2026-12-21"
    },
    "parentTicker": "RELIANCE",
    "sources": [
@@ -133992,8 +135055,8 @@
    "metrics": [],
    "parent": "Edelweiss Financial Services",
    "parentPrice": {
-    "value": 108.34,
-    "asOf": "2026-12-22"
+    "value": 110.77,
+    "asOf": "2026-12-21"
    },
    "parentTicker": "EDELWEISS",
    "sources": [
@@ -134147,8 +135210,8 @@
    ],
    "parent": "Coal India",
    "parentPrice": {
-    "value": 388.35,
-    "asOf": "2026-12-22"
+    "value": 386.9,
+    "asOf": "2026-12-21"
    },
    "parentTicker": "COALINDIA",
    "sources": [
@@ -134276,8 +135339,8 @@
    "metrics": [],
    "parent": "Hero MotoCorp",
    "parentPrice": {
-    "value": 5276.5,
-    "asOf": "2026-12-22"
+    "value": 5314.0,
+    "asOf": "2026-12-21"
    },
    "parentTicker": "HEROMOTOCO",
    "sources": [
@@ -134391,8 +135454,8 @@
    ],
    "parent": "Coal India",
    "parentPrice": {
-    "value": 388.35,
-    "asOf": "2026-12-22"
+    "value": 386.9,
+    "asOf": "2026-12-21"
    },
    "parentTicker": "COALINDIA",
    "sources": [
@@ -134439,7 +135502,7 @@
   }
  },
  "evidence": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "rfAnnual": 0.07,
   "minN": 30,
   "edges": {
@@ -135159,8 +136222,8 @@
    "sme": {
     "window": {
      "rule": "last 12 months",
-     "n": 223,
-     "from": "2025-12-22",
+     "n": 222,
+     "from": "2025-12-24",
      "to": "2026-12-22"
     },
     "n": 1015,
@@ -135168,13 +136231,13 @@
      "total": {
       "window": [
        {
-        "n": 76,
-        "pos": 31.6,
-        "lo": 22.2,
-        "hi": 42.7,
+        "n": 75,
+        "pos": 32.0,
+        "lo": 22.5,
+        "hi": 43.2,
         "med": 0.0,
         "p10": -20.0,
-        "p90": 8.8
+        "p90": 9.2
        },
        {
         "n": 57,
@@ -135246,13 +136309,13 @@
      "gmp": {
       "window": [
        {
-        "n": 5,
-        "pos": 20.0,
-        "lo": 3.6,
-        "hi": 62.4,
+        "n": 4,
+        "pos": 25.0,
+        "lo": 4.6,
+        "hi": 69.9,
         "med": -20.0,
         "p10": -20.0,
-        "p90": -7.1
+        "p90": -4.9
        },
        {
         "n": 5,
@@ -135472,19 +136535,19 @@
     "hold": {
      "window": [
       {
-       "n": 66,
-       "held": 27.3,
-       "lo": 18.0,
-       "hi": 39.0,
+       "n": 67,
+       "held": 28.4,
+       "lo": 19.0,
+       "hi": 40.1,
        "med": -4.0,
        "p10": -4.9,
        "p90": 4.0
       },
       {
-       "n": 85,
-       "held": 56.5,
-       "lo": 45.9,
-       "hi": 66.5,
+       "n": 87,
+       "held": 57.5,
+       "lo": 47.0,
+       "hi": 67.3,
        "med": 0.6,
        "p10": -5.0,
        "p90": 5.3
@@ -135510,19 +136573,19 @@
      ],
      "all": [
       {
-       "n": 194,
-       "held": 39.2,
-       "lo": 32.6,
-       "hi": 46.2,
+       "n": 196,
+       "held": 39.3,
+       "lo": 32.7,
+       "hi": 46.3,
        "med": -3.0,
        "p10": -4.9,
        "p90": 4.4
       },
       {
-       "n": 328,
-       "held": 55.8,
-       "lo": 50.4,
-       "hi": 61.1,
+       "n": 330,
+       "held": 56.1,
+       "lo": 50.7,
+       "hi": 61.3,
        "med": 0.7,
        "p10": -5.0,
        "p90": 5.3
@@ -140998,7 +142061,7 @@
   },
   "1634": {
    "name": "Ecofuel Systems India",
-   "fetchedAt": "2026-12-23T00:44:46+05:30",
+   "fetchedAt": "2026-12-23T01:09:37+05:30",
    "about": [
     "Eco Fuel Systems (India) Limited is engaged in the trading, distribution, installation, retrofitting, integration, and testing of alternative fuel systems. Its product portfolio includes LPG, CNG, and LNG conversion kits designed for three-wheelers, passenger vehicles, and heavy-duty commercial vehicles. The company operates through both B2B partnerships and retail channels across India. The company holds exclusive distribution rights in India for the promotion, marketing, distribution, installation, and after-sales support of LPG, CNG, and LNG conversion systems under the LOVATO brand. The company reported revenue from operations of ₹4,647.13 lakhs for the period ended September 2024, compared with ₹7,539.08 lakhs in FY 2024, ₹4,702.39 lakhs in FY 2023, and ₹16,471.92 lakhs in FY 2022. Competitive Strengths Experienced management team with knowledge of the alternative fuel systems industry. Positioned to benefit from the expanding adoption of CNG-powered vehicles in India. Exclusive distribution arrangement with Landi Renzo S.p.A. Diverse customer reach through dealers, distributors, government tenders, retail customers, and corporate clients. Product distribution strategy aligned with customer requirements and market demand."
    ],
@@ -141243,7 +142306,7 @@
   },
   "1629": {
    "name": "Neptune Holidays",
-   "fetchedAt": "2026-12-23T00:44:46+05:30",
+   "fetchedAt": "2026-12-23T01:09:37+05:30",
    "about": [
     "Neptune Holidays Limited operates as a B2B travel solutions provider, offering customized travel management services primarily to corporate customers and travel agencies. Its service portfolio covers hotel reservations, air and rail ticketing, domestic and international holiday packages, tour arrangements, MICE (Meetings, Incentives, Conferences and Exhibitions) events, destination weddings, and cab services. In addition to its core travel offerings, the company provides various value-added services, including tour guides, travel insurance, passport and visa assistance, activity bookings, and traditional guest reception arrangements. Its travel operations cover destinations across Bhutan, East and North-East India, and Rajasthan. The company also caters to B2C customers through domestic and international holiday packages. Through its subsidiary, it extends its service offerings to ticketing, MICE events, weddings, and other travel-related arrangements across India and overseas. Neptune Holidays Limited maintains branch offices across Rajasthan, Himachal Pradesh, Sikkim, and Odisha, enabling it to serve corporate clients and provide travel solutions for employees, businesses, and individual travellers. Its specialised travel offerings include spiritual tourism, sports tourism, adventure tours, jungle safaris, educational trips, and destination weddings. Competitive Strengths Diversified portfolio of travel products and services catering to varied customer requirements. Promoters and Board of Directors supported by an experienced senior management team. Skilled and experienced workforce for efficient execution of travel services. Scalable business model with opportunities to expand into new markets, service segments, and travel products. Focus on customer satisfaction through personalised and assisted travel management services."
    ],
@@ -141522,7 +142585,7 @@
   },
   "2091": {
    "name": "Krishna Buildspace",
-   "fetchedAt": "2026-12-23T00:44:46+05:30",
+   "fetchedAt": "2026-12-23T01:09:37+05:30",
    "about": [
     "Krishna Buildspace Limited provides integrated construction and infrastructure development services, with in-house expertise across architectural design, engineering, pre-construction activities, project planning, management and execution. The Company follows an integrated project delivery approach, supported by its subsidiaries, allowing it to manage projects across various stages, from initial design and planning to final completion, while minimising reliance on external contractors. Business Segments Residential: Development of residential towers, hostels and reinforced cement concrete (RCC) structures. Commercial: Construction of administrative buildings, welfare facilities, retail shops and mixed-use properties. Industrial: Execution and refurbishment of industrial facilities and manufacturing plants, including associated mechanical and electrical installations. Institutional: Development of schools, educational institutions, student mess facilities and club buildings. Infrastructure: Construction of roads, drainage networks, power connectivity and related infrastructure facilities. Waste Management: Design and development of sewage treatment plants (STPs), undertaken through its subsidiaries. Healthcare: Construction of hospitals, medical research institutions and diagnostic centres. During the past decade, the Company has successfully executed 82 projects across 8 states, covering a cumulative area of approximately 2.30 million sq. ft., with an aggregate project value of ₹6,392.54 million. As of December 15, 2025, its project portfolio comprised 19 ongoing projects spread across 8 states and 2 Union Territories, representing an outstanding contract value of ₹5,241.74 million yet to be executed. The Company's clientele comprises central and state government departments, public sector undertakings (PSUs) and private sector organisations. Its project execution experience includes assignments for established entities such as CPWD, NPCC Limited and WAPCOS Limited, along with several other prominent public and private sector customers. Competitive Strengths Proven project execution history supported by comprehensive in-house technical and operational capabilities. Diversified project portfolio and order book, supported by improved pre-qualification credentials. Consistent financial performance backed by a sound balance sheet. Experienced promoters and senior management personnel with relevant industry expertise and domain knowledge."
    ],
@@ -141831,7 +142894,7 @@
   },
   "1882": {
    "name": "Supreet Chemicals",
-   "fetchedAt": "2026-12-23T00:44:46+05:30",
+   "fetchedAt": "2026-12-23T01:09:37+05:30",
    "about": [
     "Supreet Chemicals is a specialty Chemical intermediates manufacturer . It specializes in complex chemistries multi-step unit operations and processes. Its products are categorized into several groups like (a) Aromatic Amines and Sulphonamides which include benzene derivative products; (b) Amino Phenols which include phenol derivative products; and (c) Other Specialties. In Fiscal 2025, it has total 135 products. Its products of upto 5 multi-step unit also increased to 74 in fiscal 2025 and products with 6 to 15 multi-step unit increased to 61 in fiscal 2025. Industries served : Its products cater to various industries like textiles, pharmaceuticals, performance chemicals, agro chemicals, and others. In Fiscal 2025, it has served 215 customers, 188 in India and 27 customers globally. Key customers: Colourtex Industries Pvt ltd , Acutaas Chemicals Ltd. (formerly Ami Organics), IPCA Laboratories Ltd, Sudarshan Chemicals Industries Ltd., Archroma International (I) Pvt. Ltd., BASF Advanced Chemicals Co. Ltd., Cropnosys (India) Pvt. Ltd., Star Oxalate Pvt. Ltd., Hangzhou Tianya Industry Co. Ltd., Hangzhou Junying Technology Co. Ltd., Nirchem Dyes & Chemicals Pvt. Ltd., Goodway Chemicals Pvt. Ltd., Shalini Organics Pvt. Ltd., KY Enterprises, India Pesticides Ltd., Baoyi Group Co. Ltd., Dynamic Industries Ltd., SB Global, and Anupam Rasayan India Ltd. Manufacturing : 3 Manufacturing facilities in Vapi, Gujarat with an aggregate installed capacity of 6,962 metric tonnes per annum. The company is planning to expand its manufacturing capacity to 12,985 MTPA. Strengths Extensive portfolio of differentiated products Expertise in handling complex chemistries and multi-step unit operations and processes Diversified end-use industries mitigating sector-specific downturns Diversified customer-base with long-standing customer relationships Diversified domestic and global presence across geographies Integrated manufacturing setup with a track-record of timely capacity additions Experienced Promoters and professional management team"
    ],
@@ -142407,7 +143470,7 @@
   },
   "2387": {
    "name": "Sagar Defence Engineering",
-   "fetchedAt": "2026-12-23T00:44:46+05:30",
+   "fetchedAt": "2026-12-23T01:09:37+05:30",
    "about": [
     "Sagar Defence Engineering Limited is a deep-technology company specialising in the development, design, manufacturing, integration and lifecycle management of unmanned and autonomous systems. The Company develops solutions for maritime surface, underwater, aerial and land-based applications, supported by its proprietary AI-enabled autonomy software. Its products cater to defence, scientific, commercial and industrial sectors. The Company's product portfolio comprises Unmanned Surface Vehicles (USVs), Autonomous Underwater Vehicles (AUVs), Unmanned Underwater Vehicles (UUVs), tactical and heavy-lift Unmanned Aerial Vehicles (UAVs), and unmanned ground and ordnance-handling robotic systems. These platforms are designed for various applications, including maritime surveillance, intelligence gathering, reconnaissance, mine countermeasures, anti-submarine operations, logistics, payload transportation and coordinated swarm missions. The Company's proprietary GENISYS autonomy and command-and-control software facilitates autonomous navigation, mission management and coordination of platforms operating across multiple domains. Sagar Defence follows a research and development-driven, vertically integrated operating model, supported by in-house expertise in software engineering, embedded electronics, mechanical design, manufacturing, systems integration, testing and after-sales technical support. It operates two manufacturing and integration facilities at Chakan, Pune, Maharashtra, covering a combined built-up area of approximately 217,968 sq. ft. The Company is also developing an additional facility at the same location. Further, it is establishing an Autonomous Maritime Shipyard and Systems Development Centre at Nellore, Andhra Pradesh, which is expected to facilitate research, product development, manufacturing, ocean trials and maintenance, repair and overhaul (MRO) operations. The Company caters to government, defence and commercial customers and has been involved in several autonomous technology development initiatives and qualification programmes. It was selected for the Indian Navy's iDEX DISC 7 / SPRINT programme under the Autonomous Boat Swarms challenge and subsequently secured a development contract for the project. It has also entered into international technology collaborations, including with Liquid Robotics, a Boeing company, for the joint development and manufacturing of autonomous surface vessels in India. Its technological capabilities were further demonstrated through an autonomous voyage covering approximately 1,500 kilometres as part of Sagarmala Parikrama 2024. The Company's business expansion and technology development have received support from institutional investors, including Maharashtra Defence and Aerospace Venture Fund, ONGC Start-up Fund, SVADHA India Emerging Opportunities Scheme 1 and Skegen Asset Management LLP. Competitive Strengths Established presence in India's emerging autonomous marine systems industry. Strategic partnerships and technology collaborations with reputed international companies. Demonstrated capabilities through successful qualification, testing and deployment of mission-critical autonomous platforms. Proprietary GENISYS software offering multi-domain autonomy and integrated command-and-control capabilities. Focus on indigenous technology development, aligned with India's defence indigenisation initiatives. Integrated in-house capabilities covering product design, engineering, manufacturing, systems integration and lifecycle support. Diversified portfolio of unmanned systems serving maritime, underwater, aerial and land-based applications."
    ],
@@ -142775,7 +143838,7 @@
   },
   "2417": {
    "name": "Maharaja Polyfab",
-   "fetchedAt": "2026-12-23T00:44:46+05:30",
+   "fetchedAt": "2026-12-23T01:09:37+05:30",
    "about": [
     "Maharaja Polyfab Limited is engaged in manufacturing polypropylene (PP) woven packaging products used for the storage, packaging and transportation of goods across various industries. Its product range includes PP woven bags, printed and coloured woven bags, PP laminated bags, BOPP laminated bags and PP woven rolls. These products are offered in multiple sizes, colours and fabric weights ranging from 40 GSM to 90 GSM, with load-bearing capacities of 5 kg to 100 kg. The Company caters to diverse sectors, including animal feed, FMCG, agriculture, food grains, seeds, mining, minerals and chemicals. It also supplies PP woven rolls to customers for further packaging and processing requirements. Manufacturing Infrastructure and Operations The Company operates two manufacturing units at its integrated facility in Bargarh, Odisha, with a combined installed capacity of 6,800 metric tonnes per annum. The first unit commenced commercial production in FY23, while the second became operational in 2024. Its manufacturing operations cover the entire production cycle, including tape extrusion, weaving, lamination, printing, bag conversion and stitching, from polypropylene granules to finished packaging products. The Company follows an order-driven manufacturing model, producing packaging solutions based on customer-specific requirements such as bag dimensions, load capacity, printing, lamination and other technical specifications. Market Presence and Quality Standards Initially concentrated in Odisha, the Company expanded its market reach after commissioning its second manufacturing unit. It now serves customers across Odisha, Chhattisgarh, Andhra Pradesh, Maharashtra, West Bengal, Bihar and Karnataka. Its manufacturing facility follows quality control procedures at different stages, from raw material procurement to final product dispatch, and holds ISO 9001:2015 certification for quality management systems. Competitive Strengths Diversified Product Range: Offers multiple varieties of PP woven packaging products. Integrated Manufacturing Facility: Operates two production units at a common manufacturing location. Complete Production Capabilities: Covers key manufacturing processes from extrusion to finished bag production. Customised Product Offerings: Manufactures packaging products according to individual customer specifications. Diverse Industry Exposure: Serves customers across several industrial and consumer sectors. Expanding Market Reach: Supplies products across multiple states in India. Quality Assurance: Follows structured quality control practices supported by ISO 9001:2015 certification. Customer Relationships: Caters to varied packaging requirements through its order-based business model. Skilled Workforce: Supported by trained and experienced personnel across manufacturing and business operations."
    ],
@@ -143737,7 +144800,7 @@
   }
  },
  "players": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "tracked": 53,
   "of": 2832,
   "latestPerInvestor": 5,
@@ -145411,9 +146474,8 @@
   ]
  },
  "tape": {
-  "asOf": "2026-12-22T18:15:28+05:30",
+  "asOf": "2026-12-23T01:10:36+05:30",
   "dates": [
-   "2026-03-20",
    "2026-03-23",
    "2026-03-24",
    "2026-03-25",
@@ -145597,7 +146659,8 @@
    "2026-12-16",
    "2026-12-17",
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-22"
   ],
   "noFile": [
    "2026-03-26",
@@ -145865,7 +146928,6 @@
   "n": 247,
   "bse": {
    "dates": [
-    "2026-03-20",
     "2026-03-23",
     "2026-03-24",
     "2026-03-25",
@@ -146049,7 +147111,8 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
    "noFile": [
     "2026-03-26",
@@ -146168,7 +147231,7 @@
   }
  },
  "anchorBooks": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "n": 949,
   "books": {
    "1782": {
@@ -213854,7 +214917,7 @@
   }
  },
  "trackRecords": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "booksOn": 949,
   "withOutcome": 949,
   "investors": 1560,
@@ -213920,12 +214983,12 @@
      "p10": 0.0,
      "p90": 90.0,
      "close1": {
-      "n": 99,
-      "pos": 89.9,
-      "lo": 82.4,
-      "hi": 94.4,
-      "med": 43.0,
-      "p10": 0.9,
+      "n": 100,
+      "pos": 90.0,
+      "lo": 82.6,
+      "hi": 94.5,
+      "med": 41.5,
+      "p10": 1.1,
       "p90": 99.5
      },
      "d5": {
@@ -213938,13 +215001,13 @@
       "p90": 20.8
      },
      "d30": {
-      "n": 15,
-      "pos": 53.3,
-      "lo": 30.1,
-      "hi": 75.2,
-      "med": 2.1,
-      "p10": -23.9,
-      "p90": 28.1
+      "n": 16,
+      "pos": 50.0,
+      "lo": 28.0,
+      "hi": 72.0,
+      "med": -0.2,
+      "p10": -23.8,
+      "p90": 27.9
      },
      "lead": {
       "n": 28,
@@ -214430,13 +215493,13 @@
      "p10": 2.0,
      "p90": 102.8,
      "close1": {
-      "n": 49,
-      "pos": 95.9,
-      "lo": 86.3,
+      "n": 50,
+      "pos": 96.0,
+      "lo": 86.5,
       "hi": 98.9,
-      "med": 69.0,
-      "p10": 6.9,
-      "p90": 112.0
+      "med": 67.4,
+      "p10": 5.5,
+      "p90": 111.8
      },
      "d5": {
       "n": 8,
@@ -215210,13 +216273,13 @@
       "p90": 4.2
      },
      "d30": {
-      "n": 11,
-      "pos": 72.7,
-      "lo": 43.4,
-      "hi": 90.3,
-      "med": 21.2,
-      "p10": -14.8,
-      "p90": 57.2
+      "n": 12,
+      "pos": 75.0,
+      "lo": 46.8,
+      "hi": 91.1,
+      "med": 14.6,
+      "p10": -14.2,
+      "p90": 54.7
      },
      "lead": {
       "n": 22,
@@ -216804,13 +217867,13 @@
      "p10": 1.3,
      "p90": 167.4,
      "close1": {
-      "n": 26,
-      "pos": 96.2,
-      "lo": 81.1,
+      "n": 27,
+      "pos": 96.3,
+      "lo": 81.7,
       "hi": 99.3,
-      "med": 33.3,
+      "med": 28.2,
       "p10": 2.4,
-      "p90": 171.3
+      "p90": 165.4
      },
      "d5": {
       "n": 9,
@@ -217584,13 +218647,13 @@
       "p90": -1.7
      },
      "d30": {
-      "n": 8,
-      "pos": 25.0,
-      "lo": 7.1,
-      "hi": 59.1,
-      "med": -5.2,
-      "p10": -31.4,
-      "p90": 9.3
+      "n": 9,
+      "pos": 33.3,
+      "lo": 12.1,
+      "hi": 64.6,
+      "med": -5.0,
+      "p10": -30.3,
+      "p90": 11.7
      },
      "lead": {
       "n": 5,
@@ -218346,13 +219409,13 @@
       "p90": 13.6
      },
      "d30": {
-      "n": 5,
-      "pos": 60.0,
-      "lo": 23.1,
-      "hi": 88.2,
-      "med": 11.3,
-      "p10": -18.9,
-      "p90": 33.9
+      "n": 6,
+      "pos": 66.7,
+      "lo": 30.0,
+      "hi": 90.3,
+      "med": 9.7,
+      "p10": -17.7,
+      "p90": 31.6
      },
      "lead": {
       "n": 8,
@@ -218768,13 +219831,13 @@
       "p90": 30.7
      },
      "d30": {
-      "n": 13,
-      "pos": 76.9,
-      "lo": 49.7,
-      "hi": 91.8,
-      "med": 8.9,
-      "p10": -8.5,
-      "p90": 35.7
+      "n": 14,
+      "pos": 71.4,
+      "lo": 45.4,
+      "hi": 88.3,
+      "med": 6.3,
+      "p10": -12.8,
+      "p90": 34.8
      },
      "lead": {
       "n": 4,
@@ -221874,13 +222937,13 @@
      "p10": 0.0,
      "p90": 82.3,
      "close1": {
-      "n": 16,
-      "pos": 93.8,
-      "lo": 71.7,
-      "hi": 98.9,
-      "med": 25.1,
-      "p10": 3.1,
-      "p90": 87.2
+      "n": 17,
+      "pos": 94.1,
+      "lo": 73.0,
+      "hi": 99.0,
+      "med": 25.0,
+      "p10": 3.5,
+      "p90": 86.9
      },
      "d5": {
       "n": 10,
@@ -221892,13 +222955,13 @@
       "p90": 24.2
      },
      "d30": {
-      "n": 9,
-      "pos": 66.7,
-      "lo": 35.4,
-      "hi": 87.9,
-      "med": 6.8,
-      "p10": -23.4,
-      "p90": 29.3
+      "n": 10,
+      "pos": 60.0,
+      "lo": 31.3,
+      "hi": 83.2,
+      "med": 4.5,
+      "p10": -23.2,
+      "p90": 29.0
      },
      "lead": {
       "n": 2,
@@ -223902,13 +224965,13 @@
      "p10": 0.0,
      "p90": 83.5,
      "close1": {
-      "n": 15,
-      "pos": 93.3,
-      "lo": 70.2,
-      "hi": 98.8,
-      "med": 38.4,
-      "p10": 6.6,
-      "p90": 94.1
+      "n": 16,
+      "pos": 93.8,
+      "lo": 71.7,
+      "hi": 98.9,
+      "med": 33.3,
+      "p10": 5.0,
+      "p90": 92.7
      },
      "d5": {
       "n": 12,
@@ -223920,13 +224983,13 @@
       "p90": 30.8
      },
      "d30": {
-      "n": 11,
-      "pos": 63.6,
-      "lo": 35.4,
-      "hi": 84.8,
-      "med": 21.2,
-      "p10": -23.1,
-      "p90": 31.1
+      "n": 12,
+      "pos": 58.3,
+      "lo": 32.0,
+      "hi": 80.7,
+      "med": 14.0,
+      "p10": -22.3,
+      "p90": 30.9
      },
      "lead": {
       "n": 2,
@@ -224386,13 +225449,13 @@
       "p90": 6.8
      },
      "d30": {
-      "n": 4,
-      "pos": 50.0,
-      "lo": 15.0,
-      "hi": 85.0,
-      "med": 1.1,
-      "p10": -19.4,
-      "p90": 27.3
+      "n": 5,
+      "pos": 60.0,
+      "lo": 23.1,
+      "hi": 88.2,
+      "med": 3.7,
+      "p10": -16.8,
+      "p90": 25.7
      },
      "lead": {
       "n": 0,
@@ -228802,13 +229865,13 @@
      "p10": 0.0,
      "p90": 42.1,
      "close1": {
-      "n": 6,
-      "pos": 83.3,
-      "lo": 43.6,
-      "hi": 97.0,
-      "med": 7.3,
-      "p10": -1.7,
-      "p90": 57.0
+      "n": 7,
+      "pos": 85.7,
+      "lo": 48.7,
+      "hi": 97.4,
+      "med": 5.0,
+      "p10": -1.2,
+      "p90": 48.5
      },
      "d5": {
       "n": 5,
@@ -232052,13 +233115,13 @@
      "p10": 13.3,
      "p90": 82.3,
      "close1": {
-      "n": 6,
+      "n": 7,
       "pos": 100.0,
-      "lo": 61.0,
+      "lo": 64.6,
       "hi": 100.0,
-      "med": 39.5,
-      "p10": 32.3,
-      "p90": 92.7
+      "med": 38.4,
+      "p10": 18.9,
+      "p90": 91.3
      },
      "d5": {
       "n": 5,
@@ -234350,13 +235413,13 @@
       "p90": 24.8
      },
      "d30": {
-      "n": 3,
-      "pos": 33.3,
-      "lo": 6.1,
-      "hi": 79.2,
+      "n": 5,
+      "pos": 40.0,
+      "lo": 11.8,
+      "hi": 76.9,
       "med": -1.6,
-      "p10": -17.5,
-      "p90": 2.0
+      "p10": -18.7,
+      "p90": 6.0
      },
      "lead": {
       "n": 1,
@@ -235534,13 +236597,13 @@
       "p90": 32.4
      },
      "d30": {
-      "n": 7,
-      "pos": 42.9,
-      "lo": 15.8,
-      "hi": 75.0,
-      "med": -1.6,
-      "p10": -24.7,
-      "p90": 33.1
+      "n": 8,
+      "pos": 37.5,
+      "lo": 13.7,
+      "hi": 69.4,
+      "med": -2.9,
+      "p10": -24.3,
+      "p90": 32.6
      },
      "lead": {
       "n": 1,
@@ -238444,13 +239507,13 @@
       "p90": -4.7
      },
      "d30": {
-      "n": 2,
-      "pos": 50.0,
-      "lo": 9.5,
-      "hi": 90.5,
-      "med": 35.8,
-      "p10": 0.8,
-      "p90": 70.8
+      "n": 3,
+      "pos": 66.7,
+      "lo": 20.8,
+      "hi": 93.9,
+      "med": 8.1,
+      "p10": -4.8,
+      "p90": 65.2
      },
      "lead": {
       "n": 0,
@@ -238614,13 +239677,13 @@
       "p90": 4.3
      },
      "d30": {
-      "n": 5,
-      "pos": 80.0,
-      "lo": 37.6,
-      "hi": 96.4,
-      "med": 32.4,
-      "p10": 0.1,
-      "p90": 70.6
+      "n": 6,
+      "pos": 83.3,
+      "lo": 43.6,
+      "hi": 97.0,
+      "med": 20.2,
+      "p10": 0.2,
+      "p90": 68.3
      },
      "lead": {
       "n": 4,
@@ -250982,13 +252045,13 @@
      "p10": -14.0,
      "p90": 23.3,
      "close1": {
-      "n": 3,
-      "pos": 33.3,
-      "lo": 6.1,
-      "hi": 79.2,
-      "med": -0.2,
-      "p10": -12.8,
-      "p90": 32.0
+      "n": 4,
+      "pos": 50.0,
+      "lo": 15.0,
+      "hi": 85.0,
+      "med": 2.4,
+      "p10": -11.3,
+      "p90": 29.5
      },
      "d5": {
       "n": 1,
@@ -251000,13 +252063,13 @@
       "p90": 34.0
      },
      "d30": {
-      "n": 0,
-      "pos": null,
-      "lo": null,
-      "hi": null,
-      "med": null,
-      "p10": null,
-      "p90": null
+      "n": 1,
+      "pos": 0.0,
+      "lo": 0.0,
+      "hi": 79.3,
+      "med": -14.6,
+      "p10": -14.6,
+      "p90": -14.6
      },
      "lead": {
       "n": 2,
@@ -256807,12 +257870,12 @@
      "p10": -1.9,
      "p90": 90.0,
      "close1": {
-      "n": 3,
-      "pos": 66.7,
-      "lo": 20.8,
-      "hi": 93.9,
-      "med": 99.5,
-      "p10": 13.8,
+      "n": 4,
+      "pos": 75.0,
+      "lo": 30.1,
+      "hi": 95.4,
+      "med": 52.2,
+      "p10": -3.8,
       "p90": 99.5
      },
      "d5": {
@@ -256825,13 +257888,13 @@
       "p90": 17.6
      },
      "d30": {
-      "n": 2,
+      "n": 3,
       "pos": 100.0,
-      "lo": 34.2,
+      "lo": 43.8,
       "hi": 100.0,
-      "med": 17.7,
-      "p10": 6.5,
-      "p90": 28.8
+      "med": 8.1,
+      "p10": 4.6,
+      "p90": 26.9
      },
      "lead": {
       "n": 1,
@@ -262633,13 +263696,13 @@
       "p90": 28.6
      },
      "d30": {
-      "n": 2,
-      "pos": 50.0,
-      "lo": 9.5,
-      "hi": 90.5,
-      "med": 1.1,
-      "p10": -1.1,
-      "p90": 3.2
+      "n": 3,
+      "pos": 33.3,
+      "lo": 6.1,
+      "hi": 79.2,
+      "med": -1.6,
+      "p10": -12.0,
+      "p90": 2.6
      },
      "lead": {
       "n": 0,
@@ -307798,13 +308861,13 @@
       "p90": -10.5
      },
      "d30": {
-      "n": 0,
-      "pos": null,
-      "lo": null,
-      "hi": null,
-      "med": null,
-      "p10": null,
-      "p90": null
+      "n": 1,
+      "pos": 100.0,
+      "lo": 20.7,
+      "hi": 100.0,
+      "med": 8.1,
+      "p10": 8.1,
+      "p90": 8.1
      },
      "lead": {
       "n": 0,
@@ -310295,10 +311358,12 @@
     "d30": -14.1
    },
    "2241": {
-    "d5": 34.0
+    "d5": 34.0,
+    "d30": -14.6
    },
    "1965": {
-    "d5": -10.5
+    "d5": -10.5,
+    "d30": 8.1
    },
    "1998": {
     "d5": -22.5
@@ -314802,8 +315867,8 @@
     "side": "net buyer",
     "netCr": 0.83,
     "d5": -1.0,
-    "d20": null,
-    "done": false
+    "d20": -22.6,
+    "done": true
    },
    {
     "client": "G GUNAVANTH KUMAR",
@@ -315402,8 +316467,8 @@
     "side": "net buyer",
     "netCr": 1.18,
     "d5": 16.6,
-    "d20": null,
-    "done": false
+    "d20": 20.5,
+    "done": true
    },
    {
     "client": "YASHVI HITESH PATEL",
@@ -315414,8 +316479,8 @@
     "side": "net buyer",
     "netCr": 1.2,
     "d5": 16.6,
-    "d20": null,
-    "done": false
+    "d20": 20.5,
+    "done": true
    },
    {
     "client": "DILIP RAMANLAL DOSHI HUF",
@@ -315474,8 +316539,8 @@
     "side": "net seller",
     "netCr": -3.28,
     "d5": -0.3,
-    "d20": null,
-    "done": false
+    "d20": -13.6,
+    "done": true
    },
    {
     "client": "BHARAT KUMAR SOMCHAND SHAH",
@@ -317050,6 +318115,18 @@
     "done": false
    },
    {
+    "client": "KIRTAN MANEKLAL RUPARELIYA",
+    "key": "KIRTAN MANEKLAL RUPARELIYA",
+    "stock": "LCC Projects",
+    "sme": false,
+    "date": "2026-12-15",
+    "side": "net buyer",
+    "netCr": 19.51,
+    "d5": -1.6,
+    "d20": null,
+    "done": false
+   },
+   {
     "client": "GOLDENDUNES BUILDERS AND DEVELOPERS PRIVATE LIMITED",
     "key": "GOLDENDUNES BUILDERS AND DEVELOPERS",
     "stock": "Mehta Hitech",
@@ -317138,13 +318215,13 @@
        "p90": 13.8
       },
       "d20": {
-       "n": 10,
-       "pos": 50.0,
-       "lo": 23.7,
-       "hi": 76.3,
-       "med": -2.5,
-       "p10": -14.4,
-       "p90": 42.2
+       "n": 11,
+       "pos": 45.5,
+       "lo": 21.3,
+       "hi": 72.0,
+       "med": -9.4,
+       "p10": -14.0,
+       "p90": 40.9
       },
       "netCr": -67.8
      }
@@ -319071,13 +320148,13 @@
        "p90": 12.4
       },
       "d20": {
-       "n": 1,
+       "n": 2,
        "pos": 100.0,
-       "lo": 20.7,
+       "lo": 34.2,
        "hi": 100.0,
-       "med": 1.1,
-       "p10": 1.1,
-       "p90": 1.1
+       "med": 10.8,
+       "p10": 3.0,
+       "p90": 18.6
       },
       "netCr": 8.1
      }
@@ -319100,13 +320177,13 @@
        "p90": 12.4
       },
       "d20": {
-       "n": 1,
+       "n": 2,
        "pos": 100.0,
-       "lo": 20.7,
+       "lo": 34.2,
        "hi": 100.0,
-       "med": 1.1,
-       "p10": 1.1,
-       "p90": 1.1
+       "med": 10.8,
+       "p10": 3.0,
+       "p90": 18.6
       },
       "netCr": 10.9
      }
@@ -320415,6 +321492,35 @@
        "p90": 9.6
       },
       "netCr": -3.1
+     }
+    }
+   },
+   {
+    "key": "KIRTAN MANEKLAL RUPARELIYA",
+    "name": "KIRTAN MANEKLAL RUPARELIYA",
+    "n": 2,
+    "main": {
+     "buys": {
+      "n": 2,
+      "d5": {
+       "n": 2,
+       "pos": 0.0,
+       "lo": 0.0,
+       "hi": 65.8,
+       "med": -6.2,
+       "p10": -9.9,
+       "p90": -2.5
+      },
+      "d20": {
+       "n": 1,
+       "pos": 0.0,
+       "lo": 0.0,
+       "hi": 79.3,
+       "med": -4.5,
+       "p10": -4.5,
+       "p90": -4.5
+      },
+      "netCr": 43.5
      }
     }
    },
@@ -321904,162 +323010,10 @@
   }
  },
  "calendar": {
-  "asOf": "2026-12-22",
-  "from": "2026-12-15",
-  "to": "2027-02-05",
+  "asOf": "2026-12-23",
+  "from": "2026-12-16",
+  "to": "2027-02-06",
   "events": [
-   {
-    "date": "2026-12-15",
-    "kind": "open",
-    "name": "Alps Digital Devices",
-    "igId": "2514",
-    "sme": true,
-    "src": "record"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "open",
-    "name": "Dasra Healthcare",
-    "igId": "1680",
-    "sme": true,
-    "src": "record"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "open",
-    "name": "Meta Tech Ventures",
-    "igId": "2363",
-    "sme": true,
-    "src": "record"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "open",
-    "name": "Paptech Corp",
-    "igId": "2404",
-    "sme": true,
-    "src": "record"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "close",
-    "name": "Atomberg Technologies",
-    "igId": "2381",
-    "src": "ig554"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "close",
-    "name": "Govindah Nutrition",
-    "igId": "2002",
-    "src": "ig554"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "close",
-    "name": "OYO",
-    "igId": "2095",
-    "src": "ig554"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "close",
-    "name": "Oravel Stays",
-    "igId": null,
-    "sme": false,
-    "src": "record"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "allotment",
-    "name": "Lalbaba Engineering",
-    "igId": "1929",
-    "src": "ig554"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "allotment",
-    "name": "Social Worth Technologies",
-    "igId": "2319",
-    "src": "ig554"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "refund",
-    "name": "Aditya Creative Ornaments",
-    "igId": "2391",
-    "src": "ig554"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "refund",
-    "name": "InCred Holdings",
-    "igId": "2051",
-    "src": "ig554"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "refund",
-    "name": "Sobo Films Holdings",
-    "igId": "1976",
-    "sme": true,
-    "src": "record"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "refund",
-    "name": "Veritas Finance",
-    "igId": "1614",
-    "src": "ig554"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "listing",
-    "name": "Mehta Hitech",
-    "igId": "2086",
-    "src": "ig554"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "listing",
-    "name": "Milestone Gears",
-    "igId": "2053",
-    "src": "ig554"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "listing",
-    "name": "Mother Agri Food",
-    "igId": "2068",
-    "src": "ig554"
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "lockin90",
-    "name": "Om Galaxy",
-    "igId": "2249",
-    "sme": true,
-    "src": "anchors",
-    "amountCr": 14.95
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "lockin90",
-    "name": "Raksan Transformers",
-    "igId": "2022",
-    "sme": true,
-    "src": "anchors",
-    "amountCr": 21.43
-   },
-   {
-    "date": "2026-12-15",
-    "kind": "lockin90",
-    "name": "Veegaland Developers",
-    "igId": "1601",
-    "sme": false,
-    "src": "anchors",
-    "amountCr": 31.5
-   },
    {
     "date": "2026-12-16",
     "kind": "open",
@@ -324311,7 +325265,7 @@
    "2040": {
     "name": "Anjali Labtech",
     "sme": false,
-    "status": "Open",
+    "status": "Closed",
     "open": "2026-12-18",
     "close": "2026-12-22",
     "allotment": "2026-12-23",
@@ -324349,7 +325303,7 @@
    "2390": {
     "name": "NDR InvIT Trust InvIT",
     "sme": false,
-    "status": "Open",
+    "status": "Closed",
     "open": "2026-12-18",
     "close": "2026-12-22",
     "allotment": "2026-12-28",
@@ -324459,7 +325413,9 @@
      "2040"
     ],
     "lockIn30": "2027-01-27",
-    "lockIn90": "2027-03-28"
+    "lockIn90": "2027-03-28",
+    "retailSlots": 227240,
+    "retailSizeCr": 341.0
    },
    "1882": {
     "name": "Supreet Chemicals",
@@ -324494,7 +325450,9 @@
      "2040"
     ],
     "lockIn30": "2027-01-27",
-    "lockIn90": "2027-03-28"
+    "lockIn90": "2027-03-28",
+    "retailSlots": 93896,
+    "retailSizeCr": 140.0
    },
    "1942": {
     "name": "Oswal Cables",
@@ -324525,7 +325483,12 @@
     "releaseDate": "2027-01-01",
     "releaseSrc": "refund",
     "blockedDays": 2,
-    "fundReuse": []
+    "fundReuse": [
+     "1882",
+     "2091",
+     "2387",
+     "2390"
+    ]
    },
    "1893": {
     "name": "Shriram Food Industry",
@@ -324556,7 +325519,12 @@
     "releaseDate": "2027-01-01",
     "releaseSrc": "refund",
     "blockedDays": 2,
-    "fundReuse": []
+    "fundReuse": [
+     "1882",
+     "2091",
+     "2387",
+     "2390"
+    ]
    },
    "1863": {
     "name": "Transline Technologies",
@@ -324663,7 +325631,7 @@
    "2350": {
     "name": "Apar Advertisers",
     "sme": true,
-    "status": "Open",
+    "status": "Closed",
     "open": "2026-12-18",
     "close": "2026-12-22",
     "allotment": "2026-12-23",
@@ -324825,7 +325793,6 @@
     "name": "Aditya Creative Ornaments",
     "igId": "2391",
     "kinds": [
-     "refund",
      "listing"
     ]
    },
@@ -324833,7 +325800,6 @@
     "name": "Atomberg Technologies",
     "igId": "2381",
     "kinds": [
-     "close",
      "allotment",
      "refund",
      "listing"
@@ -324843,7 +325809,6 @@
     "name": "Govindah Nutrition",
     "igId": "2002",
     "kinds": [
-     "close",
      "allotment",
      "refund",
      "listing"
@@ -324853,7 +325818,6 @@
     "name": "InCred Holdings",
     "igId": "2051",
     "kinds": [
-     "refund",
      "listing"
     ]
    },
@@ -324861,29 +325825,7 @@
     "name": "Lalbaba Engineering",
     "igId": "1929",
     "kinds": [
-     "allotment",
      "refund",
-     "listing"
-    ]
-   },
-   {
-    "name": "Mehta Hitech",
-    "igId": "2086",
-    "kinds": [
-     "listing"
-    ]
-   },
-   {
-    "name": "Milestone Gears",
-    "igId": "2053",
-    "kinds": [
-     "listing"
-    ]
-   },
-   {
-    "name": "Mother Agri Food",
-    "igId": "2068",
-    "kinds": [
      "listing"
     ]
    },
@@ -324891,7 +325833,6 @@
     "name": "OYO",
     "igId": "2095",
     "kinds": [
-     "close",
      "allotment",
      "refund",
      "listing"
@@ -324901,7 +325842,6 @@
     "name": "Social Worth Technologies",
     "igId": "2319",
     "kinds": [
-     "allotment",
      "refund",
      "listing"
     ]
@@ -324910,7 +325850,6 @@
     "name": "Veritas Finance",
     "igId": "1614",
     "kinds": [
-     "refund",
      "listing"
     ]
    }
@@ -324926,8 +325865,8 @@
     "events": 259
    },
    "ig607": {
-    "rows": 12,
-    "matched": 12
+    "rows": 14,
+    "matched": 14
    }
   }
  },
