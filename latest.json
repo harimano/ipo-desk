@@ -1,6 +1,6 @@
 {
  "meta": {
-  "asOf": "2026-12-24T12:58:55+05:30",
+  "asOf": "2026-12-24T17:38:36+05:30",
   "awaitingData": [
    "ILJIN Electronics",
    "SJVN Green Energy",
@@ -18,7 +18,7 @@
    "Bajaj Energy",
    "Gretex Share Broking"
   ],
-  "label": "24 Dec 2026, 12:58 IST",
+  "label": "24 Dec 2026, 17:38 IST",
   "marketNotes": [
    "9 Sep refresh: Trendlyne MCP attached (7 calls — 8 parent prices at the 8 Sep close, SAST logs for RELIANCE, COALINDIA, EDELWEISS, HEROMOTOCO). Collector feed still unconfigured. Superinvestor move prices and the quota pipeline are carried from 8 Sep.",
    "Six mainboard issues opened today (ARCIL, LCC Projects, Karamtara, Rentomojo, Manipal Payment, Steamhouse) plus SME Amtech Esters, Vinod Texworld and Infrax Renewable. Pranav Constructions and Apana Logistics close today; Qualiance International closed 8 Sep and lists 11 Sep.",
@@ -39,11 +39,11 @@
   ],
   "quotaSourceNote": "Quota pipeline fully re-verified 7 Sep 2026 (Monday sweep: every approved/DRHP/awaited row, last-10-day search, plus a new-filing search for listed-parent subsidiaries) against dated reports (Business Standard, Business Today, Moneycontrol, ET, Upstox, SEBI/BSE filings); source links on each row.",
   "unresolved": [
+   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics",
    "[gmp] gmp: no grey-market print found for open issue Krishna Buildspace",
    "[gmp] gmp: no grey-market print found for open issue Supreet Chemicals",
    "[gmp] gmp: no grey-market print found for open issue Maharaja Polyfab",
-   "[details] no InvestorGain record matched (name + opening date): Oravel Stays",
-   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics"
+   "[details] no InvestorGain record matched (name + opening date): Oravel Stays"
   ]
  },
  "expected": [
@@ -3025,9 +3025,9 @@
    "issueSizeCr": 1100.0,
    "freshCr": 925.0,
    "ofsCr": 175.0,
-   "gmp": 257.0,
-   "gmpPct": 47.68,
-   "gmpTrend": "down",
+   "gmp": 303.0,
+   "gmpPct": 56.22,
+   "gmpTrend": "flat",
    "sub": {
     "qib": 238.53,
     "nii": 127.41,
@@ -3277,14 +3277,12 @@
    "gmpPct": 1.47,
    "gmpTrend": "flat",
    "sub": {
-    "qib": 1.0,
-    "nii": 2.3,
-    "bnii": 1.66,
-    "snii": 3.59,
-    "retail": 3.14,
-    "total": 2.35,
-    "asOf": "2026-12-24T12:57:38+05:30",
-    "src": "narada"
+    "qib": 1.9,
+    "nii": 10.03,
+    "retail": 7.65,
+    "total": 6.52,
+    "asOf": "2026-12-24T17:36:00+05:30",
+    "src": "nse"
    },
    "shareholderQuota": {
     "flag": false,
@@ -3302,7 +3300,7 @@
    "igId": "2091",
    "bseIpoNo": "8163",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-24T12:57:12+05:30",
+   "igFetchedAt": "2026-12-24T17:38:24+05:30",
    "refund": "2026-12-29",
    "sector": "Real Estate related services",
    "anchorShares": 2970000,
@@ -3362,41 +3360,41 @@
      "lots": 67
     }
    },
-   "gmpAsOf": "2026-12-24T12:37:00+05:30",
+   "gmpAsOf": "2026-12-24T17:02:00+05:30",
    "gmpEve": 2.0,
-   "gmpEveAsOf": "2026-12-24T12:37:00+05:30",
+   "gmpEveAsOf": "2026-12-24T17:02:00+05:30",
    "apps": {
     "qib": {
      "reserved": 1980000,
-     "received": 4,
+     "received": 298,
      "reservedSrc": "narada"
     },
     "nii": {
      "reserved": 964,
-     "received": 1317,
+     "received": 5485,
      "reservedSrc": "narada"
     },
     "bnii": {
      "reserved": 642,
-     "received": 221,
+     "received": 1058,
      "reservedSrc": "rhp"
     },
     "snii": {
      "reserved": 321,
-     "received": 1096,
+     "received": 4427,
      "reservedSrc": "rhp=narada"
     },
     "retail": {
      "reserved": 31500,
-     "received": 88499,
+     "received": 214964,
      "reservedSrc": "rhp=narada"
     },
     "total": {
      "reserved": 2012464,
-     "received": 89820,
+     "received": 220747,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-24T12:57:38+05:30"
+    "asOf": "2026-12-24T17:38:33+05:30"
    }
   },
   {
@@ -3414,19 +3412,17 @@
    "issueSizeCr": 3409.29,
    "freshCr": 1199.79,
    "ofsCr": 2209.5,
-   "gmp": 0.1,
-   "gmpPct": 0.1,
-   "gmpTrend": "down",
+   "gmp": 0.35,
+   "gmpPct": 0.36,
+   "gmpTrend": "flat",
    "sub": {
-    "qib": 1.09,
-    "nii": 0.62,
-    "bnii": 0.49,
-    "snii": 0.88,
-    "retail": 1.68,
-    "employee": 3.39,
-    "total": 1.07,
-    "asOf": "2026-12-24T12:57:38+05:30",
-    "src": "narada"
+    "qib": 1.4,
+    "nii": 1.73,
+    "retail": 2.81,
+    "total": 1.74,
+    "employee": 3.67,
+    "asOf": "2026-12-24T17:36:00+05:30",
+    "src": "nse"
    },
    "shareholderQuota": {
     "flag": false,
@@ -3446,14 +3442,14 @@
    "bseScripCode": null,
    "gmpSrc": "ipowatch",
    "gmpWitness": null,
-   "igFetchedAt": "2026-12-24T12:57:12+05:30",
+   "igFetchedAt": "2026-12-24T17:38:24+05:30",
    "refund": "2026-12-29",
    "sector": "Aerospace & Defense",
    "anchorShares": 153905452,
    "logo": "sagar-defence-engineering-limited-logo.png",
-   "gmpAsOf": "2026-12-24T12:37:00+05:30",
-   "gmpEve": 0.1,
-   "gmpEveAsOf": "2026-12-24T12:37:00+05:30",
+   "gmpAsOf": "2026-12-24T17:02:00+05:30",
+   "gmpEve": 0.35,
+   "gmpEveAsOf": "2026-12-24T17:02:00+05:30",
    "facts": {
     "sector": "Aerospace & Defense",
     "listingAt": "BSE, NSE",
@@ -3522,40 +3518,40 @@
    "apps": {
     "qib": {
      "reserved": 106853464,
-     "received": 42,
+     "received": 65,
      "reservedSrc": "narada"
     },
     "nii": {
      "reserved": 24347,
-     "received": 7680,
+     "received": 24380,
      "reservedSrc": "narada"
     },
     "bnii": {
      "reserved": 16231,
-     "received": 1431,
+     "received": 4435,
      "reservedSrc": "rhp=narada"
     },
     "snii": {
      "reserved": 8115,
-     "received": 6249,
+     "received": 19945,
      "reservedSrc": "rhp"
     },
     "retail": {
      "reserved": 227240,
-     "received": 271523,
+     "received": 519344,
      "reservedSrc": "rhp"
     },
     "employee": {
      "reserved": 1501,
-     "received": 2646,
+     "received": 3564,
      "reservedSrc": "narada"
     },
     "total": {
      "reserved": 107106553,
-     "received": 281891,
+     "received": 547353,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-24T12:57:38+05:30"
+    "asOf": "2026-12-24T17:38:34+05:30"
    }
   },
   {
@@ -3573,18 +3569,16 @@
    "issueSizeCr": 400.0,
    "freshCr": 400.0,
    "ofsCr": null,
-   "gmp": 5.0,
-   "gmpPct": 3.52,
-   "gmpTrend": "flat",
+   "gmp": 6.5,
+   "gmpPct": 4.58,
+   "gmpTrend": "up",
    "sub": {
-    "qib": 2.2,
-    "nii": 25.81,
-    "bnii": 28.58,
-    "snii": 20.26,
-    "retail": 6.75,
-    "total": 9.54,
-    "asOf": "2026-12-24T12:57:38+05:30",
-    "src": "narada"
+    "qib": 27.38,
+    "nii": 118.52,
+    "retail": 18.94,
+    "total": 42.69,
+    "asOf": "2026-12-24T17:36:00+05:30",
+    "src": "nse"
    },
    "shareholderQuota": {
     "flag": false,
@@ -3602,7 +3596,7 @@
    "igId": "1882",
    "bseIpoNo": "8166",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-24T12:57:12+05:30",
+   "igFetchedAt": "2026-12-24T17:38:24+05:30",
    "refund": "2026-12-29",
    "sector": "Specialty Chemicals",
    "anchorShares": 8450703,
@@ -3644,7 +3638,7 @@
      "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html",
      "anchorLetter": "https://www.chittorgarh.net/reports/anchor-investor/supreet-chemicals-anchor-book.pdf"
     },
-    "asOf": "2026-12-22T12:32:00+05:30"
+    "asOf": "2026-12-24T14:15:00+05:30"
    },
    "apply": {
     "retail": {
@@ -3663,41 +3657,41 @@
      "lots": 68
     }
    },
-   "gmpAsOf": "2026-12-24T12:37:00+05:30",
-   "gmpEve": 5.0,
-   "gmpEveAsOf": "2026-12-24T12:37:00+05:30",
+   "gmpAsOf": "2026-12-24T17:02:00+05:30",
+   "gmpEve": 6.5,
+   "gmpEveAsOf": "2026-12-24T17:02:00+05:30",
    "apps": {
     "qib": {
      "reserved": 5633804,
-     "received": 56,
+     "received": 239,
      "reservedSrc": "narada"
     },
     "nii": {
      "reserved": 2874,
-     "received": 29588,
+     "received": 129846,
      "reservedSrc": "narada"
     },
     "bnii": {
      "reserved": 1916,
-     "received": 11081,
+     "received": 58468,
      "reservedSrc": "rhp=narada"
     },
     "snii": {
      "reserved": 958,
-     "received": 18507,
+     "received": 71378,
      "reservedSrc": "rhp=narada"
     },
     "retail": {
      "reserved": 93896,
-     "received": 531627,
+     "received": 1628048,
      "reservedSrc": "rhp"
     },
     "total": {
      "reserved": 5730575,
-     "received": 561271,
+     "received": 1758133,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-24T12:57:38+05:30"
+    "asOf": "2026-12-24T17:38:34+05:30"
    }
   },
   {
@@ -3897,9 +3891,9 @@
    "issueSizeCr": 429.07,
    "freshCr": null,
    "ofsCr": 429.07,
-   "gmp": 14.0,
-   "gmpPct": 5.28,
-   "gmpTrend": "up",
+   "gmp": 7.0,
+   "gmpPct": 2.64,
+   "gmpTrend": "flat",
    "sub": null,
    "shareholderQuota": {
     "flag": false,
@@ -5086,7 +5080,7 @@
     "snii": 3.2,
     "retail": 4.46,
     "total": 3.95,
-    "asOf": "2026-12-24T12:57:39+05:30",
+    "asOf": "2026-12-24T17:38:35+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5191,7 +5185,7 @@
      "received": 7471,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-24T12:57:39+05:30"
+    "asOf": "2026-12-24T17:38:35+05:30"
    }
   },
   {
@@ -5219,7 +5213,7 @@
     "snii": 0.36,
     "retail": 0.24,
     "total": 1.21,
-    "asOf": "2026-12-24T12:57:39+05:30",
+    "asOf": "2026-12-24T17:38:35+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5324,7 +5318,7 @@
      "received": 515,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-24T12:57:39+05:30"
+    "asOf": "2026-12-24T17:38:35+05:30"
    }
   },
   {
@@ -5346,10 +5340,10 @@
    "gmpPct": 0.0,
    "gmpTrend": "flat",
    "sub": {
-    "other": 0.93,
-    "retail": 1.53,
-    "total": 1.23,
-    "asOf": "2026-12-24T12:57:39+05:30",
+    "other": 1.01,
+    "retail": 1.83,
+    "total": 1.42,
+    "asOf": "2026-12-24T17:38:36+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -5368,7 +5362,7 @@
    "igId": "2417",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-24T12:57:12+05:30",
+   "igFetchedAt": "2026-12-24T17:38:24+05:30",
    "refund": "2026-12-29",
    "sector": "Packaging",
    "anchorShares": 0,
@@ -5390,9 +5384,9 @@
      "lots": 3
     }
    },
-   "gmpAsOf": "2026-12-24T12:37:00+05:30",
+   "gmpAsOf": "2026-12-24T16:58:00+05:30",
    "gmpEve": 0.0,
-   "gmpEveAsOf": "2026-12-24T12:37:00+05:30",
+   "gmpEveAsOf": "2026-12-24T16:58:00+05:30",
    "facts": {
     "sector": "Packaging",
     "listingAt": "BSE SME",
@@ -5426,20 +5420,20 @@
    "apps": {
     "other": {
      "reserved": 531,
-     "received": 9,
+     "received": 51,
      "reservedSrc": "narada"
     },
     "retail": {
      "reserved": 800,
-     "received": 1225,
+     "received": 1462,
      "reservedSrc": "narada"
     },
     "total": {
      "reserved": 1331,
-     "received": 1234,
+     "received": 1513,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-24T12:57:39+05:30"
+    "asOf": "2026-12-24T17:38:36+05:30"
    }
   },
   {
@@ -101296,8 +101290,41 @@
   ]
  },
  "integrity": {
-  "asOf": "2026-12-24T12:58:55+05:30",
+  "asOf": "2026-12-24T17:38:36+05:30",
   "checks": [
+   {
+    "area": "gmp",
+    "method": "investorgain:changed, ipowatch:ok",
+    "status": "ok",
+    "asOf": null,
+    "elapsed": 2.66,
+    "calls": 2,
+    "note": "gmp: 3 board rows patched via ipowatch; 9 active, 2 of them matched",
+    "lastOk": "2026-12-24T17:38:36+05:30",
+    "dueBy": "2026-12-24T18:58:00+05:30"
+   },
+   {
+    "area": "details",
+    "method": "investorgain-list:ok, investorgain:ok",
+    "status": "ok",
+    "asOf": "2026-12-24T17:38:24+05:30",
+    "elapsed": 6.38,
+    "calls": 5,
+    "note": "4 records fetched for 21 identified listings (1 without an id); 0 anchor books updated, 136 on file",
+    "lastOk": "2026-12-24T17:38:36+05:30",
+    "dueBy": "2026-12-24T18:58:00+05:30"
+   },
+   {
+    "area": "subscription",
+    "method": "narada+nse:ok",
+    "status": "ok",
+    "asOf": "2026-12-24T17:38:36+05:30",
+    "elapsed": 5.42,
+    "calls": 10,
+    "note": "6/6 rows patched via narada, nse",
+    "lastOk": "2026-12-24T17:38:36+05:30",
+    "dueBy": "2026-12-24T18:58:00+05:30"
+   },
    {
     "area": "calendar",
     "method": "investorgain:ok",
@@ -101307,40 +101334,8 @@
     "calls": 6,
     "note": "nse blocked (HTTP 403): symbols for new rows wait for the next run; investorgain list=15 carried=8 +nse=0 +bse=6 exchange-only=0: 15 mainboard, 8 sme; 4 open, 5 upcoming",
     "lastOk": "2026-12-24T12:58:55+05:30",
-    "dueBy": "2026-12-24T18:58:00+05:30"
-   },
-   {
-    "area": "gmp",
-    "method": "investorgain:changed, ipowatch:ok",
-    "status": "ok",
-    "asOf": null,
-    "elapsed": 1.52,
-    "calls": 2,
-    "note": "gmp: 3 board rows patched via ipowatch; 9 active, 2 of them matched",
-    "lastOk": "2026-12-24T12:58:55+05:30",
-    "dueBy": "2026-12-24T13:52:00+05:30"
-   },
-   {
-    "area": "details",
-    "method": "investorgain-list:ok, investorgain:ok",
-    "status": "ok",
-    "asOf": "2026-12-24T12:57:12+05:30",
-    "elapsed": 23.92,
-    "calls": 22,
-    "note": "21 records fetched for 21 identified listings (1 without an id); 6 anchor books updated, 136 on file",
-    "lastOk": "2026-12-24T12:58:55+05:30",
-    "dueBy": "2026-12-24T13:52:00+05:30"
-   },
-   {
-    "area": "subscription",
-    "method": "narada:ok",
-    "status": "ok",
-    "asOf": "2026-12-24T12:57:39+05:30",
-    "elapsed": 3.17,
-    "calls": 9,
-    "note": "6/6 rows patched via narada; nse blocked; used fallbacks",
-    "lastOk": "2026-12-24T12:58:55+05:30",
-    "dueBy": "2026-12-24T13:52:00+05:30"
+    "dueBy": "2026-12-24T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "listings",
@@ -101351,7 +101346,8 @@
     "calls": 0,
     "note": "27 names priced, 2 moved to recent, 26 history points",
     "lastOk": "2026-12-24T12:58:55+05:30",
-    "dueBy": "2026-12-24T18:58:00+05:30"
+    "dueBy": "2026-12-24T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "history",
@@ -101362,7 +101358,8 @@
     "calls": 2,
     "note": "1454 listings since 2022 (1016 SME); fetched 2026: 351; QIB on file for 139 of 438 mainboard issues; shareholder-quota books frozen for 1",
     "lastOk": "2026-12-24T12:58:55+05:30",
-    "dueBy": "2026-12-24T18:58:00+05:30"
+    "dueBy": "2026-12-24T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "tape",
@@ -101373,7 +101370,8 @@
     "calls": 0,
     "note": "254 listings with an NSE symbol; 0 NSE file(s) read, 0 closes added; 186 trading days on file, 0 still to fill · 97 BSE-only listings; 0 BSE file(s) read, 0 closes added, 186 days on file",
     "lastOk": "2026-12-24T12:58:55+05:30",
-    "dueBy": "2026-12-24T18:58:00+05:30"
+    "dueBy": "2026-12-24T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "anchorbook",
@@ -101384,7 +101382,8 @@
     "calls": 0,
     "note": "0 anchor books read (0 without an anchor table, 0 failed); 955 on file, 589 partial (feed gave only the first names); 0 of 1454 listings still to fetch",
     "lastOk": "2026-12-24T12:58:55+05:30",
-    "dueBy": "2026-12-24T18:58:00+05:30"
+    "dueBy": "2026-12-24T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "evidence",
@@ -101395,7 +101394,8 @@
     "calls": 0,
     "note": "track records: 955 of 955 anchor books have an outcome; 988 of 1577 investors with 2+; 1454 listings; windows: mainboard 140, SME 223; 4 warnings",
     "lastOk": "2026-12-24T12:58:55+05:30",
-    "dueBy": "2026-12-24T18:58:00+05:30"
+    "dueBy": "2026-12-24T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "players",
@@ -101406,7 +101406,8 @@
     "calls": 54,
     "note": "53 of 2832 anchor investors read (0 failed); names found for 4 of 15 unlisted issues",
     "lastOk": "2026-12-24T12:58:55+05:30",
-    "dueBy": "2026-12-24T18:58:00+05:30"
+    "dueBy": "2026-12-24T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "parents",
@@ -101417,7 +101418,8 @@
     "calls": 0,
     "note": "5/5 parent prices; 31/35 investor stocks priced",
     "lastOk": "2026-12-24T12:58:55+05:30",
-    "dueBy": "2026-12-24T18:58:00+05:30"
+    "dueBy": "2026-12-24T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "filings",
@@ -101428,7 +101430,8 @@
     "calls": 7,
     "note": "bse_ann: feed of 6114 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: NSE equity lists unavailable (HTTP 403); name flags and parent symbols carried forward; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 41 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 12 leads held; 18 rows patched, 15 kept previous stage",
     "lastOk": "2026-12-24T12:58:55+05:30",
-    "dueBy": "2026-12-24T18:58:00+05:30"
+    "dueBy": "2026-12-24T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "planner",
@@ -101439,7 +101442,8 @@
     "calls": 4,
     "note": "232 events 2026-12-17..2027-02-07, 15 issues with terms, 9 from the report only",
     "lastOk": "2026-12-24T12:58:55+05:30",
-    "dueBy": "2026-12-24T18:58:00+05:30"
+    "dueBy": "2026-12-24T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "offers",
@@ -101450,7 +101454,8 @@
     "calls": 3,
     "note": "bse rows=19: 9 rights, 19 buybacks, 0 ofs, 2 ncd; 17 refreshed, 2 new, 0 closed windows dropped",
     "lastOk": "2026-12-24T12:58:55+05:30",
-    "dueBy": "2026-12-24T18:58:00+05:30"
+    "dueBy": "2026-12-24T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "flows",
@@ -101461,7 +101466,8 @@
     "calls": 3,
     "note": "flows: NSE fiidiiTradeReact is the only source; no fallback exists; kept previous — HTTP 403",
     "lastOk": "2026-12-24T06:46:43+05:30",
-    "dueBy": null
+    "dueBy": null,
+    "carried": true
    },
    {
     "area": "deals",
@@ -101472,7 +101478,8 @@
     "calls": 2,
     "note": "bulk.csv: blocked — HTTP 403; block.csv: blocked — HTTP 403; kept previous — HTTP 403",
     "lastOk": "2026-12-24T06:46:43+05:30",
-    "dueBy": null
+    "dueBy": null,
+    "carried": true
    },
    {
     "area": "news",
@@ -101483,7 +101490,8 @@
     "calls": 3,
     "note": "business-standard: 9/35 primary-market items; economic-times: 4/50 primary-market items; moneycontrol-ipo: 0/4 primary-market items; 13 fresh, 25 kept",
     "lastOk": "2026-12-24T12:58:55+05:30",
-    "dueBy": "2026-12-24T18:58:00+05:30"
+    "dueBy": "2026-12-24T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "logos",
@@ -101494,7 +101502,8 @@
     "calls": 0,
     "note": "126 logos on file; none to fetch",
     "lastOk": "2026-12-24T12:58:55+05:30",
-    "dueBy": "2026-12-24T18:58:00+05:30"
+    "dueBy": "2026-12-24T18:58:00+05:30",
+    "carried": true
    },
    {
     "area": "research layer",
@@ -101506,7 +101515,7 @@
     "area": "run",
     "method": "collector",
     "status": "ok",
-    "note": "109s, 117 calls, 16/18 modules ok"
+    "note": "15s, 17 calls, 3/3 modules ok"
    }
   ],
   "discrepancies": [
@@ -142160,7 +142169,7 @@
   },
   "2091": {
    "name": "Krishna Buildspace",
-   "fetchedAt": "2026-12-24T12:57:12+05:30",
+   "fetchedAt": "2026-12-24T17:38:24+05:30",
    "about": [
     "Krishna Buildspace Limited provides integrated construction and infrastructure development services, with in-house expertise across architectural design, engineering, pre-construction activities, project planning, management and execution. The Company follows an integrated project delivery approach, supported by its subsidiaries, allowing it to manage projects across various stages, from initial design and planning to final completion, while minimising reliance on external contractors. Business Segments Residential: Development of residential towers, hostels and reinforced cement concrete (RCC) structures. Commercial: Construction of administrative buildings, welfare facilities, retail shops and mixed-use properties. Industrial: Execution and refurbishment of industrial facilities and manufacturing plants, including associated mechanical and electrical installations. Institutional: Development of schools, educational institutions, student mess facilities and club buildings. Infrastructure: Construction of roads, drainage networks, power connectivity and related infrastructure facilities. Waste Management: Design and development of sewage treatment plants (STPs), undertaken through its subsidiaries. Healthcare: Construction of hospitals, medical research institutions and diagnostic centres. During the past decade, the Company has successfully executed 82 projects across 8 states, covering a cumulative area of approximately 2.30 million sq. ft., with an aggregate project value of ₹6,392.54 million. As of December 15, 2025, its project portfolio comprised 19 ongoing projects spread across 8 states and 2 Union Territories, representing an outstanding contract value of ₹5,241.74 million yet to be executed. The Company's clientele comprises central and state government departments, public sector undertakings (PSUs) and private sector organisations. Its project execution experience includes assignments for established entities such as CPWD, NPCC Limited and WAPCOS Limited, along with several other prominent public and private sector customers. Competitive Strengths Proven project execution history supported by comprehensive in-house technical and operational capabilities. Diversified project portfolio and order book, supported by improved pre-qualification credentials. Consistent financial performance backed by a sound balance sheet. Experienced promoters and senior management personnel with relevant industry expertise and domain knowledge."
    ],
@@ -142486,15 +142495,15 @@
      "retailBidCr": 55.78
     },
     {
-     "asOf": "2026-12-24T12:36:00+05:30",
-     "qib": 1.0,
-     "nii": 1.91,
-     "bnii": 1.4,
-     "snii": 2.93,
-     "retail": 2.84,
-     "total": 2.12,
-     "bidCr": 199.69,
-     "retailBidCr": 134.0
+     "asOf": "2026-12-24T17:11:00+05:30",
+     "qib": 1.9,
+     "nii": 10.03,
+     "bnii": 7.95,
+     "snii": 14.2,
+     "retail": 7.65,
+     "total": 6.52,
+     "bidCr": 614.27,
+     "retailBidCr": 360.39
     }
    ],
    "company": {
@@ -142505,7 +142514,7 @@
   },
   "1882": {
    "name": "Supreet Chemicals",
-   "fetchedAt": "2026-12-24T12:57:12+05:30",
+   "fetchedAt": "2026-12-24T17:38:24+05:30",
    "about": [
     "Supreet Chemicals is a specialty Chemical intermediates manufacturer . It specializes in complex chemistries multi-step unit operations and processes. Its products are categorized into several groups like (a) Aromatic Amines and Sulphonamides which include benzene derivative products; (b) Amino Phenols which include phenol derivative products; and (c) Other Specialties. In Fiscal 2025, it has total 135 products. Its products of upto 5 multi-step unit also increased to 74 in fiscal 2025 and products with 6 to 15 multi-step unit increased to 61 in fiscal 2025. Industries served : Its products cater to various industries like textiles, pharmaceuticals, performance chemicals, agro chemicals, and others. In Fiscal 2025, it has served 215 customers, 188 in India and 27 customers globally. Key customers: Colourtex Industries Pvt ltd , Acutaas Chemicals Ltd. (formerly Ami Organics), IPCA Laboratories Ltd, Sudarshan Chemicals Industries Ltd., Archroma International (I) Pvt. Ltd., BASF Advanced Chemicals Co. Ltd., Cropnosys (India) Pvt. Ltd., Star Oxalate Pvt. Ltd., Hangzhou Tianya Industry Co. Ltd., Hangzhou Junying Technology Co. Ltd., Nirchem Dyes & Chemicals Pvt. Ltd., Goodway Chemicals Pvt. Ltd., Shalini Organics Pvt. Ltd., KY Enterprises, India Pesticides Ltd., Baoyi Group Co. Ltd., Dynamic Industries Ltd., SB Global, and Anupam Rasayan India Ltd. Manufacturing : 3 Manufacturing facilities in Vapi, Gujarat with an aggregate installed capacity of 6,962 metric tonnes per annum. The company is planning to expand its manufacturing capacity to 12,985 MTPA. Strengths Extensive portfolio of differentiated products Expertise in handling complex chemistries and multi-step unit operations and processes Diversified end-use industries mitigating sector-specific downturns Diversified customer-base with long-standing customer relationships Diversified domestic and global presence across geographies Integrated manufacturing setup with a track-record of timely capacity additions Experienced Promoters and professional management team"
    ],
@@ -142780,10 +142789,10 @@
    "gmpHistory": [
     {
      "date": "2026-12-24",
-     "gmp": 5.0,
-     "est": 147.0,
-     "pct": 3.52,
-     "kostakSauda": "400/5600"
+     "gmp": 6.5,
+     "est": 148.5,
+     "pct": 4.58,
+     "kostakSauda": "500/7000"
     },
     {
      "date": "2026-12-23",
@@ -142852,15 +142861,15 @@
      "retailBidCr": 284.52
     },
     {
-     "asOf": "2026-12-24T12:36:00+05:30",
-     "qib": 2.2,
-     "nii": 21.93,
-     "bnii": 24.18,
-     "snii": 17.42,
-     "retail": 6.04,
-     "total": 8.35,
-     "bidCr": 2337.26,
-     "retailBidCr": 845.54
+     "asOf": "2026-12-24T17:11:00+05:30",
+     "qib": 29.01,
+     "nii": 125.59,
+     "bnii": 149.9,
+     "snii": 76.97,
+     "retail": 20.07,
+     "total": 45.24,
+     "bidCr": 12666.33,
+     "retailBidCr": 2809.69
     }
    ],
    "company": {
@@ -143110,7 +143119,7 @@
   },
   "2387": {
    "name": "Sagar Defence Engineering",
-   "fetchedAt": "2026-12-24T12:57:12+05:30",
+   "fetchedAt": "2026-12-24T17:38:24+05:30",
    "about": [
     "Sagar Defence Engineering Limited is a deep-technology company specialising in the development, design, manufacturing, integration and lifecycle management of unmanned and autonomous systems. The Company develops solutions for maritime surface, underwater, aerial and land-based applications, supported by its proprietary AI-enabled autonomy software. Its products cater to defence, scientific, commercial and industrial sectors. The Company's product portfolio comprises Unmanned Surface Vehicles (USVs), Autonomous Underwater Vehicles (AUVs), Unmanned Underwater Vehicles (UUVs), tactical and heavy-lift Unmanned Aerial Vehicles (UAVs), and unmanned ground and ordnance-handling robotic systems. These platforms are designed for various applications, including maritime surveillance, intelligence gathering, reconnaissance, mine countermeasures, anti-submarine operations, logistics, payload transportation and coordinated swarm missions. The Company's proprietary GENISYS autonomy and command-and-control software facilitates autonomous navigation, mission management and coordination of platforms operating across multiple domains. Sagar Defence follows a research and development-driven, vertically integrated operating model, supported by in-house expertise in software engineering, embedded electronics, mechanical design, manufacturing, systems integration, testing and after-sales technical support. It operates two manufacturing and integration facilities at Chakan, Pune, Maharashtra, covering a combined built-up area of approximately 217,968 sq. ft. The Company is also developing an additional facility at the same location. Further, it is establishing an Autonomous Maritime Shipyard and Systems Development Centre at Nellore, Andhra Pradesh, which is expected to facilitate research, product development, manufacturing, ocean trials and maintenance, repair and overhaul (MRO) operations. The Company caters to government, defence and commercial customers and has been involved in several autonomous technology development initiatives and qualification programmes. It was selected for the Indian Navy's iDEX DISC 7 / SPRINT programme under the Autonomous Boat Swarms challenge and subsequently secured a development contract for the project. It has also entered into international technology collaborations, including with Liquid Robotics, a Boeing company, for the joint development and manufacturing of autonomous surface vessels in India. Its technological capabilities were further demonstrated through an autonomous voyage covering approximately 1,500 kilometres as part of Sagarmala Parikrama 2024. The Company's business expansion and technology development have received support from institutional investors, including Maharashtra Defence and Aerospace Venture Fund, ONGC Start-up Fund, SVADHA India Emerging Opportunities Scheme 1 and Skegen Asset Management LLP. Competitive Strengths Established presence in India's emerging autonomous marine systems industry. Strategic partnerships and technology collaborations with reputed international companies. Demonstrated capabilities through successful qualification, testing and deployment of mission-critical autonomous platforms. Proprietary GENISYS software offering multi-domain autonomy and integrated command-and-control capabilities. Focus on indigenous technology development, aligned with India's defence indigenisation initiatives. Integrated in-house capabilities covering product design, engineering, manufacturing, systems integration and lifecycle support. Diversified portfolio of unmanned systems serving maritime, underwater, aerial and land-based applications."
    ],
@@ -143408,9 +143417,9 @@
    "gmpHistory": [
     {
      "date": "2026-12-24",
-     "gmp": 0.1,
-     "est": 98.1,
-     "pct": 0.1,
+     "gmp": 0.35,
+     "est": 98.35,
+     "pct": 0.36,
      "kostakSauda": "--"
     },
     {
@@ -143482,16 +143491,16 @@
      "retailBidCr": 342.65
     },
     {
-     "asOf": "2026-12-24T12:36:00+05:30",
-     "qib": 0.14,
-     "nii": 0.58,
-     "bnii": 0.46,
-     "snii": 0.81,
-     "retail": 1.62,
-     "employee": 3.28,
-     "total": 0.53,
-     "bidCr": 998.35,
-     "retailBidCr": 551.5
+     "asOf": "2026-12-24T17:11:00+05:30",
+     "qib": 1.47,
+     "nii": 1.82,
+     "bnii": 1.42,
+     "snii": 2.63,
+     "retail": 2.98,
+     "employee": 4.28,
+     "total": 1.84,
+     "bidCr": 3495.23,
+     "retailBidCr": 1015.08
     }
    ],
    "company": {
@@ -143502,7 +143511,7 @@
   },
   "2417": {
    "name": "Maharaja Polyfab",
-   "fetchedAt": "2026-12-24T12:57:12+05:30",
+   "fetchedAt": "2026-12-24T17:38:24+05:30",
    "about": [
     "Maharaja Polyfab Limited is engaged in manufacturing polypropylene (PP) woven packaging products used for the storage, packaging and transportation of goods across various industries. Its product range includes PP woven bags, printed and coloured woven bags, PP laminated bags, BOPP laminated bags and PP woven rolls. These products are offered in multiple sizes, colours and fabric weights ranging from 40 GSM to 90 GSM, with load-bearing capacities of 5 kg to 100 kg. The Company caters to diverse sectors, including animal feed, FMCG, agriculture, food grains, seeds, mining, minerals and chemicals. It also supplies PP woven rolls to customers for further packaging and processing requirements. Manufacturing Infrastructure and Operations The Company operates two manufacturing units at its integrated facility in Bargarh, Odisha, with a combined installed capacity of 6,800 metric tonnes per annum. The first unit commenced commercial production in FY23, while the second became operational in 2024. Its manufacturing operations cover the entire production cycle, including tape extrusion, weaving, lamination, printing, bag conversion and stitching, from polypropylene granules to finished packaging products. The Company follows an order-driven manufacturing model, producing packaging solutions based on customer-specific requirements such as bag dimensions, load capacity, printing, lamination and other technical specifications. Market Presence and Quality Standards Initially concentrated in Odisha, the Company expanded its market reach after commissioning its second manufacturing unit. It now serves customers across Odisha, Chhattisgarh, Andhra Pradesh, Maharashtra, West Bengal, Bihar and Karnataka. Its manufacturing facility follows quality control procedures at different stages, from raw material procurement to final product dispatch, and holds ISO 9001:2015 certification for quality management systems. Competitive Strengths Diversified Product Range: Offers multiple varieties of PP woven packaging products. Integrated Manufacturing Facility: Operates two production units at a common manufacturing location. Complete Production Capabilities: Covers key manufacturing processes from extrusion to finished bag production. Customised Product Offerings: Manufactures packaging products according to individual customer specifications. Diverse Industry Exposure: Serves customers across several industrial and consumer sectors. Expanding Market Reach: Supplies products across multiple states in India. Quality Assurance: Follows structured quality control practices supported by ISO 9001:2015 certification. Customer Relationships: Caters to varied packaging requirements through its order-based business model. Skilled Workforce: Supported by trained and experienced personnel across manufacturing and business operations."
    ],
@@ -143760,15 +143769,15 @@
      "retailBidCr": 27.47
     },
     {
-     "asOf": "2026-12-24T12:36:00+05:30",
+     "asOf": "2026-12-24T17:11:00+05:30",
      "qib": 0.0,
-     "nii": 0.71,
+     "nii": 0.8,
      "bnii": 0.0,
      "snii": 0.0,
-     "retail": 1.51,
-     "total": 1.11,
-     "bidCr": 47.66,
-     "retailBidCr": 32.42
+     "retail": 1.83,
+     "total": 1.32,
+     "bidCr": 56.42,
+     "retailBidCr": 39.3
     }
    ],
    "company": {
