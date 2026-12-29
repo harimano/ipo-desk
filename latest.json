@@ -1,6 +1,6 @@
 {
  "meta": {
-  "asOf": "2026-12-29T04:32:27+05:30",
+  "asOf": "2026-12-29T06:45:46+05:30",
   "awaitingData": [
    "ILJIN Electronics",
    "SJVN Green Energy",
@@ -18,7 +18,7 @@
    "Bajaj Energy",
    "Gretex Share Broking"
   ],
-  "label": "29 Dec 2026, 04:32 IST",
+  "label": "29 Dec 2026, 06:45 IST",
   "marketNotes": [
    "9 Sep refresh: Trendlyne MCP attached (7 calls — 8 parent prices at the 8 Sep close, SAST logs for RELIANCE, COALINDIA, EDELWEISS, HEROMOTOCO). Collector feed still unconfigured. Superinvestor move prices and the quota pipeline are carried from 8 Sep.",
    "Six mainboard issues opened today (ARCIL, LCC Projects, Karamtara, Rentomojo, Manipal Payment, Steamhouse) plus SME Amtech Esters, Vinod Texworld and Infrax Renewable. Pranav Constructions and Apana Logistics close today; Qualiance International closed 8 Sep and lists 11 Sep.",
@@ -2847,12 +2847,14 @@
    "gmpPct": 7.55,
    "gmpTrend": "flat",
    "sub": {
-    "qib": 0.17,
-    "nii": 0.41,
-    "retail": 0.56,
-    "total": 0.42,
-    "asOf": "2026-12-28T17:00:00+05:30",
-    "src": "nse"
+    "qib": 0.12,
+    "nii": 0.43,
+    "bnii": 0.38,
+    "snii": 0.54,
+    "retail": 0.58,
+    "total": 0.38,
+    "asOf": "2026-12-29T06:44:30+05:30",
+    "src": "narada"
    },
    "shareholderQuota": {
     "flag": false,
@@ -2870,7 +2872,7 @@
    "igId": "1942",
    "bseIpoNo": "8173",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-29T04:30:36+05:30",
+   "igFetchedAt": "2026-12-29T06:44:21+05:30",
    "refund": "2027-01-01",
    "sector": "Cables - Electricals",
    "anchorShares": 12311365,
@@ -2965,7 +2967,7 @@
      "received": 48179,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-29T04:30:44+05:30"
+    "asOf": "2026-12-29T06:44:30+05:30"
    }
   },
   {
@@ -2989,11 +2991,13 @@
    "sub": {
     "qib": 15.6,
     "nii": 8.04,
-    "retail": 0.48,
-    "total": 2.82,
+    "bnii": 11.53,
+    "snii": 1.06,
+    "retail": 0.49,
     "employee": 1.3,
-    "asOf": "2026-12-28T17:00:00+05:30",
-    "src": "nse"
+    "total": 2.82,
+    "asOf": "2026-12-29T06:44:30+05:30",
+    "src": "narada"
    },
    "shareholderQuota": {
     "flag": false,
@@ -3011,7 +3015,7 @@
    "igId": "1893",
    "bseIpoNo": "8174",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-29T04:30:36+05:30",
+   "igFetchedAt": "2026-12-29T06:44:21+05:30",
    "refund": "2027-01-01",
    "sector": "Other Food Products",
    "anchorShares": 0,
@@ -3117,7 +3121,7 @@
      "received": 30013,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-29T04:30:44+05:30"
+    "asOf": "2026-12-29T06:44:30+05:30"
    }
   },
   {
@@ -3141,10 +3145,12 @@
    "sub": {
     "qib": 0.66,
     "nii": 5.23,
+    "bnii": 7.25,
+    "snii": 1.19,
     "retail": 0.63,
     "total": 1.63,
-    "asOf": "2026-12-28T17:00:00+05:30",
-    "src": "nse"
+    "asOf": "2026-12-29T06:44:30+05:30",
+    "src": "narada"
    },
    "shareholderQuota": {
     "flag": false,
@@ -3164,7 +3170,7 @@
    "bseScripCode": null,
    "gmpSrc": "ipowatch",
    "gmpWitness": null,
-   "igFetchedAt": "2026-12-29T04:30:36+05:30",
+   "igFetchedAt": "2026-12-29T06:44:21+05:30",
    "sector": "Software Products",
    "anchorShares": 4857450,
    "logo": "transline-technologies-logo.png",
@@ -3258,7 +3264,7 @@
      "received": 52238,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-29T04:30:46+05:30"
+    "asOf": "2026-12-29T06:44:30+05:30"
    }
   }
  ],
@@ -4210,7 +4216,7 @@
    "name": "Ecofuel Systems India",
    "slug": "ecofuel-systems-india",
    "type": "NSE SME",
-   "status": "Closed",
+   "status": "Listed",
    "open": "2026-12-21",
    "close": "2026-12-23",
    "allotment": "2026-12-24",
@@ -4344,7 +4350,7 @@
    "name": "Neptune Holidays",
    "slug": "neptune-holidays",
    "type": "BSE SME",
-   "status": "Closed",
+   "status": "Listed",
    "open": "2026-12-21",
    "close": "2026-12-23",
    "allotment": "2026-12-24",
@@ -4613,7 +4619,7 @@
     "snii": 45.42,
     "retail": 49.55,
     "total": 37.07,
-    "asOf": "2026-12-29T04:30:46+05:30",
+    "asOf": "2026-12-29T06:44:31+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -4632,7 +4638,7 @@
    "igId": "2488",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-29T04:30:36+05:30",
+   "igFetchedAt": "2026-12-29T06:44:21+05:30",
    "refund": "2027-01-01",
    "sector": "Aerospace & Defense",
    "anchorShares": 736000,
@@ -4719,7 +4725,7 @@
      "received": 15696,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-29T04:30:46+05:30"
+    "asOf": "2026-12-29T06:44:31+05:30"
    }
   },
   {
@@ -4757,7 +4763,7 @@
    "igId": "2301",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-29T04:30:36+05:30",
+   "igFetchedAt": "2026-12-29T06:44:21+05:30",
    "refund": "2027-01-01",
    "sector": "Tour, Travel Related Services",
    "anchorShares": 0,
@@ -100081,194 +100087,194 @@
   ]
  },
  "integrity": {
-  "asOf": "2026-12-29T04:32:27+05:30",
+  "asOf": "2026-12-29T06:45:46+05:30",
   "checks": [
    {
     "area": "calendar",
     "method": "investorgain:ok",
     "status": "ok",
-    "asOf": "2026-12-29T04:30:34+05:30",
-    "elapsed": 3.69,
-    "calls": 5,
-    "note": "investorgain list=12 carried=4 +nse=4 +bse=3 exchange-only=0: 9 mainboard, 7 sme; 5 open, 0 upcoming",
-    "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "asOf": "2026-12-29T06:44:18+05:30",
+    "elapsed": 3.59,
+    "calls": 6,
+    "note": "nse blocked (HTTP 403): symbols for new rows wait for the next run; investorgain list=10 carried=6 +nse=0 +bse=3 exchange-only=0: 9 mainboard, 7 sme; 5 open, 0 upcoming",
+    "lastOk": "2026-12-29T06:45:46+05:30",
+    "dueBy": "2026-12-29T18:58:00+05:30"
    },
    {
     "area": "gmp",
     "method": "investorgain:changed, ipowatch:ok",
     "status": "ok",
     "asOf": null,
-    "elapsed": 2.2,
+    "elapsed": 2.33,
     "calls": 2,
     "note": "gmp: 2 board rows patched via ipowatch; 5 active, 1 of them matched",
-    "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "lastOk": "2026-12-29T06:45:46+05:30",
+    "dueBy": "2026-12-29T10:22:00+05:30"
    },
    {
     "area": "details",
     "method": "investorgain-list:ok, investorgain:ok",
     "status": "ok",
-    "asOf": "2026-12-29T04:30:36+05:30",
-    "elapsed": 5.91,
+    "asOf": "2026-12-29T06:44:21+05:30",
+    "elapsed": 7.15,
     "calls": 6,
     "note": "5 records fetched for 14 identified listings (1 without an id); 0 anchor books updated, 136 on file",
-    "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "lastOk": "2026-12-29T06:45:46+05:30",
+    "dueBy": "2026-12-29T10:22:00+05:30"
    },
    {
     "area": "subscription",
-    "method": "narada+nse:ok",
+    "method": "narada:ok",
     "status": "ok",
-    "asOf": "2026-12-29T04:30:53+05:30",
-    "elapsed": 10.24,
-    "calls": 10,
-    "note": "4/5 rows patched via narada, nse; no subscription for: Utazzo Services",
-    "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "asOf": "2026-12-29T06:44:32+05:30",
+    "elapsed": 4.16,
+    "calls": 9,
+    "note": "4/5 rows patched via narada; no subscription for: Utazzo Services; nse blocked; used fallbacks",
+    "lastOk": "2026-12-29T06:45:46+05:30",
+    "dueBy": "2026-12-29T10:22:00+05:30"
    },
    {
     "area": "listings",
     "method": "yahoo:ok",
     "status": "ok",
     "asOf": "2026-12-28",
-    "elapsed": 17.73,
+    "elapsed": 10.59,
     "calls": 0,
     "note": "25 names priced, 1 moved to recent, 0 history points",
-    "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "lastOk": "2026-12-29T06:45:46+05:30",
+    "dueBy": "2026-12-29T18:58:00+05:30"
    },
    {
     "area": "history",
     "method": "investorgain-566:ok, investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-29",
-    "elapsed": 3.0,
+    "elapsed": 3.41,
     "calls": 2,
     "note": "1456 listings since 2022 (1017 SME); fetched 2026: 353; QIB on file for 140 of 439 mainboard issues; shareholder-quota books frozen for 1",
-    "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "lastOk": "2026-12-29T06:45:46+05:30",
+    "dueBy": "2026-12-29T18:58:00+05:30"
    },
    {
     "area": "tape",
     "method": "nsearchives:ok",
     "status": "ok",
     "asOf": "2026-12-28",
-    "elapsed": 0.91,
-    "calls": 2,
-    "note": "256 listings with an NSE symbol; 1 NSE file(s) read, 178 closes added; 185 trading days on file, 0 still to fill · 97 BSE-only listings; 1 BSE file(s) read, 86 closes added, 185 days on file",
-    "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "elapsed": 0.01,
+    "calls": 0,
+    "note": "258 listings with an NSE symbol; 0 NSE file(s) read, 0 closes added; 185 trading days on file, 0 still to fill · 97 BSE-only listings; 0 BSE file(s) read, 0 closes added, 185 days on file",
+    "lastOk": "2026-12-29T06:45:46+05:30",
+    "dueBy": "2026-12-29T18:58:00+05:30"
    },
    {
     "area": "anchorbook",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-29",
-    "elapsed": 0.0,
-    "calls": 0,
-    "note": "0 anchor books read (0 without an anchor table, 0 failed); 957 on file, 589 partial (feed gave only the first names); 0 of 1456 listings still to fetch",
-    "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "elapsed": 2.51,
+    "calls": 2,
+    "note": "0 anchor books read (2 without an anchor table, 0 failed); 957 on file, 589 partial (feed gave only the first names); 0 of 1458 listings still to fetch",
+    "lastOk": "2026-12-29T06:45:46+05:30",
+    "dueBy": "2026-12-29T18:58:00+05:30"
    },
    {
     "area": "evidence",
     "method": "computed:ok",
     "status": "ok",
     "asOf": "2026-12-29",
-    "elapsed": 0.1,
+    "elapsed": 0.09,
     "calls": 0,
     "note": "track records: 957 of 957 anchor books have an outcome; 992 of 1580 investors with 2+; 1456 listings; windows: mainboard 141, SME 222; 4 warnings",
-    "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "lastOk": "2026-12-29T06:45:46+05:30",
+    "dueBy": "2026-12-29T18:58:00+05:30"
    },
    {
     "area": "players",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-29",
-    "elapsed": 38.89,
+    "elapsed": 37.22,
     "calls": 54,
-    "note": "53 of 2832 anchor investors read (0 failed); names found for 4 of 13 unlisted issues",
-    "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "note": "53 of 2832 anchor investors read (0 failed); names found for 4 of 11 unlisted issues",
+    "lastOk": "2026-12-29T06:45:46+05:30",
+    "dueBy": "2026-12-29T18:58:00+05:30"
    },
    {
     "area": "parents",
     "method": "yahoo:ok",
     "status": "ok",
     "asOf": "2026-12-24",
-    "elapsed": 11.7,
+    "elapsed": 7.86,
     "calls": 0,
     "note": "5/5 parent prices; 31/35 investor stocks priced",
-    "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "lastOk": "2026-12-29T06:45:46+05:30",
+    "dueBy": "2026-12-29T18:58:00+05:30"
    },
    {
     "area": "filings",
-    "method": "bse_ann:ok, sebi:ok, nse_ann:ok",
+    "method": "bse_ann:ok, sebi:ok, nse_ann:blocked",
     "status": "ok",
     "asOf": "2026-12-29",
-    "elapsed": 5.66,
+    "elapsed": 3.22,
     "calls": 7,
-    "note": "bse_ann: feed of 1959 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: 1503 announcements scanned, 1 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 41 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 12 leads held; 18 rows patched, 15 kept previous stage",
-    "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "note": "bse_ann: feed of 1959 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: NSE equity lists unavailable (HTTP 403); name flags and parent symbols carried forward; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 41 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 12 leads held; 18 rows patched, 15 kept previous stage",
+    "lastOk": "2026-12-29T06:45:46+05:30",
+    "dueBy": "2026-12-29T18:58:00+05:30"
    },
    {
     "area": "planner",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-29",
-    "elapsed": 3.02,
+    "elapsed": 2.38,
     "calls": 4,
-    "note": "186 events 2026-12-22..2027-02-12, 13 issues with terms, 11 from the report only",
-    "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "note": "186 events 2026-12-22..2027-02-12, 11 issues with terms, 11 from the report only",
+    "lastOk": "2026-12-29T06:45:46+05:30",
+    "dueBy": "2026-12-29T18:58:00+05:30"
    },
    {
     "area": "offers",
     "method": "bse:ok",
     "status": "ok",
     "asOf": "2026-12-29",
-    "elapsed": 4.04,
+    "elapsed": 3.77,
     "calls": 3,
     "note": "bse rows=18: 9 rights, 16 buybacks, 0 ofs, 1 ncd; 18 refreshed, 0 new, 0 closed windows dropped",
-    "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "lastOk": "2026-12-29T06:45:46+05:30",
+    "dueBy": "2026-12-29T18:58:00+05:30"
    },
    {
     "area": "flows",
-    "method": "nse:ok",
-    "status": "ok",
-    "asOf": "2026-12-28",
-    "elapsed": 5.63,
-    "calls": 4,
-    "note": "2026-12-28 already in history; nsdl to 2026-12-28: 12 months, 12 years; FII +1,298 / DII -442 Cr",
+    "method": "nse:blocked, nse:blocked",
+    "status": "blocked",
+    "asOf": null,
+    "elapsed": 0.78,
+    "calls": 3,
+    "note": "flows: NSE fiidiiTradeReact is the only source; no fallback exists; kept previous — HTTP 403",
     "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "dueBy": null
    },
    {
     "area": "deals",
-    "method": "nsearchives:ok",
-    "status": "ok",
-    "asOf": "2026-12-28",
-    "elapsed": 1.97,
-    "calls": 4,
-    "note": "bulk.csv: 178 deals; block.csv: NO RECORDS; 0 tracked-investor deals of 178; 13 patterns; BSE bulk: 60 deals, 12 in this year's listings; BSE block: 2 deals, 0 in this year's listings; listing deals: 48 of today's 178 deals are in this year's listings (13 stocks); 1404 kept over 60 days; 255 of 353 listings have an NSE symbol; 273 with a BSE code",
+    "method": "nsearchives:blocked, nsearchives:blocked",
+    "status": "blocked",
+    "asOf": null,
+    "elapsed": 0.36,
+    "calls": 2,
+    "note": "bulk.csv: blocked — HTTP 403; block.csv: blocked — HTTP 403; kept previous — HTTP 403",
     "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "dueBy": null
    },
    {
     "area": "news",
     "method": "rss:ok",
     "status": "ok",
     "asOf": "2026-12-28T11:17:35+05:30",
-    "elapsed": 0.67,
+    "elapsed": 0.49,
     "calls": 3,
     "note": "business-standard: 8/35 primary-market items; economic-times: 1/50 primary-market items; moneycontrol-ipo: blocked — HTTP 403; 9 fresh, 25 kept",
-    "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "lastOk": "2026-12-29T06:45:46+05:30",
+    "dueBy": "2026-12-29T18:58:00+05:30"
    },
    {
     "area": "logos",
@@ -100278,8 +100284,8 @@
     "elapsed": 0.0,
     "calls": 0,
     "note": "126 logos on file; none to fetch",
-    "lastOk": "2026-12-29T04:32:27+05:30",
-    "dueBy": "2026-12-29T07:28:00+05:30"
+    "lastOk": "2026-12-29T06:45:46+05:30",
+    "dueBy": "2026-12-29T18:58:00+05:30"
    },
    {
     "area": "research layer",
@@ -100291,7 +100297,7 @@
     "area": "run",
     "method": "collector",
     "status": "ok",
-    "note": "117s, 106 calls, 18/18 modules ok"
+    "note": "91s, 103 calls, 16/18 modules ok"
    }
   ],
   "discrepancies": [
@@ -140078,7 +140084,7 @@
   },
   "1863": {
    "name": "Transline Technologies",
-   "fetchedAt": "2026-12-29T04:30:36+05:30",
+   "fetchedAt": "2026-12-29T06:44:21+05:30",
    "about": [
     "Transline Technologies is a technology solutions company specialising in integrated security and surveillance systems, biometric authentication, and AI-powered software solutions. Its business model encompasses system integration projects, SaaS-based subscriptions, hardware and software sales, and technical support services. The company has developed proprietary SaaS platforms, including StorePulse for AI-based video analytics, CamStore for video compression and storage optimisation, and CheckCam for CCTV system health monitoring. These solutions are available as independent cloud-based offerings or integrated into end-to-end technology deployments for government departments, public sector undertakings (PSUs), smart city authorities, and private sector organisations. Key Business Highlights: Customers Served: 296 customers in FY 2025, compared with 183 in FY 2024 and 158 in FY 2023. Order Book: ₹1,986.86 million as of March 31, 2025, covering confirmed projects at different stages of execution. Revenue Mix (FY 2025): Video Surveillance contributed 36.22%, IT Infrastructure 26.43%, Services 18.96%, Biometric Solutions 17.71%, and SaaS Platforms 0.68% of revenue. Employee Strength: The company had 461 employees across engineering, operations, technical support, and administrative functions as of March 31, 2025."
    ],
@@ -140931,7 +140937,7 @@
   },
   "2488": {
    "name": "Conceptia Technologies",
-   "fetchedAt": "2026-12-29T04:30:36+05:30",
+   "fetchedAt": "2026-12-29T06:44:21+05:30",
    "about": [
     "Conceptia Technologies Limited operates as an engineering and technology solutions provider, with its core expertise originating in naval architecture and marine engineering. The Company delivers a broad portfolio of engineering services, specialised software, digital solutions and technical manpower to clients operating in marine, shipbuilding, aerospace and defence, energy, manufacturing and other industrial sectors. Its business operations are organised into four specialised divisions: C-Marine, C-Konnect, C-MPower and CM Techno. Business Divisions and Service Offerings C-Marine: Provides end-to-end marine and naval engineering solutions, covering vessel design, naval architecture, marine and offshore engineering, and consultancy services for shipyards. Its services cater to commercial vessels, defence ships, offshore structures and research vessels. C-Konnect: Functions as a value-added reseller and implementation partner for engineering software platforms, including SOLIDWORKS, SolidCAM, SIMULIA and DriveWorks. Its offerings also include software implementation, technical assistance, customer support and training. C-MPower: Focuses on supplying skilled and semi-skilled technical personnel to shipyards and industrial projects. Its manpower services cover various roles, including design engineers, welders, fitters, electricians, quality inspectors and safety officers. CM Techno: Delivers mechanical and industrial engineering consultancy services, including computer-aided simulation, structural and computational fluid dynamics (CFD) analysis, product re-engineering, retrofit engineering, plant design and 3D printing. Software Development and Digital Solutions The Company has expanded its technology offerings through the introduction of C-Soft, a dedicated division focused on developing proprietary engineering software products. One of its upcoming solutions, VeriSure, is designed to transform conventional field inspection activities into digital workflows through a systematic and traceable assessment process. The Company is also working on software applications for engineering inspections and technical manual preparation. Additionally, it is exploring the integration of artificial intelligence (AI) and machine learning (ML) technologies to enhance engineering design and related processes. Through its C-Marine division, the Company also offers specialised software products such as Paramarine, SeaWeigh and Ship Weight, which support naval architecture, vessel stability assessment and ship weight management requirements. Geographical Presence and Industry Associations Conceptia Technologies caters to customers across the marine, shipbuilding, defence, manufacturing, industrial and academic segments. Its domestic operations span several key locations, including Bengaluru, Chennai, Kochi and Visakhapatnam, while its business model is focused on serving clients in both Indian and overseas markets. The Company's engineering service operations are supported by ISO 9001:2015 certification covering the design, development and delivery of CAD-based engineering services for marine applications. It is also associated with industry organisations such as the Confederation of Indian Industry (CII) and the Indian Marine Designers Association (IMDA), and maintains an association with TRACE International. Competitive Strengths Established Marine Engineering Capabilities: Strong technical foundation and industry experience in naval architecture, ship design and marine engineering services. Multiple Business Verticals: Operations spread across specialised divisions, enabling the Company to offer a wide range of engineering and technology-related solutions. Comprehensive Engineering Software Solutions: Offers a diversified portfolio of established engineering software products and related implementation and support services. End-to-End Technical Expertise: Combines engineering consultancy, software solutions and technical manpower services under an integrated business model. Strategic Technology Partnerships: Maintains associations with reputed global engineering software developers and technology providers. Broad Industry Exposure: Serves customers across marine, shipbuilding, defence, aerospace, manufacturing, energy and other industrial segments. Expanding Order Book: Benefits from business opportunities and order inflows across its various operating divisions. Emphasis on Innovation: Continues to develop proprietary software products and explore emerging technologies to strengthen its engineering solutions. Widespread Domestic Operations: Maintains an operational footprint across multiple locations in India, supporting its ability to serve customers across different regions."
    ],
@@ -141192,7 +141198,7 @@
   },
   "1942": {
    "name": "Oswal Cables",
-   "fetchedAt": "2026-12-29T04:30:36+05:30",
+   "fetchedAt": "2026-12-29T06:44:21+05:30",
    "about": [
     "Oswal Cables is engaged in the manufacturing of high-voltage conductors and cables, offering products and solutions with voltage capabilities of up to 765 kV. Its products cater to a broad range of sectors, including power transmission and distribution, renewable energy, railways and various industrial applications. The Company's product portfolio covers conventional and specialised conductors, aerial bunched cables, low-voltage energy cables, railway signalling cables, service drop cables and concentric cables. It manufactures cables with up to four cores, covering sizes ranging from 1.5 sq. mm to 1,000 sq. mm. Its products are designed to comply with various domestic and international specifications, including ASTM, BIS, BS, DIN and NFC standards. Several products have undergone testing and certification by recognised institutions such as CPRI, ERDA and Kinectrics. Geographical Presence and Customer Base The Company has established a presence in international and domestic markets, supplying its products to 28 countries across five continents. Within India, its distribution network extends to 22 states and union territories. It is an approved supplier of railway cables to RDSO and also caters to various government projects in international markets. Its diversified customer base includes established companies such as Ducab EW India Private Limited, KEC International Limited, Amara Raja Power Systems Limited, Vikran Engineering Limited, MBH Power and Energy DMCCA, Vindhya Telelinks Limited, Texmaco Rail & Engineering Limited and PVR, among others. Manufacturing Facilities and Installed Capacity Oswal Cables operates two manufacturing facilities situated at Bagru in Jaipur, Rajasthan, and Medak in Telangana. The facilities collectively cover an area of 25,278 square metres and have an aggregate installed annual production capacity of 28,200 KMPA for cables and 23,000 MTPA for conductors. Competitive Strengths Diversified Product Portfolio: Offers an extensive range of cables and conductors, with capabilities extending up to 765 kV. High Industry Entry Barriers: Operates in a specialised manufacturing segment characterised by significant entry and exit barriers. Diversified Business Operations: Serves multiple end-user industries and geographical markets, supported by a broad customer and supplier network. Established Customer Relationships: Maintains long-term business associations with reputed customers across different industries. Consistent Financial Management: Focuses on maintaining financial performance through disciplined financial controls and management practices. Experienced Leadership: Benefits from promoters and a management team with relevant industry experience and technical expertise."
    ],
@@ -141474,7 +141480,7 @@
   },
   "1893": {
    "name": "Shriram Food Industry",
-   "fetchedAt": "2026-12-29T04:30:36+05:30",
+   "fetchedAt": "2026-12-29T06:44:21+05:30",
    "about": [
     "Shriram Food Industry Limited is engaged in the export of rice to overseas markets, primarily operating through a business-to-business (B2B) business model. The Company forms part of a diversified business group with interests in steel, metal scrap recycling, power generation, mineral exploration and food processing, representing its entry into the agricultural commodities segment. Its product range comprises Parboiled Rice, White Rice and 100% Broken Rice, along with associated by-products such as rejection rice and rice bran. The Company follows a combination of manufacturing and trading models to serve its international customers. Through its trading operations, it sources processed rice from external suppliers and supplies it directly to overseas buyers. Its manufacturing activities involve procuring paddy and raw rice and processing them at its own facilities to fulfil specific customer requirements concerning grain quality, size specifications and packaging. The Company mainly exports rice in bulk under third-party brands and provides customised packaging options, including BOPP bags, metallic bags, jumbo bags, PP woven bags and conventional sacks. Manufacturing Infrastructure and Quality Standards The Company operates two rice processing units located in Nagpur, Maharashtra, and Kachchh, Gujarat. Its integrated Nagpur facility has an annual installed processing capacity of 1,63,200 metric tonnes, along with storage infrastructure of 50,000 metric tonnes supported by 23 dedicated silos. The second facility, situated in Kachchh, Gujarat, commenced commercial operations in FY26 and has an installed annual processing capacity of 1,80,000 metric tonnes. Both facilities are equipped with modern machinery and infrastructure for various rice processing operations, including whitening, polishing, grading, destoning, colour sorting and packaging. The Nagpur unit also houses an in-house laboratory to conduct quality checks and monitor product standards. The Company holds several industry-related certifications and registrations, including FSSAI, APEDA and HACCP, and has been recognised as a Three Star Export House by the Government of India. Export Presence With an established international distribution network, the Company has exported its rice products to over 37 countries. Its major export destinations span several regions, including Asia, Africa, Russia and the Middle East. Competitive Strengths Strategically Located and Integrated Manufacturing Facilities. Integrated Trading and Manufacturing Business Model. Third-Party Labelling Services for Overseas Markets. Strong and Long-Standing Customer Relationships. Efficient Supply Chain and Procurement Network. Established Presence in International Export Markets. Diversified Portfolio of Rice Products."
    ],
@@ -141732,7 +141738,7 @@
   },
   "2301": {
    "name": "Utazzo Services",
-   "fetchedAt": "2026-12-29T04:30:36+05:30",
+   "fetchedAt": "2026-12-29T06:44:21+05:30",
    "about": [
     "Incorporated in March 2012, Utazzo Services Limited is a technology-enabled travel services company providing end-to-end holiday planning, corporate travel, MICE (Meetings, Incentives, Conferences & Exhibitions), group tours, visa assistance, travel insurance, and hotel and airline booking solutions. The company operates through an omni-channel model comprising digital booking platforms, experience centers, teleconsultation services, and a trained partner network. Its offerings include customized domestic and international holiday packages, luxury travel, educational tours, corporate travel solutions, thematic travel experiences, and event-based MICE programs. Utazzo serves individual travelers, families, high-net-worth individuals, educational institutions, and corporate clients through a customer-centric and technology-driven approach. Over 40% of bookings come through repeat and referral customers, reflecting strong customer satisfaction and retention. The company is led by an experienced management team with expertise in travel operations, technology integration, and customer service. As of March 31, 2026, the company employed 32 professionals across sales, travel operations, technology, marketing, finance, visa processing, and support functions. Strengths : Technology-enabled omni-channel travel services platform. Strong presence across leisure travel, MICE, corporate travel, and group tours. Over 40% of bookings generated through repeat and referral customers. Diversified customer base across B2C, B2B, and institutional segments. End-to-end travel solutions including visas, insurance, bookings, and concierge services. Strong execution capabilities for large-scale corporate and MICE events. Experienced management team with deep travel industry expertise. Established network of experience centers, travel partners, and global suppliers."
    ],
@@ -143408,11 +143414,27 @@
      "NOMURA TRUST & BANKING CO.LTD.,THE AS THE TRUSTEE OF NOMURA INDIA STOCK MOTHER FUND"
     ],
     "frozenOn": "2026-12-28"
+   },
+   "1629": {
+    "name": "Neptune Holidays",
+    "sme": true,
+    "listedOn": "2026-12-29",
+    "large": 0,
+    "of": 53,
+    "names": [],
+    "frozenOn": "2026-12-29"
+   },
+   "1634": {
+    "name": "Ecofuel Systems India",
+    "sme": true,
+    "listedOn": "2026-12-29",
+    "large": 0,
+    "of": 53,
+    "names": [],
+    "frozenOn": "2026-12-29"
    }
   },
   "covered": [
-   "1629",
-   "1634",
    "1863",
    "1882",
    "1893",
@@ -143604,7 +143626,7 @@
   ]
  },
  "tape": {
-  "asOf": "2026-12-29T04:31:14+05:30",
+  "asOf": "2026-12-29T06:44:46+05:30",
   "dates": [
    "2026-03-27",
    "2026-03-30",
@@ -143809,6 +143831,8 @@
   "names": {
    "Anjali Labtech": "ANJALILAB",
    "Apar Advertisers": "APARADVT",
+   "Ecofuel Systems India": "ECOFUEL",
+   "Neptune Holidays": "NEP",
    "Carlsberg India": "CARLINDIA",
    "Ujin Pharma": "UJINPHARMA",
    "Harit Industries": "HARITIND",
@@ -144064,7 +144088,7 @@
    "Victory Electric Vehicles": "VICTORYEV",
    "E to E Transportation Infrastructure": "E2ERAIL"
   },
-  "n": 256,
+  "n": 258,
   "bse": {
    "dates": [
     "2026-03-27",
@@ -213885,7 +213909,9 @@
    "1680": "2026-12-22",
    "2363": "2026-12-22",
    "2404": "2026-12-22",
-   "2221": "2026-12-24"
+   "2221": "2026-12-24",
+   "1634": "2026-12-29",
+   "1629": "2026-12-29"
   }
  },
  "trackRecords": {
@@ -327911,68 +327937,6 @@
     "releaseDate": "2026-12-15",
     "releaseSrc": "refund",
     "blockedDays": 4,
-    "fundReuse": []
-   },
-   "1634": {
-    "name": "Ecofuel Systems India",
-    "sme": true,
-    "status": "Closed",
-    "open": "2026-12-21",
-    "close": "2026-12-23",
-    "allotment": "2026-12-24",
-    "refund": "2026-12-28",
-    "listing": "2026-12-29",
-    "blocks": {
-     "retail": {
-      "amount": 259200,
-      "shares": 2400,
-      "lots": 2
-     },
-     "snii": {
-      "amount": 259200,
-      "shares": 3600,
-      "lots": 3
-     },
-     "bnii": {
-      "amount": 1036800,
-      "shares": 3600,
-      "lots": 3
-     }
-    },
-    "releaseDate": "2026-12-28",
-    "releaseSrc": "refund",
-    "blockedDays": 5,
-    "fundReuse": []
-   },
-   "1629": {
-    "name": "Neptune Holidays",
-    "sme": true,
-    "status": "Closed",
-    "open": "2026-12-21",
-    "close": "2026-12-23",
-    "allotment": "2026-12-24",
-    "refund": "2026-12-28",
-    "listing": "2026-12-29",
-    "blocks": {
-     "retail": {
-      "amount": 230400,
-      "shares": 3200,
-      "lots": 2
-     },
-     "snii": {
-      "amount": 230400,
-      "shares": 4800,
-      "lots": 3
-     },
-     "bnii": {
-      "amount": 1036800,
-      "shares": 4800,
-      "lots": 3
-     }
-    },
-    "releaseDate": "2026-12-28",
-    "releaseSrc": "refund",
-    "blockedDays": 5,
     "fundReuse": []
    },
    "2417": {
