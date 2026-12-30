@@ -1,6 +1,6 @@
 {
  "meta": {
-  "asOf": "2026-12-30T17:39:05+05:30",
+  "asOf": "2026-12-30T18:16:16+05:30",
   "awaitingData": [
    "ILJIN Electronics",
    "SJVN Green Energy",
@@ -18,7 +18,7 @@
    "Bajaj Energy",
    "Gretex Share Broking"
   ],
-  "label": "30 Dec 2026, 17:39 IST",
+  "label": "30 Dec 2026, 18:16 IST",
   "marketNotes": [
    "9 Sep refresh: Trendlyne MCP attached (7 calls — 8 parent prices at the 8 Sep close, SAST logs for RELIANCE, COALINDIA, EDELWEISS, HEROMOTOCO). Collector feed still unconfigured. Superinvestor move prices and the quota pipeline are carried from 8 Sep.",
    "Six mainboard issues opened today (ARCIL, LCC Projects, Karamtara, Rentomojo, Manipal Payment, Steamhouse) plus SME Amtech Esters, Vinod Texworld and Infrax Renewable. Pranav Constructions and Apana Logistics close today; Qualiance International closed 8 Sep and lists 11 Sep.",
@@ -39,12 +39,13 @@
   ],
   "quotaSourceNote": "Quota pipeline fully re-verified 7 Sep 2026 (Monday sweep: every approved/DRHP/awaited row, last-10-day search, plus a new-filing search for listed-parent subsidiaries) against dated reports (Business Standard, Business Today, Moneycontrol, ET, Upstox, SEBI/BSE filings); source links on each row.",
   "unresolved": [
-   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics",
    "[gmp] gmp: no grey-market print found for open issue Oswal Cables",
    "[gmp] gmp: no grey-market print found for open issue Shriram Food Industry",
    "[gmp] gmp: no grey-market print found for open issue Conceptia Technologies",
    "[gmp] gmp: no grey-market print found for open issue Utazzo Services",
-   "[subscription] subscription missing for Utazzo Services — check NSE/BSE ids on the row"
+   "[subscription] subscription missing for Utazzo Services — check NSE/BSE ids on the row",
+   "[planner] [planner] NDR InvIT Trust InvIT: listing is 2026-12-30 on the record, 2026-12-31 on report 554",
+   "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics"
   ]
  },
  "expected": [
@@ -198,6 +199,26 @@
    "window": null
   },
   {
+   "name": "Straive",
+   "window": null,
+   "stage": "DRHP filed 30 Dec 2026",
+   "sizeCr": null,
+   "sizeText": "DRHP 30 Dec",
+   "note": null,
+   "parent": null,
+   "sources": [
+    "https://www.sebi.gov.in/filings/public-issues/dec-2026/straive-limited-drhp_106545.html"
+   ],
+   "auto": true,
+   "lastFiling": {
+    "register": "DRHP",
+    "kind": "DRHP",
+    "date": "2026-12-30",
+    "title": "Straive Limited - DRHP Straive Limited- Draft Abridged Prospectus",
+    "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/straive-limited-drhp_106545.html"
+   }
+  },
+  {
    "name": "Battery Smart",
    "window": null,
    "stage": "DRHP filed 29 Dec 2026",
@@ -215,6 +236,26 @@
     "date": "2026-12-29",
     "title": "Battery Smart Limited - DRHP Battery Smart Limited - Draft Abridged Prospectus",
     "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/battery-smart-limited-drhp_106505.html"
+   }
+  },
+  {
+   "name": "FarEye Technologies",
+   "window": null,
+   "stage": "DRHP filed 28 Dec 2026",
+   "sizeCr": null,
+   "sizeText": "DRHP 28 Dec",
+   "note": null,
+   "parent": null,
+   "sources": [
+    "https://www.sebi.gov.in/filings/public-issues/dec-2026/fareye-technologies-limited-drhp_106536.html"
+   ],
+   "auto": true,
+   "lastFiling": {
+    "register": "DRHP",
+    "kind": "DRHP",
+    "date": "2026-12-28",
+    "title": "FarEye Technologies Limited - DRHP FarEye Technologies Limited - Draft Abridged Prospectus",
+    "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/fareye-technologies-limited-drhp_106536.html"
    }
   },
   {
@@ -816,46 +857,6 @@
     "date": "2026-10-05",
     "title": "PCI INFRAPROJECTS LIMITED – Draft Abridged Prospectus",
     "url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/pci-infraprojects-limited-drhp_104989.html"
-   }
-  },
-  {
-   "name": "Anarock Property Consultants",
-   "window": null,
-   "stage": "DRHP filed 5 Oct 2026",
-   "sizeCr": null,
-   "sizeText": "DRHP 5 Oct",
-   "note": null,
-   "parent": null,
-   "sources": [
-    "https://www.sebi.gov.in/filings/public-issues/oct-2026/anarock-property-consultants-limited-drhp_104988.html"
-   ],
-   "auto": true,
-   "lastFiling": {
-    "register": "DRHP",
-    "kind": "Prospectus",
-    "date": "2026-10-05",
-    "title": "Anarock Property Consultants Limited – Draft Abridged Prospectus",
-    "url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/anarock-property-consultants-limited-drhp_104988.html"
-   }
-  },
-  {
-   "name": "Electromech Infraprojects",
-   "window": null,
-   "stage": "DRHP filed 5 Oct 2026",
-   "sizeCr": null,
-   "sizeText": "DRHP 5 Oct",
-   "note": null,
-   "parent": null,
-   "sources": [
-    "https://www.sebi.gov.in/filings/public-issues/oct-2026/electromech-infraprojects-limited-drhp_105027.html"
-   ],
-   "auto": true,
-   "lastFiling": {
-    "register": "DRHP",
-    "kind": "Prospectus",
-    "date": "2026-10-05",
-    "title": "Electromech Infraprojects Limited - Draft Abridged Prospectus",
-    "url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/electromech-infraprojects-limited-drhp_105027.html"
    }
   }
  ],
@@ -1998,7 +1999,7 @@
   "NDR InvIT Trust InvIT": {
    "shares": 103,
    "price": 145.0,
-   "listDate": "2026-12-31"
+   "listDate": "2026-12-30"
   },
   "Neptune Holidays": {
    "shares": 1600,
@@ -2061,7 +2062,7 @@
    "name": "NDR InvIT Trust InvIT",
    "slug": "ndr-invit-trust-invit",
    "type": "Mainboard",
-   "status": "Closed",
+   "status": "Listed",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "allotment": "2026-12-28",
@@ -2197,7 +2198,7 @@
    },
    "listingPrice": 138.99,
    "listingGainPct": 2.2,
-   "currentPrice": 132.05,
+   "currentPrice": 132.21,
    "sources": [
     "InvestorGain IPO list"
    ],
@@ -2340,7 +2341,7 @@
    },
    "listingPrice": 105.0,
    "listingGainPct": 7.14,
-   "currentPrice": 96.03,
+   "currentPrice": 97.11,
    "sources": [
     "InvestorGain IPO list"
    ],
@@ -2499,7 +2500,7 @@
    },
    "listingPrice": 153.0,
    "listingGainPct": 7.75,
-   "currentPrice": 144.33,
+   "currentPrice": 143.38,
    "sources": [
     "InvestorGain IPO list"
    ],
@@ -2629,14 +2630,12 @@
    "gmpPct": 7.55,
    "gmpTrend": "flat",
    "sub": {
-    "qib": 1.46,
-    "nii": 14.59,
-    "bnii": 14.89,
-    "snii": 13.99,
-    "retail": 5.09,
-    "total": 6.09,
-    "asOf": "2026-12-30T17:39:03+05:30",
-    "src": "narada"
+    "qib": 1.44,
+    "nii": 14.01,
+    "retail": 4.89,
+    "total": 5.89,
+    "asOf": "2026-12-30T18:09:00+05:30",
+    "src": "nse"
    },
    "shareholderQuota": {
     "flag": false,
@@ -2654,7 +2653,7 @@
    "igId": "1942",
    "bseIpoNo": "8173",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-30T17:38:55+05:30",
+   "igFetchedAt": "2026-12-30T18:14:25+05:30",
    "refund": "2027-01-01",
    "sector": "Cables - Electricals",
    "anchorShares": 12311365,
@@ -2726,7 +2725,7 @@
     },
     "nii": {
      "reserved": 3118,
-     "received": 20216,
+     "received": 20220,
      "reservedSrc": "narada"
     },
     "bnii": {
@@ -2736,20 +2735,20 @@
     },
     "snii": {
      "reserved": 1039,
-     "received": 14137,
+     "received": 14141,
      "reservedSrc": "rhp=narada"
     },
     "retail": {
      "reserved": 101867,
-     "received": 454077,
+     "received": 454275,
      "reservedSrc": "rhp=narada"
     },
     "total": {
      "reserved": 8312563,
-     "received": 474363,
+     "received": 474565,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-30T17:39:03+05:30"
+    "asOf": "2026-12-30T18:14:32+05:30"
    }
   },
   {
@@ -2773,13 +2772,11 @@
    "sub": {
     "qib": 23.03,
     "nii": 24.68,
-    "bnii": 29.97,
-    "snii": 14.1,
     "retail": 7.34,
-    "employee": 9.24,
     "total": 12.51,
-    "asOf": "2026-12-30T17:39:04+05:30",
-    "src": "narada"
+    "employee": 9.24,
+    "asOf": "2026-12-30T18:12:00+05:30",
+    "src": "nse"
    },
    "shareholderQuota": {
     "flag": false,
@@ -2797,7 +2794,7 @@
    "igId": "1893",
    "bseIpoNo": "8174",
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-30T17:38:55+05:30",
+   "igFetchedAt": "2026-12-30T18:14:25+05:30",
    "refund": "2027-01-01",
    "sector": "Other Food Products",
    "anchorShares": 0,
@@ -2903,7 +2900,7 @@
      "received": 460804,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-30T17:39:04+05:30"
+    "asOf": "2026-12-30T18:14:38+05:30"
    }
   },
   {
@@ -2927,12 +2924,10 @@
    "sub": {
     "qib": 1.64,
     "nii": 36.42,
-    "bnii": 42.58,
-    "snii": 24.11,
     "retail": 7.85,
     "total": 12.2,
-    "asOf": "2026-12-30T17:39:04+05:30",
-    "src": "narada"
+    "asOf": "2026-12-30T18:12:00+05:30",
+    "src": "nse"
    },
    "shareholderQuota": {
     "flag": false,
@@ -2952,7 +2947,7 @@
    "bseScripCode": null,
    "gmpSrc": "ipowatch",
    "gmpWitness": null,
-   "igFetchedAt": "2026-12-30T17:38:55+05:30",
+   "igFetchedAt": "2026-12-30T18:14:25+05:30",
    "sector": "Software Products",
    "anchorShares": 4857450,
    "logo": "transline-technologies-logo.png",
@@ -3023,7 +3018,7 @@
     },
     "nii": {
      "reserved": 3098,
-     "received": 41975,
+     "received": 41976,
      "reservedSrc": "narada"
     },
     "bnii": {
@@ -3033,20 +3028,20 @@
     },
     "snii": {
      "reserved": 1032,
-     "received": 24331,
+     "received": 24332,
      "reservedSrc": "rhp"
     },
     "retail": {
      "reserved": 101196,
-     "received": 695150,
+     "received": 695527,
      "reservedSrc": "rhp"
     },
     "total": {
      "reserved": 3342595,
-     "received": 737241,
+     "received": 737619,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-30T17:39:04+05:30"
+    "asOf": "2026-12-30T18:14:39+05:30"
    }
   }
  ],
@@ -4277,12 +4272,12 @@
    "gmpTrend": "flat",
    "sub": {
     "qib": 239.27,
-    "nii": 1997.08,
+    "nii": 1997.13,
     "bnii": 2453.1,
-    "snii": 1085.05,
-    "retail": 1076.6,
-    "total": 1037.39,
-    "asOf": "2026-12-30T17:39:04+05:30",
+    "snii": 1085.21,
+    "retail": 1077.1,
+    "total": 1037.65,
+    "asOf": "2026-12-30T18:14:39+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -4301,7 +4296,7 @@
    "igId": "2488",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-30T17:38:55+05:30",
+   "igFetchedAt": "2026-12-30T18:14:25+05:30",
    "refund": "2027-01-01",
    "sector": "Aerospace & Defense",
    "anchorShares": 736000,
@@ -4365,7 +4360,7 @@
     },
     "nii": {
      "reserved": 78,
-     "received": 72162,
+     "received": 72166,
      "reservedSrc": "narada"
     },
     "bnii": {
@@ -4375,20 +4370,20 @@
     },
     "snii": {
      "reserved": 26,
-     "received": 26157,
+     "received": 26161,
      "reservedSrc": "narada"
     },
     "retail": {
      "reserved": 271,
-     "received": 291758,
+     "received": 291893,
      "reservedSrc": "narada"
     },
     "total": {
      "reserved": 657,
-     "received": 364019,
+     "received": 364158,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-30T17:39:04+05:30"
+    "asOf": "2026-12-30T18:14:39+05:30"
    }
   },
   {
@@ -4426,7 +4421,7 @@
    "igId": "2301",
    "bseIpoNo": null,
    "bseScripCode": null,
-   "igFetchedAt": "2026-12-30T17:38:55+05:30",
+   "igFetchedAt": "2026-12-30T18:14:25+05:30",
    "refund": "2027-01-01",
    "sector": "Tour, Travel Related Services",
    "anchorShares": 0,
@@ -19328,26 +19323,21 @@
  ],
  "flows": {
   "latest": {
-   "date": "2026-12-29",
-   "fiiNetCr": 4731.02,
-   "diiNetCr": -2094.09,
+   "date": "2026-12-30",
+   "fiiNetCr": -369.08,
+   "diiNetCr": 2479.38,
    "previousDay": {
-    "date": "2026-12-28",
-    "fiiNetCr": 1297.94,
-    "diiNetCr": -441.85
+    "date": "2026-12-29",
+    "fiiNetCr": 4731.02,
+    "diiNetCr": -2094.09
    },
    "source": "NSE provisional",
-   "fiiBuyCr": 13090.16,
-   "fiiSellCr": 8359.14,
-   "diiBuyCr": 14085.27,
-   "diiSellCr": 16179.36
+   "fiiBuyCr": 13379.39,
+   "fiiSellCr": 13748.47,
+   "diiBuyCr": 43576.54,
+   "diiSellCr": 41097.16
   },
   "history": [
-   [
-    "2026-10-29",
-    -943.6,
-    1924.41
-   ],
    [
     "2026-10-30",
     3598.54,
@@ -19542,6 +19532,11 @@
     "2026-12-29",
     4731.02,
     -2094.09
+   ],
+   [
+    "2026-12-30",
+    -369.08,
+    2479.38
    ]
   ],
   "monthly": [
@@ -19619,18 +19614,18 @@
     },
     {
      "m": "2026-12",
-     "fii": -528.21,
-     "dii": 33479.05,
-     "n": 18,
+     "fii": -897.29,
+     "dii": 35958.43,
+     "n": 19,
      "fiiUp": 11,
-     "diiUp": 12,
+     "diiUp": 13,
      "from": "2026-12-03",
-     "to": "2026-12-29"
+     "to": "2026-12-30"
     }
    ],
    "nsdl": {
-    "asOf": "2026-12-29",
-    "checkedAt": "2026-12-30T07:56:44+00:00",
+    "asOf": "2026-12-30",
+    "checkedAt": "2026-12-30T12:46:13+00:00",
     "years": [
      [
       "2015-16",
@@ -19678,7 +19673,7 @@
      ],
      [
       "2026-27",
-      25352.0
+      29794.0
      ]
     ],
     "since": "1992-93",
@@ -19730,14 +19725,14 @@
      ],
      [
       "2026-12",
-      32887.0
+      37329.0
      ]
     ],
-    "ytd": -105769.0,
+    "ytd": -101327.0,
     "primary": {
      "month": "2026-12",
-     "net": 14894.02,
-     "days": 20,
+     "net": 16414.9,
+     "days": 21,
      "top": {
       "date": "2026-12-21",
       "net": 3387.46
@@ -19843,11 +19838,16 @@
       "2026-12-29",
       2220.33,
       50.84
+     ],
+     [
+      "2026-12-30",
+      2921.26,
+      1520.88
      ]
     ]
    },
    "facts": [
-    "Financial year 2026-27 so far: +₹25,352 Cr"
+    "Financial year 2026-27 so far: +₹29,794 Cr"
    ]
   }
  },
@@ -100263,76 +100263,73 @@
   ]
  },
  "integrity": {
-  "asOf": "2026-12-30T17:39:05+05:30",
+  "asOf": "2026-12-30T18:16:16+05:30",
   "checks": [
+   {
+    "area": "calendar",
+    "method": "investorgain:ok",
+    "status": "ok",
+    "asOf": "2026-12-30T18:14:23+05:30",
+    "elapsed": 4.34,
+    "calls": 5,
+    "note": "investorgain list=5 carried=8 +nse=4 +bse=3 exchange-only=0: 7 mainboard, 6 sme; 5 open, 0 upcoming",
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
+   },
    {
     "area": "gmp",
     "method": "investorgain:changed, ipowatch:ok",
     "status": "ok",
     "asOf": null,
-    "elapsed": 2.38,
+    "elapsed": 1.96,
     "calls": 2,
     "note": "gmp: 1 board rows patched via ipowatch; 5 active, 1 of them matched",
-    "lastOk": "2026-12-30T17:39:05+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30"
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "details",
     "method": "investorgain:ok",
     "status": "ok",
-    "asOf": "2026-12-30T17:38:55+05:30",
-    "elapsed": 6.33,
+    "asOf": "2026-12-30T18:14:25+05:30",
+    "elapsed": 5.33,
     "calls": 5,
     "note": "5 records fetched for 12 identified listings (0 without an id); 0 anchor books updated, 136 on file",
-    "lastOk": "2026-12-30T17:39:05+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30"
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "subscription",
-    "method": "narada:ok",
+    "method": "narada+nse:ok",
     "status": "ok",
-    "asOf": "2026-12-30T17:39:05+05:30",
-    "elapsed": 3.41,
+    "asOf": "2026-12-30T18:14:45+05:30",
+    "elapsed": 14.09,
     "calls": 10,
-    "note": "4/5 rows patched via narada; no subscription for: Utazzo Services; nse blocked; used fallbacks",
-    "lastOk": "2026-12-30T17:39:05+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30"
-   },
-   {
-    "area": "calendar",
-    "method": "investorgain:ok",
-    "status": "ok",
-    "asOf": "2026-12-30T13:25:04+05:30",
-    "elapsed": 4.52,
-    "calls": 5,
-    "note": "investorgain list=6 carried=7 +nse=4 +bse=3 exchange-only=0: 7 mainboard, 6 sme; 5 open, 0 upcoming",
-    "lastOk": "2026-12-30T13:26:48+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30",
-    "carried": true
+    "note": "4/5 rows patched via narada, nse; no subscription for: Utazzo Services",
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "listings",
     "method": "yahoo:ok",
     "status": "ok",
     "asOf": "2026-12-30",
-    "elapsed": 12.37,
+    "elapsed": 12.81,
     "calls": 0,
-    "note": "27 names priced, 0 moved to recent, 27 history points",
-    "lastOk": "2026-12-30T13:26:48+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30",
-    "carried": true
+    "note": "27 names priced, 0 moved to recent, 0 history points",
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "history",
     "method": "investorgain-566:ok, investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-30",
-    "elapsed": 2.95,
+    "elapsed": 2.92,
     "calls": 2,
     "note": "1462 listings since 2022 (1020 SME); fetched 2026: 359; QIB on file for 143 of 442 mainboard issues; shareholder-quota books frozen for 1",
-    "lastOk": "2026-12-30T13:26:48+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "tape",
@@ -100341,142 +100338,130 @@
     "asOf": "2026-12-29",
     "elapsed": 0.01,
     "calls": 0,
-    "note": "262 listings with an NSE symbol; 0 NSE file(s) read, 0 closes added; 185 trading days on file, 0 still to fill · 97 BSE-only listings; 0 BSE file(s) read, 0 closes added, 185 days on file",
-    "lastOk": "2026-12-30T13:26:48+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30",
-    "carried": true
+    "note": "263 listings with an NSE symbol; 0 NSE file(s) read, 0 closes added; 185 trading days on file, 0 still to fill · 97 BSE-only listings; 0 BSE file(s) read, 0 closes added, 185 days on file",
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "anchorbook",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-30",
-    "elapsed": 0.0,
-    "calls": 0,
-    "note": "0 anchor books read (0 without an anchor table, 0 failed); 960 on file, 589 partial (feed gave only the first names); 0 of 1462 listings still to fetch",
-    "lastOk": "2026-12-30T13:26:48+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30",
-    "carried": true
+    "elapsed": 1.05,
+    "calls": 1,
+    "note": "1 anchor books read (0 without an anchor table, 0 failed); 961 on file, 589 partial (feed gave only the first names); 0 of 1463 listings still to fetch",
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "evidence",
     "method": "computed:ok",
     "status": "ok",
     "asOf": "2026-12-30",
-    "elapsed": 0.12,
+    "elapsed": 0.13,
     "calls": 0,
-    "note": "track records: 960 of 960 anchor books have an outcome; 1001 of 1606 investors with 2+; 1462 listings; windows: mainboard 144, SME 225; 4 warnings",
-    "lastOk": "2026-12-30T13:26:48+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30",
-    "carried": true
+    "note": "track records: 960 of 961 anchor books have an outcome; 1001 of 1606 investors with 2+; 1462 listings; windows: mainboard 144, SME 225; 4 warnings",
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "players",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-30",
-    "elapsed": 40.71,
+    "elapsed": 39.74,
     "calls": 54,
-    "note": "53 of 2832 anchor investors read (0 failed); names found for 3 of 7 unlisted issues",
-    "lastOk": "2026-12-30T13:26:48+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30",
-    "carried": true
+    "note": "53 of 2832 anchor investors read (0 failed); names found for 2 of 6 unlisted issues",
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "parents",
     "method": "yahoo:ok",
     "status": "ok",
     "asOf": "2026-12-30",
-    "elapsed": 9.75,
+    "elapsed": 10.07,
     "calls": 0,
     "note": "5/5 parent prices; 31/35 investor stocks priced",
-    "lastOk": "2026-12-30T13:26:48+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "filings",
     "method": "bse_ann:ok, sebi:ok, nse_ann:ok",
     "status": "ok",
     "asOf": "2026-12-30",
-    "elapsed": 5.61,
+    "elapsed": 7.41,
     "calls": 7,
-    "note": "bse_ann: feed of 7805 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: 2171 announcements scanned, 1 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 41 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 12 leads held; 18 rows patched, 15 kept previous stage",
-    "lastOk": "2026-12-30T13:26:48+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30",
-    "carried": true
+    "note": "bse_ann: feed of 12472 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: 2465 announcements scanned, 1 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 41 names; 2 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 12 leads held; 18 rows patched, 15 kept previous stage",
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "planner",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-30",
-    "elapsed": 3.2,
+    "elapsed": 3.48,
     "calls": 4,
-    "note": "166 events 2026-12-23..2027-02-13, 7 issues with terms, 9 from the report only",
-    "lastOk": "2026-12-30T13:26:48+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30",
-    "carried": true
+    "note": "166 events 2026-12-23..2027-02-13, 6 issues with terms, 9 from the report only, 1 date conflicts (the record's day stands)",
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "offers",
     "method": "bse:ok",
     "status": "ok",
     "asOf": "2026-12-30",
-    "elapsed": 3.19,
+    "elapsed": 4.29,
     "calls": 3,
     "note": "bse rows=19: 9 rights, 17 buybacks, 0 ofs, 1 ncd; 19 refreshed, 0 new, 0 closed windows dropped",
-    "lastOk": "2026-12-30T13:26:48+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "flows",
     "method": "nse:ok",
     "status": "ok",
-    "asOf": "2026-12-29",
-    "elapsed": 5.53,
+    "asOf": "2026-12-30",
+    "elapsed": 5.48,
     "calls": 4,
-    "note": "2026-12-29 already in history; nsdl to 2026-12-29: 12 months, 12 years; FII +4,731 / DII -2,094 Cr",
-    "lastOk": "2026-12-30T13:26:48+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30",
-    "carried": true
+    "note": "appended 2026-12-30; nsdl to 2026-12-30: 12 months, 12 years; FII -369 / DII +2,479 Cr",
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "deals",
     "method": "nsearchives:ok",
     "status": "ok",
-    "asOf": "2026-12-29",
-    "elapsed": 2.21,
+    "asOf": "2026-12-30",
+    "elapsed": 1.86,
     "calls": 4,
-    "note": "bulk.csv: 206 deals; block.csv: NO RECORDS; 0 tracked-investor deals of 206; 13 patterns; BSE bulk: 63 deals, 11 in this year's listings; BSE block: 2 deals, 2 in this year's listings; listing deals: 51 of today's 206 deals are in this year's listings (12 stocks); 1442 kept over 60 days; 261 of 359 listings have an NSE symbol; 278 with a BSE code",
-    "lastOk": "2026-12-30T13:26:48+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30",
-    "carried": true
+    "note": "bulk.csv: 172 deals; block.csv: 6 deals; 0 tracked-investor deals of 178; 13 patterns; BSE bulk: 63 deals, 11 in this year's listings; BSE block: 2 deals, 2 in this year's listings; listing deals: 77 of today's 178 deals are in this year's listings (12 stocks); 1504 kept over 60 days; 262 of 360 listings have an NSE symbol; 279 with a BSE code",
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "news",
     "method": "rss:ok",
     "status": "ok",
     "asOf": "2026-12-29T20:01:22+05:30",
-    "elapsed": 1.33,
+    "elapsed": 0.69,
     "calls": 3,
     "note": "business-standard: blocked — HTTP 403; economic-times: 1/50 primary-market items; moneycontrol-ipo: 0/4 primary-market items; 1 fresh, 25 kept",
-    "lastOk": "2026-12-30T13:26:48+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "logos",
     "method": "none:ok",
     "status": "ok",
     "asOf": "2026-12-30",
-    "elapsed": 0.01,
+    "elapsed": 0.0,
     "calls": 0,
     "note": "126 logos on file; none to fetch",
-    "lastOk": "2026-12-30T13:26:48+05:30",
-    "dueBy": "2026-12-30T18:58:00+05:30",
-    "carried": true
+    "lastOk": "2026-12-30T18:16:16+05:30",
+    "dueBy": "2026-12-31T07:28:00+05:30"
    },
    {
     "area": "research layer",
@@ -100488,7 +100473,7 @@
     "area": "run",
     "method": "collector",
     "status": "ok",
-    "note": "12s, 17 calls, 3/3 modules ok"
+    "note": "117s, 104 calls, 18/18 modules ok"
    }
   ],
   "discrepancies": [
@@ -102032,27 +102017,27 @@
   "prices": {
    "IEX": {
     "symbol": "IEX",
-    "value": 105.57,
+    "value": 104.27,
     "asOf": "2026-12-30"
    },
    "NLC India": {
     "symbol": "NLCINDIA",
-    "value": 207.0,
+    "value": 206.25,
     "asOf": "2026-12-30"
    },
    "Coal India": {
     "symbol": "COALINDIA",
-    "value": 379.45,
+    "value": 385.0,
     "asOf": "2026-12-30"
    },
    "Amber Enterprises": {
     "symbol": "AMBER",
-    "value": 6111.5,
+    "value": 6090.0,
     "asOf": "2026-12-30"
    },
    "SJVN": {
     "symbol": "SJVN",
-    "value": 57.88,
+    "value": 57.91,
     "asOf": "2026-12-30"
    },
    "Tata Motors": {
@@ -102062,127 +102047,127 @@
    },
    "Reliance Industries": {
     "symbol": "RELIANCE",
-    "value": 1215.1,
+    "value": 1220.7,
     "asOf": "2026-12-30"
    },
    "LIC": {
     "symbol": "LICI",
-    "value": 391.2,
+    "value": 388.5,
     "asOf": "2026-12-30"
    },
    "NHPC": {
     "symbol": "NHPC",
-    "value": 76.33,
+    "value": 78.53,
     "asOf": "2026-12-30"
    },
    "ONGC": {
     "symbol": "ONGC",
-    "value": 213.25,
+    "value": 219.55,
     "asOf": "2026-12-30"
    },
    "HDFC Bank": {
     "symbol": "HDFCBANK",
-    "value": 835.4,
+    "value": 831.8,
     "asOf": "2026-12-30"
    },
    "Kotak Mahindra Bank": {
     "symbol": "KOTAKBANK",
-    "value": 517.3,
+    "value": 506.3,
     "asOf": "2026-12-30"
    },
    "Axis Bank": {
     "symbol": "AXISBANK",
-    "value": 1386.9,
+    "value": 1395.5,
     "asOf": "2026-12-30"
    },
    "Bajaj Finserv": {
     "symbol": "BAJAJFINSV",
-    "value": 1811.3,
+    "value": 1819.7,
     "asOf": "2026-12-30"
    },
    "Info Edge": {
     "symbol": "NAUKRI",
-    "value": 1134.7,
+    "value": 1136.6,
     "asOf": "2026-12-30"
    },
    "Bajaj Hindusthan Sugar": {
     "symbol": "BAJAJHIND",
-    "value": 15.53,
+    "value": 15.5,
     "asOf": "2026-12-30"
    },
    "Gretex Corporate Services": {
     "symbol": "GRETEX",
     "value": 232.75,
-    "asOf": "2026-12-28"
+    "asOf": "2026-12-29"
    },
    "Gaudium IVF and Women Health": {
     "symbol": "GAUDIUMIVF",
-    "value": 81.5,
+    "value": 81.02,
     "asOf": "2026-12-30"
    },
    "Symbiotec Pharmalab": {
     "symbol": "SYMBIOTEC",
-    "value": 1721.9,
+    "value": 1737.2,
     "asOf": "2026-12-30"
    },
    "Tempsens Instruments": {
     "symbol": "TEMPSENS",
-    "value": 592.05,
+    "value": 579.95,
     "asOf": "2026-12-30"
    },
    "Milky Mist Dairy Food": {
     "symbol": "MILKYMIST",
-    "value": 310.45,
+    "value": 311.95,
     "asOf": "2026-12-30"
    },
    "Shiprocket": {
     "symbol": "SHIPROCKET",
-    "value": 112.23,
+    "value": 111.18,
     "asOf": "2026-12-30"
    },
    "ESDS Software Solution": {
     "symbol": "ESDS",
-    "value": 1000.8,
+    "value": 1005.6,
     "asOf": "2026-12-30"
    },
    "Dhoot Transmission": {
     "symbol": "DHOOTTRANS",
-    "value": 1898.4,
+    "value": 1938.5,
     "asOf": "2026-12-30"
    },
    "Molbio Diagnostics": {
     "symbol": "MOLBIO",
-    "value": 1450.3,
+    "value": 1448.2,
     "asOf": "2026-12-30"
    },
    "Lumino Industries": {
     "symbol": "LUMINO",
-    "value": 79.85,
+    "value": 80.74,
     "asOf": "2026-12-30"
    },
    "SBI Funds Management": {
     "symbol": "SBIFUNDS",
-    "value": 496.0,
+    "value": 493.7,
     "asOf": "2026-12-30"
    },
    "Caliber Mining and Logistics": {
     "symbol": "CMLL",
-    "value": 534.2,
+    "value": 529.1,
     "asOf": "2026-12-30"
    },
    "Indo-MIM": {
     "symbol": "INDOMIM",
-    "value": 1486.2,
+    "value": 1502.2,
     "asOf": "2026-12-30"
    },
    "Behari Lal Engineering": {
     "symbol": "BLEL",
-    "value": 366.9,
+    "value": 365.95,
     "asOf": "2026-12-30"
    },
    "Purple Style Labs (upcoming, not yet listed)": {
     "symbol": "PERNIASPOP",
-    "value": 464.6,
+    "value": 476.15,
     "asOf": "2026-12-30"
    },
    "Ashutosh Fibre (upcoming)": {
@@ -102192,7 +102177,7 @@
    },
    "Sahajanand Medical Technologies (upcoming)": {
     "symbol": "SMT",
-    "value": 661.75,
+    "value": 638.85,
     "asOf": "2026-12-30"
    },
    "Indo SMC": {
@@ -102209,6 +102194,1060 @@
    }
   },
   "listingDeals": [
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "HRTI PRIVATE LIMITED",
+    "side": "SELL",
+    "qty": 262566.0,
+    "price": 189.97,
+    "valueCr": 4.99,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 24.2
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "RAJESHKUMAR VELISHOJU",
+    "side": "SELL",
+    "qty": 384484.0,
+    "price": 191.38,
+    "valueCr": 7.36,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.1
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "SHARE INDIA SECURITIES LIMITED",
+    "side": "SELL",
+    "qty": 429660.0,
+    "price": 192.87,
+    "valueCr": 8.29,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 26.1
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
+    "side": "SELL",
+    "qty": 547352.0,
+    "price": 195.78,
+    "valueCr": 10.72,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 28.0
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "IRAGE BROKING SERVICES LLP",
+    "side": "SELL",
+    "qty": 732146.0,
+    "price": 192.62,
+    "valueCr": 14.1,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.9
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "PLUSWEALTH CAPITAL MANAGEMENT LLP",
+    "side": "SELL",
+    "qty": 749436.0,
+    "price": 192.24,
+    "valueCr": 14.41,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.6
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "J4S FINANCIAL SOLUTIONS LLP",
+    "side": "SELL",
+    "qty": 862892.0,
+    "price": 192.39,
+    "valueCr": 16.6,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.7
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+    "side": "SELL",
+    "qty": 917020.0,
+    "price": 192.97,
+    "valueCr": 17.7,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 26.1
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+    "side": "SELL",
+    "qty": 930530.0,
+    "price": 191.93,
+    "valueCr": 17.86,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.4
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "MARWADI SHARES AND FINANCE LTD.",
+    "side": "SELL",
+    "qty": 971945.0,
+    "price": 191.54,
+    "valueCr": 18.62,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.2
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+    "side": "SELL",
+    "qty": 1096311.0,
+    "price": 193.43,
+    "valueCr": 21.21,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 26.4
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "ALPHAGREP SECURITIES PRIVATE LIMITED",
+    "side": "SELL",
+    "qty": 1271168.0,
+    "price": 191.58,
+    "valueCr": 24.35,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.2
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+    "side": "SELL",
+    "qty": 1724038.0,
+    "price": 193.86,
+    "valueCr": 33.42,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 26.7
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "ALGOCORE TRADING LLP",
+    "side": "SELL",
+    "qty": 1932245.0,
+    "price": 192.28,
+    "valueCr": 37.15,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.7
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "BLITZQUANT RESEARCH LLP",
+    "side": "SELL",
+    "qty": 2084009.0,
+    "price": 193.3,
+    "valueCr": 40.28,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 26.3
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "PLUTUS WEALTH MANAGEMENT LLP",
+    "side": "SELL",
+    "qty": 2184184.0,
+    "price": 192.39,
+    "valueCr": 42.02,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.7
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "QE SECURITIES LLP",
+    "side": "SELL",
+    "qty": 2224087.0,
+    "price": 192.39,
+    "valueCr": 42.79,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.7
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "MICROCURVES TRADING PRIVATE LIMITED",
+    "side": "SELL",
+    "qty": 3187704.0,
+    "price": 192.35,
+    "valueCr": 61.32,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.7
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "RAJESHKUMAR VELISHOJU",
+    "side": "BUY",
+    "qty": 374835.0,
+    "price": 191.22,
+    "valueCr": 7.17,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.0
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "HRTI PRIVATE LIMITED",
+    "side": "BUY",
+    "qty": 388888.0,
+    "price": 197.23,
+    "valueCr": 7.67,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 28.9
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "SHARE INDIA SECURITIES LIMITED",
+    "side": "BUY",
+    "qty": 544460.0,
+    "price": 194.53,
+    "valueCr": 10.59,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 27.1
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
+    "side": "BUY",
+    "qty": 609241.0,
+    "price": 195.74,
+    "valueCr": 11.93,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 27.9
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "PLUSWEALTH CAPITAL MANAGEMENT LLP",
+    "side": "BUY",
+    "qty": 749436.0,
+    "price": 192.19,
+    "valueCr": 14.4,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.6
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "J4S FINANCIAL SOLUTIONS LLP",
+    "side": "BUY",
+    "qty": 862892.0,
+    "price": 192.31,
+    "valueCr": 16.59,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.7
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+    "side": "BUY",
+    "qty": 926236.0,
+    "price": 191.79,
+    "valueCr": 17.76,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.4
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "IRAGE BROKING SERVICES LLP",
+    "side": "BUY",
+    "qty": 923497.0,
+    "price": 194.03,
+    "valueCr": 17.92,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 26.8
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+    "side": "BUY",
+    "qty": 928640.0,
+    "price": 193.08,
+    "valueCr": 17.93,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 26.2
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "MARWADI SHARES AND FINANCE LTD.",
+    "side": "BUY",
+    "qty": 971945.0,
+    "price": 193.16,
+    "valueCr": 18.77,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 26.2
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+    "side": "BUY",
+    "qty": 1096267.0,
+    "price": 193.23,
+    "valueCr": 21.18,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 26.3
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "ALPHAGREP SECURITIES PRIVATE LIMITED",
+    "side": "BUY",
+    "qty": 1270228.0,
+    "price": 191.6,
+    "valueCr": 24.34,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.2
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+    "side": "BUY",
+    "qty": 1705464.0,
+    "price": 193.05,
+    "valueCr": 32.92,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 26.2
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "ALGOCORE TRADING LLP",
+    "side": "BUY",
+    "qty": 1932245.0,
+    "price": 192.39,
+    "valueCr": 37.17,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.7
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "QE SECURITIES LLP",
+    "side": "BUY",
+    "qty": 2010732.0,
+    "price": 194.39,
+    "valueCr": 39.09,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 27.1
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "BLITZQUANT RESEARCH LLP",
+    "side": "BUY",
+    "qty": 2083977.0,
+    "price": 193.19,
+    "valueCr": 40.26,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 26.3
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "PLUTUS WEALTH MANAGEMENT LLP",
+    "side": "BUY",
+    "qty": 2181033.0,
+    "price": 192.3,
+    "valueCr": 41.94,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.7
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "UJINPHARMA",
+    "stock": "Ujin Pharma",
+    "client": "MICROCURVES TRADING PRIVATE LIMITED",
+    "side": "BUY",
+    "qty": 3187281.0,
+    "price": 192.33,
+    "valueCr": 61.3,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-24",
+    "daysSinceListing": 6,
+    "issuePrice": 153.0,
+    "vsIssuePct": 25.7
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "TECHNOCRAF",
+    "stock": "Technocraft Ventures",
+    "client": "HRTI PRIVATE LIMITED",
+    "side": "SELL",
+    "qty": 134001.0,
+    "price": 439.09,
+    "valueCr": 5.88,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-08-14",
+    "daysSinceListing": 138,
+    "issuePrice": 212.0,
+    "vsIssuePct": 107.1
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "TECHNOCRAF",
+    "stock": "Technocraft Ventures",
+    "client": "HRTI PRIVATE LIMITED",
+    "side": "BUY",
+    "qty": 200715.0,
+    "price": 425.43,
+    "valueCr": 8.54,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-08-14",
+    "daysSinceListing": 138,
+    "issuePrice": 212.0,
+    "vsIssuePct": 100.7
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "SUPREET",
+    "stock": "Supreet Chemicals",
+    "client": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
+    "side": "SELL",
+    "qty": 641034.0,
+    "price": 153.03,
+    "valueCr": 9.81,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "daysSinceListing": 0,
+    "issuePrice": 142.0,
+    "vsIssuePct": 7.8
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "SUPREET",
+    "stock": "Supreet Chemicals",
+    "client": "RGSL INVESTMENT LVF 1",
+    "side": "SELL",
+    "qty": 650350.0,
+    "price": 153.0,
+    "valueCr": 9.95,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "daysSinceListing": 0,
+    "issuePrice": 142.0,
+    "vsIssuePct": 7.7
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "SUPREET",
+    "stock": "Supreet Chemicals",
+    "client": "IRAGE BROKING SERVICES LLP",
+    "side": "SELL",
+    "qty": 781001.0,
+    "price": 155.96,
+    "valueCr": 12.18,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "daysSinceListing": 0,
+    "issuePrice": 142.0,
+    "vsIssuePct": 9.8
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "SUPREET",
+    "stock": "Supreet Chemicals",
+    "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+    "side": "SELL",
+    "qty": 969796.0,
+    "price": 154.0,
+    "valueCr": 14.93,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "daysSinceListing": 0,
+    "issuePrice": 142.0,
+    "vsIssuePct": 8.5
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "SUPREET",
+    "stock": "Supreet Chemicals",
+    "client": "MICROCURVES TRADING PRIVATE LIMITED",
+    "side": "SELL",
+    "qty": 1032921.0,
+    "price": 153.11,
+    "valueCr": 15.82,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "daysSinceListing": 0,
+    "issuePrice": 142.0,
+    "vsIssuePct": 7.8
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "SUPREET",
+    "stock": "Supreet Chemicals",
+    "client": "PLUTUS WEALTH MANAGEMENT LLP",
+    "side": "SELL",
+    "qty": 1195156.0,
+    "price": 151.0,
+    "valueCr": 18.05,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "daysSinceListing": 0,
+    "issuePrice": 142.0,
+    "vsIssuePct": 6.3
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "SUPREET",
+    "stock": "Supreet Chemicals",
+    "client": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
+    "side": "BUY",
+    "qty": 656034.0,
+    "price": 152.11,
+    "valueCr": 9.98,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "daysSinceListing": 0,
+    "issuePrice": 142.0,
+    "vsIssuePct": 7.1
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "SUPREET",
+    "stock": "Supreet Chemicals",
+    "client": "IRAGE BROKING SERVICES LLP",
+    "side": "BUY",
+    "qty": 812146.0,
+    "price": 154.91,
+    "valueCr": 12.58,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "daysSinceListing": 0,
+    "issuePrice": 142.0,
+    "vsIssuePct": 9.1
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "SUPREET",
+    "stock": "Supreet Chemicals",
+    "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+    "side": "BUY",
+    "qty": 969796.0,
+    "price": 153.91,
+    "valueCr": 14.93,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "daysSinceListing": 0,
+    "issuePrice": 142.0,
+    "vsIssuePct": 8.4
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "SUPREET",
+    "stock": "Supreet Chemicals",
+    "client": "MICROCURVES TRADING PRIVATE LIMITED",
+    "side": "BUY",
+    "qty": 1018994.0,
+    "price": 152.76,
+    "valueCr": 15.57,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "daysSinceListing": 0,
+    "issuePrice": 142.0,
+    "vsIssuePct": 7.6
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "SUPREET",
+    "stock": "Supreet Chemicals",
+    "client": "PLUTUS WEALTH MANAGEMENT LLP",
+    "side": "BUY",
+    "qty": 1195156.0,
+    "price": 150.99,
+    "valueCr": 18.05,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "daysSinceListing": 0,
+    "issuePrice": 142.0,
+    "vsIssuePct": 6.3
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "SUPREET",
+    "stock": "Supreet Chemicals",
+    "client": "NEGEN CAPITAL SERVICES PRIVATE LIMITED",
+    "side": "BUY",
+    "qty": 2125741.0,
+    "price": 158.9,
+    "valueCr": 33.78,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "daysSinceListing": 0,
+    "issuePrice": 142.0,
+    "vsIssuePct": 11.9
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "MPIMANIPAL",
+    "stock": "Manipal Payment and Identity Solutions",
+    "client": "MICROCURVES TRADING PRIVATE LIMITED",
+    "side": "SELL",
+    "qty": 1818769.0,
+    "price": 295.65,
+    "valueCr": 53.77,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-09-17",
+    "daysSinceListing": 104,
+    "issuePrice": 339.0,
+    "vsIssuePct": -12.8
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "MPIMANIPAL",
+    "stock": "Manipal Payment and Identity Solutions",
+    "client": "TOUCHSTONE TRUST SCHEME IV",
+    "side": "SELL",
+    "qty": 9000000.0,
+    "price": 274.15,
+    "valueCr": 246.74,
+    "exchange": "NSE",
+    "kind": "block",
+    "sme": false,
+    "listedOn": "2026-09-17",
+    "daysSinceListing": 104,
+    "issuePrice": 339.0,
+    "vsIssuePct": -19.1
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "MPIMANIPAL",
+    "stock": "Manipal Payment and Identity Solutions",
+    "client": "MICROCURVES TRADING PRIVATE LIMITED",
+    "side": "BUY",
+    "qty": 1818769.0,
+    "price": 295.35,
+    "valueCr": 53.72,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-09-17",
+    "daysSinceListing": 104,
+    "issuePrice": 339.0,
+    "vsIssuePct": -12.9
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "MPIMANIPAL",
+    "stock": "Manipal Payment and Identity Solutions",
+    "client": "AMANSA HOLDING PRIVATE LTD.",
+    "side": "BUY",
+    "qty": 9000000.0,
+    "price": 274.15,
+    "valueCr": 246.74,
+    "exchange": "NSE",
+    "kind": "block",
+    "sme": false,
+    "listedOn": "2026-09-17",
+    "daysSinceListing": 104,
+    "issuePrice": 339.0,
+    "vsIssuePct": -19.1
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "KBUILD",
+    "stock": "Krishna Buildspace",
+    "client": "VBCUBE VENTURES FUND",
+    "side": "SELL",
+    "qty": 387241.0,
+    "price": 138.99,
+    "valueCr": 5.38,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "daysSinceListing": 0,
+    "issuePrice": 136.0,
+    "vsIssuePct": 2.2
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "KBUILD",
+    "stock": "Krishna Buildspace",
+    "client": "VBCUBE VENTURES FUND II",
+    "side": "SELL",
+    "qty": 387299.0,
+    "price": 138.99,
+    "valueCr": 5.38,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "daysSinceListing": 0,
+    "issuePrice": 136.0,
+    "vsIssuePct": 2.2
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "KBUILD",
+    "stock": "Krishna Buildspace",
+    "client": "TIRUPATI TRADING",
+    "side": "BUY",
+    "qty": 215853.0,
+    "price": 138.98,
+    "valueCr": 3.0,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "daysSinceListing": 0,
+    "issuePrice": 136.0,
+    "vsIssuePct": 2.2
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "BLSPOLY",
+    "stock": "BLS Polymers",
+    "client": "HRTI PRIVATE LIMITED",
+    "side": "SELL",
+    "qty": 263948.0,
+    "price": 234.58,
+    "valueCr": 6.19,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-11-03",
+    "daysSinceListing": 57,
+    "issuePrice": 150.0,
+    "vsIssuePct": 56.4
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "BLSPOLY",
+    "stock": "BLS Polymers",
+    "client": "QE SECURITIES LLP",
+    "side": "SELL",
+    "qty": 335123.0,
+    "price": 229.75,
+    "valueCr": 7.7,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-11-03",
+    "daysSinceListing": 57,
+    "issuePrice": 150.0,
+    "vsIssuePct": 53.2
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "BLSPOLY",
+    "stock": "BLS Polymers",
+    "client": "QE SECURITIES LLP",
+    "side": "BUY",
+    "qty": 352298.0,
+    "price": 236.11,
+    "valueCr": 8.32,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-11-03",
+    "daysSinceListing": 57,
+    "issuePrice": 150.0,
+    "vsIssuePct": 57.4
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "BLSPOLY",
+    "stock": "BLS Polymers",
+    "client": "HRTI PRIVATE LIMITED",
+    "side": "BUY",
+    "qty": 705905.0,
+    "price": 231.01,
+    "valueCr": 16.31,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": false,
+    "listedOn": "2026-11-03",
+    "daysSinceListing": 57,
+    "issuePrice": 150.0,
+    "vsIssuePct": 54.0
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "ACOL",
+    "stock": "Aditya Creative Ornaments",
+    "client": "KISHOREKUMAR SUKHLAL JAIN",
+    "side": "SELL",
+    "qty": 93600.0,
+    "price": 103.94,
+    "valueCr": 0.97,
+    "exchange": "NSE",
+    "kind": "bulk",
+    "sme": true,
+    "listedOn": "2026-12-16",
+    "daysSinceListing": 14,
+    "issuePrice": 106.0,
+    "vsIssuePct": -1.9
+   },
    {
     "date": "2026-12-29",
     "symbol": "SKYWAYS",
@@ -128160,6 +129199,10 @@
    "Maharaja Polyfab": {
     "symbol": "MAHARAJA",
     "triedOn": "2026-12-30"
+   },
+   "NDR InvIT Trust InvIT": {
+    "symbol": "NDRINVIT",
+    "triedOn": "2026-12-30"
    }
   }
  },
@@ -136413,7 +137456,7 @@
    "metrics": [],
    "parent": "Reliance Industries",
    "parentPrice": {
-    "value": 1215.1,
+    "value": 1220.7,
     "asOf": "2026-12-30"
    },
    "parentTicker": "RELIANCE",
@@ -136466,7 +137509,7 @@
    "metrics": [],
    "parent": "Edelweiss Financial Services",
    "parentPrice": {
-    "value": 110.31,
+    "value": 110.61,
     "asOf": "2026-12-30"
    },
    "parentTicker": "EDELWEISS",
@@ -136621,7 +137664,7 @@
    ],
    "parent": "Coal India",
    "parentPrice": {
-    "value": 379.45,
+    "value": 385.0,
     "asOf": "2026-12-30"
    },
    "parentTicker": "COALINDIA",
@@ -136750,7 +137793,7 @@
    "metrics": [],
    "parent": "Hero MotoCorp",
    "parentPrice": {
-    "value": 5252.0,
+    "value": 5208.0,
     "asOf": "2026-12-30"
    },
    "parentTicker": "HEROMOTOCO",
@@ -136865,7 +137908,7 @@
    ],
    "parent": "Coal India",
    "parentPrice": {
-    "value": 379.45,
+    "value": 385.0,
     "asOf": "2026-12-30"
    },
    "parentTicker": "COALINDIA",
@@ -140441,7 +141484,7 @@
   },
   "1863": {
    "name": "Transline Technologies",
-   "fetchedAt": "2026-12-30T17:38:55+05:30",
+   "fetchedAt": "2026-12-30T18:14:25+05:30",
    "about": [
     "Transline Technologies is a technology solutions company specialising in integrated security and surveillance systems, biometric authentication, and AI-powered software solutions. Its business model encompasses system integration projects, SaaS-based subscriptions, hardware and software sales, and technical support services. The company has developed proprietary SaaS platforms, including StorePulse for AI-based video analytics, CamStore for video compression and storage optimisation, and CheckCam for CCTV system health monitoring. These solutions are available as independent cloud-based offerings or integrated into end-to-end technology deployments for government departments, public sector undertakings (PSUs), smart city authorities, and private sector organisations. Key Business Highlights: Customers Served: 296 customers in FY 2025, compared with 183 in FY 2024 and 158 in FY 2023. Order Book: ₹1,986.86 million as of March 31, 2025, covering confirmed projects at different stages of execution. Revenue Mix (FY 2025): Video Surveillance contributed 36.22%, IT Infrastructure 26.43%, Services 18.96%, Biometric Solutions 17.71%, and SaaS Platforms 0.68% of revenue. Employee Strength: The company had 461 employees across engineering, operations, technical support, and administrative functions as of March 31, 2025."
    ],
@@ -140683,7 +141726,7 @@
      "retailBidCr": 338.42
     },
     {
-     "asOf": "2026-12-30T17:12:00+05:30",
+     "asOf": "2026-12-30T17:41:00+05:30",
      "qib": 1.64,
      "nii": 36.42,
      "bnii": 42.58,
@@ -141316,7 +142359,7 @@
   },
   "2488": {
    "name": "Conceptia Technologies",
-   "fetchedAt": "2026-12-30T17:38:55+05:30",
+   "fetchedAt": "2026-12-30T18:14:25+05:30",
    "about": [
     "Conceptia Technologies Limited operates as an engineering and technology solutions provider, with its core expertise originating in naval architecture and marine engineering. The Company delivers a broad portfolio of engineering services, specialised software, digital solutions and technical manpower to clients operating in marine, shipbuilding, aerospace and defence, energy, manufacturing and other industrial sectors. Its business operations are organised into four specialised divisions: C-Marine, C-Konnect, C-MPower and CM Techno. Business Divisions and Service Offerings C-Marine: Provides end-to-end marine and naval engineering solutions, covering vessel design, naval architecture, marine and offshore engineering, and consultancy services for shipyards. Its services cater to commercial vessels, defence ships, offshore structures and research vessels. C-Konnect: Functions as a value-added reseller and implementation partner for engineering software platforms, including SOLIDWORKS, SolidCAM, SIMULIA and DriveWorks. Its offerings also include software implementation, technical assistance, customer support and training. C-MPower: Focuses on supplying skilled and semi-skilled technical personnel to shipyards and industrial projects. Its manpower services cover various roles, including design engineers, welders, fitters, electricians, quality inspectors and safety officers. CM Techno: Delivers mechanical and industrial engineering consultancy services, including computer-aided simulation, structural and computational fluid dynamics (CFD) analysis, product re-engineering, retrofit engineering, plant design and 3D printing. Software Development and Digital Solutions The Company has expanded its technology offerings through the introduction of C-Soft, a dedicated division focused on developing proprietary engineering software products. One of its upcoming solutions, VeriSure, is designed to transform conventional field inspection activities into digital workflows through a systematic and traceable assessment process. The Company is also working on software applications for engineering inspections and technical manual preparation. Additionally, it is exploring the integration of artificial intelligence (AI) and machine learning (ML) technologies to enhance engineering design and related processes. Through its C-Marine division, the Company also offers specialised software products such as Paramarine, SeaWeigh and Ship Weight, which support naval architecture, vessel stability assessment and ship weight management requirements. Geographical Presence and Industry Associations Conceptia Technologies caters to customers across the marine, shipbuilding, defence, manufacturing, industrial and academic segments. Its domestic operations span several key locations, including Bengaluru, Chennai, Kochi and Visakhapatnam, while its business model is focused on serving clients in both Indian and overseas markets. The Company's engineering service operations are supported by ISO 9001:2015 certification covering the design, development and delivery of CAD-based engineering services for marine applications. It is also associated with industry organisations such as the Confederation of Indian Industry (CII) and the Indian Marine Designers Association (IMDA), and maintains an association with TRACE International. Competitive Strengths Established Marine Engineering Capabilities: Strong technical foundation and industry experience in naval architecture, ship design and marine engineering services. Multiple Business Verticals: Operations spread across specialised divisions, enabling the Company to offer a wide range of engineering and technology-related solutions. Comprehensive Engineering Software Solutions: Offers a diversified portfolio of established engineering software products and related implementation and support services. End-to-End Technical Expertise: Combines engineering consultancy, software solutions and technical manpower services under an integrated business model. Strategic Technology Partnerships: Maintains associations with reputed global engineering software developers and technology providers. Broad Industry Exposure: Serves customers across marine, shipbuilding, defence, aerospace, manufacturing, energy and other industrial segments. Expanding Order Book: Benefits from business opportunities and order inflows across its various operating divisions. Emphasis on Innovation: Continues to develop proprietary software products and explore emerging technologies to strengthen its engineering solutions. Widespread Domestic Operations: Maintains an operational footprint across multiple locations in India, supporting its ability to serve customers across different regions."
    ],
@@ -141580,7 +142623,7 @@
      "retailBidCr": 1765.98
     },
     {
-     "asOf": "2026-12-30T17:11:00+05:30",
+     "asOf": "2026-12-30T17:41:00+05:30",
      "qib": 239.27,
      "nii": 1996.73,
      "bnii": 2452.57,
@@ -141599,7 +142642,7 @@
   },
   "1942": {
    "name": "Oswal Cables",
-   "fetchedAt": "2026-12-30T17:38:55+05:30",
+   "fetchedAt": "2026-12-30T18:14:25+05:30",
    "about": [
     "Oswal Cables is engaged in the manufacturing of high-voltage conductors and cables, offering products and solutions with voltage capabilities of up to 765 kV. Its products cater to a broad range of sectors, including power transmission and distribution, renewable energy, railways and various industrial applications. The Company's product portfolio covers conventional and specialised conductors, aerial bunched cables, low-voltage energy cables, railway signalling cables, service drop cables and concentric cables. It manufactures cables with up to four cores, covering sizes ranging from 1.5 sq. mm to 1,000 sq. mm. Its products are designed to comply with various domestic and international specifications, including ASTM, BIS, BS, DIN and NFC standards. Several products have undergone testing and certification by recognised institutions such as CPRI, ERDA and Kinectrics. Geographical Presence and Customer Base The Company has established a presence in international and domestic markets, supplying its products to 28 countries across five continents. Within India, its distribution network extends to 22 states and union territories. It is an approved supplier of railway cables to RDSO and also caters to various government projects in international markets. Its diversified customer base includes established companies such as Ducab EW India Private Limited, KEC International Limited, Amara Raja Power Systems Limited, Vikran Engineering Limited, MBH Power and Energy DMCCA, Vindhya Telelinks Limited, Texmaco Rail & Engineering Limited and PVR, among others. Manufacturing Facilities and Installed Capacity Oswal Cables operates two manufacturing facilities situated at Bagru in Jaipur, Rajasthan, and Medak in Telangana. The facilities collectively cover an area of 25,278 square metres and have an aggregate installed annual production capacity of 28,200 KMPA for cables and 23,000 MTPA for conductors. Competitive Strengths Diversified Product Portfolio: Offers an extensive range of cables and conductors, with capabilities extending up to 765 kV. High Industry Entry Barriers: Operates in a specialised manufacturing segment characterised by significant entry and exit barriers. Diversified Business Operations: Serves multiple end-user industries and geographical markets, supported by a broad customer and supplier network. Established Customer Relationships: Maintains long-term business associations with reputed customers across different industries. Consistent Financial Management: Focuses on maintaining financial performance through disciplined financial controls and management practices. Experienced Leadership: Benefits from promoters and a management team with relevant industry experience and technical expertise."
    ],
@@ -141884,7 +142927,7 @@
      "retailBidCr": 268.22
     },
     {
-     "asOf": "2026-12-30T17:11:00+05:30",
+     "asOf": "2026-12-30T17:41:00+05:30",
      "qib": 1.46,
      "nii": 14.59,
      "bnii": 14.89,
@@ -141903,7 +142946,7 @@
   },
   "1893": {
    "name": "Shriram Food Industry",
-   "fetchedAt": "2026-12-30T17:38:55+05:30",
+   "fetchedAt": "2026-12-30T18:14:25+05:30",
    "about": [
     "Shriram Food Industry Limited is engaged in the export of rice to overseas markets, primarily operating through a business-to-business (B2B) business model. The Company forms part of a diversified business group with interests in steel, metal scrap recycling, power generation, mineral exploration and food processing, representing its entry into the agricultural commodities segment. Its product range comprises Parboiled Rice, White Rice and 100% Broken Rice, along with associated by-products such as rejection rice and rice bran. The Company follows a combination of manufacturing and trading models to serve its international customers. Through its trading operations, it sources processed rice from external suppliers and supplies it directly to overseas buyers. Its manufacturing activities involve procuring paddy and raw rice and processing them at its own facilities to fulfil specific customer requirements concerning grain quality, size specifications and packaging. The Company mainly exports rice in bulk under third-party brands and provides customised packaging options, including BOPP bags, metallic bags, jumbo bags, PP woven bags and conventional sacks. Manufacturing Infrastructure and Quality Standards The Company operates two rice processing units located in Nagpur, Maharashtra, and Kachchh, Gujarat. Its integrated Nagpur facility has an annual installed processing capacity of 1,63,200 metric tonnes, along with storage infrastructure of 50,000 metric tonnes supported by 23 dedicated silos. The second facility, situated in Kachchh, Gujarat, commenced commercial operations in FY26 and has an installed annual processing capacity of 1,80,000 metric tonnes. Both facilities are equipped with modern machinery and infrastructure for various rice processing operations, including whitening, polishing, grading, destoning, colour sorting and packaging. The Nagpur unit also houses an in-house laboratory to conduct quality checks and monitor product standards. The Company holds several industry-related certifications and registrations, including FSSAI, APEDA and HACCP, and has been recognised as a Three Star Export House by the Government of India. Export Presence With an established international distribution network, the Company has exported its rice products to over 37 countries. Its major export destinations span several regions, including Asia, Africa, Russia and the Middle East. Competitive Strengths Strategically Located and Integrated Manufacturing Facilities. Integrated Trading and Manufacturing Business Model. Third-Party Labelling Services for Overseas Markets. Strong and Long-Standing Customer Relationships. Efficient Supply Chain and Procurement Network. Established Presence in International Export Markets. Diversified Portfolio of Rice Products."
    ],
@@ -142165,7 +143208,7 @@
      "retailBidCr": 235.42
     },
     {
-     "asOf": "2026-12-30T17:11:00+05:30",
+     "asOf": "2026-12-30T17:41:00+05:30",
      "qib": 23.03,
      "nii": 24.68,
      "bnii": 29.97,
@@ -142185,7 +143228,7 @@
   },
   "2301": {
    "name": "Utazzo Services",
-   "fetchedAt": "2026-12-30T17:38:55+05:30",
+   "fetchedAt": "2026-12-30T18:14:25+05:30",
    "about": [
     "Incorporated in March 2012, Utazzo Services Limited is a technology-enabled travel services company providing end-to-end holiday planning, corporate travel, MICE (Meetings, Incentives, Conferences & Exhibitions), group tours, visa assistance, travel insurance, and hotel and airline booking solutions. The company operates through an omni-channel model comprising digital booking platforms, experience centers, teleconsultation services, and a trained partner network. Its offerings include customized domestic and international holiday packages, luxury travel, educational tours, corporate travel solutions, thematic travel experiences, and event-based MICE programs. Utazzo serves individual travelers, families, high-net-worth individuals, educational institutions, and corporate clients through a customer-centric and technology-driven approach. Over 40% of bookings come through repeat and referral customers, reflecting strong customer satisfaction and retention. The company is led by an experienced management team with expertise in travel operations, technology integration, and customer service. As of March 31, 2026, the company employed 32 professionals across sales, travel operations, technology, marketing, finance, visa processing, and support functions. Strengths : Technology-enabled omni-channel travel services platform. Strong presence across leisure travel, MICE, corporate travel, and group tours. Over 40% of bookings generated through repeat and referral customers. Diversified customer base across B2C, B2B, and institutional segments. End-to-end travel solutions including visas, insurance, bookings, and concierge services. Strong execution capabilities for large-scale corporate and MICE events. Experienced management team with deep travel industry expertise. Established network of experience centers, travel partners, and global suppliers."
    ],
@@ -142423,15 +143466,6 @@
   "of": 2832,
   "latestPerInvestor": 5,
   "books": {
-   "2390": [
-    {
-     "id": "15764",
-     "name": "BAJAJ LIFE INSURANCE LTD.",
-     "ipos": 106,
-     "investedCr": 1780.08,
-     "ticketCr": 16.79
-    }
-   ],
    "1942": [
     {
      "id": "13399",
@@ -142452,7 +143486,6 @@
    ]
   },
   "names": {
-   "2390": "NDR InvIT Trust InvIT",
    "1942": "Oswal Cables",
    "2488": "Conceptia Technologies"
   },
@@ -143859,6 +144892,17 @@
     "of": 53,
     "names": [],
     "frozenOn": "2026-12-30"
+   },
+   "2390": {
+    "name": "NDR InvIT Trust InvIT",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "large": 1,
+    "of": 53,
+    "names": [
+     "BAJAJ LIFE INSURANCE LTD."
+    ],
+    "frozenOn": "2026-12-30"
    }
   },
   "covered": [
@@ -143867,7 +144911,6 @@
    "1942",
    "1976",
    "2301",
-   "2390",
    "2488"
   ],
   "league": [
@@ -144049,7 +145092,7 @@
   ]
  },
  "tape": {
-  "asOf": "2026-12-30T13:25:35+05:30",
+  "asOf": "2026-12-30T18:15:01+05:30",
   "dates": [
    "2026-03-30",
    "2026-04-01",
@@ -144252,6 +145295,7 @@
    "2026-12-25"
   ],
   "names": {
+   "NDR InvIT Trust InvIT": "NDRINVIT",
    "Krishna Buildspace": "KBUILD",
    "Sagar Defence Engineering": "SDE",
    "Supreet Chemicals": "SUPREET",
@@ -144515,7 +145559,7 @@
    "Victory Electric Vehicles": "VICTORYEV",
    "E to E Transportation Infrastructure": "E2ERAIL"
   },
-  "n": 262,
+  "n": 263,
   "bse": {
    "dates": [
     "2026-03-30",
@@ -144822,7 +145866,7 @@
  },
  "anchorBooks": {
   "asOf": "2026-12-30",
-  "n": 960,
+  "n": 961,
   "books": {
    "1782": {
     "name": "Shakti Polytarp",
@@ -214575,6 +215619,181 @@
     ],
     "complete": true,
     "fetchedOn": "2026-12-30"
+   },
+   "2390": {
+    "name": "NDR InvIT Trust InvIT",
+    "sme": false,
+    "listedOn": "2026-12-30",
+    "bidDate": "2026-12-17",
+    "price": 145.0,
+    "pctQib": 59.83,
+    "locked30": 11637867.0,
+    "locked90": null,
+    "totalShares": 23275734.0,
+    "rows": [
+     {
+      "name": "HDFC AGGRESSIVE HYBRID FUND",
+      "shares": 1517242.0,
+      "amtCr": 22.0,
+      "pctAlloc": 6.52,
+      "pctIssue": 2.93,
+      "key": "HDFC AGGRESSIVE HYBRID FUND"
+     },
+     {
+      "name": "KOTAK EQUITY SAVINGS FUND",
+      "shares": 4482759.0,
+      "amtCr": 65.0,
+      "pctAlloc": 19.26,
+      "pctIssue": 8.67,
+      "key": "KOTAK EQUITY SAVINGS FUND"
+     },
+     {
+      "name": "WHITEOAK CAPITAL REIT & INVIT ALTERNATES FUND I",
+      "shares": 758621.0,
+      "amtCr": 11.0,
+      "pctAlloc": 3.26,
+      "pctIssue": 1.47,
+      "key": "WHITEOAK CAPITAL REIT INVIT ALTERNATES FUND I"
+     },
+     {
+      "name": "WHITEOAK CAPITAL REIT & INVIT ALTERNATES FUND 2",
+      "shares": 2000000.0,
+      "amtCr": 29.0,
+      "pctAlloc": 8.59,
+      "pctIssue": 3.87,
+      "key": "WHITEOAK CAPITAL REIT INVIT ALTERNATES FUND 2"
+     },
+     {
+      "name": "DSP MULTI ASSET ALLOCATION FUND",
+      "shares": 2586207.0,
+      "amtCr": 37.5,
+      "pctAlloc": 11.11,
+      "pctIssue": 5.0,
+      "key": "DSP MULTI ASSET ALLOCATION FUND"
+     },
+     {
+      "name": "SUNDARAM AGGRESSIVE HYBRID FUND",
+      "shares": 3068967.0,
+      "amtCr": 44.5,
+      "pctAlloc": 13.19,
+      "pctIssue": 5.93,
+      "key": "SUNDARAM AGGRESSIVE HYBRID FUND"
+     },
+     {
+      "name": "SUNDARAM MULTI ASSET ALLOCATION FUND",
+      "shares": 1055172.0,
+      "amtCr": 15.3,
+      "pctAlloc": 4.53,
+      "pctIssue": 2.04,
+      "key": "SUNDARAM MULTI ASSET ALLOCATION FUND"
+     },
+     {
+      "name": "SUNDARAM EQUITY SAVINGS FUND",
+      "shares": 289655.0,
+      "amtCr": 4.2,
+      "pctAlloc": 1.24,
+      "pctIssue": 0.56,
+      "key": "SUNDARAM EQUITY SAVINGS FUND"
+     },
+     {
+      "name": "AXIS REIT AND INVIT AIF",
+      "shares": 689656.0,
+      "amtCr": 10.0,
+      "pctAlloc": 2.96,
+      "pctIssue": 1.33,
+      "key": "AXIS REIT AND INVIT AIF"
+     },
+     {
+      "name": "QSIF HYBRID LONG-SHORT FUND",
+      "shares": 1724138.0,
+      "amtCr": 25.0,
+      "pctAlloc": 7.41,
+      "pctIssue": 3.33,
+      "key": "QSIF HYBRID LONG SHORT FUND"
+     },
+     {
+      "name": "EDELWEISS EQUITY SAVINGS FUND",
+      "shares": 1034483.0,
+      "amtCr": 15.0,
+      "pctAlloc": 4.44,
+      "pctIssue": 2.0,
+      "key": "EDELWEISS EQUITY SAVINGS FUND"
+     },
+     {
+      "name": "INDUSIND GENERAL INSURANCE CO.LTD.",
+      "shares": 793104.0,
+      "amtCr": 11.5,
+      "pctAlloc": 3.41,
+      "pctIssue": 1.53,
+      "key": "INDUSIND GENERAL INSURANCE"
+     },
+     {
+      "name": "BAJAJ LIFE INSURANCE LTD.",
+      "shares": 689656.0,
+      "amtCr": 10.0,
+      "pctAlloc": 2.96,
+      "pctIssue": 1.33,
+      "key": "BAJAJ LIFE INSURANCE"
+     },
+     {
+      "name": "BHARTI AXA LIFE INSURANCE CO.LTD.",
+      "shares": 689656.0,
+      "amtCr": 10.0,
+      "pctAlloc": 2.96,
+      "pctIssue": 1.33,
+      "key": "BHARTI AXA LIFE INSURANCE"
+     },
+     {
+      "name": "EDELWEISS LIFE INSURANCE CO.LTD.",
+      "shares": 689656.0,
+      "amtCr": 10.0,
+      "pctAlloc": 2.96,
+      "pctIssue": 1.33,
+      "key": "EDELWEISS LIFE INSURANCE"
+     },
+     {
+      "name": "SHRIRAM LIFE INSURANCE CO.LTD.",
+      "shares": 68965.0,
+      "amtCr": 1.0,
+      "pctAlloc": 0.3,
+      "pctIssue": 0.13,
+      "key": "SHRIRAM LIFE INSURANCE"
+     },
+     {
+      "name": "UNIVERSAL SOMPO GENERAL INSURANCE CO.LTD.",
+      "shares": 344828.0,
+      "amtCr": 5.0,
+      "pctAlloc": 1.48,
+      "pctIssue": 0.67,
+      "key": "UNIVERSAL SOMPO GENERAL INSURANCE"
+     },
+     {
+      "name": "STAR UNION DAI-ICHI LIFE INSURANCE CO.LTD.",
+      "shares": 517106.0,
+      "amtCr": 7.5,
+      "pctAlloc": 2.22,
+      "pctIssue": 1.0,
+      "key": "STAR UNION DAI ICHI LIFE INSURANCE"
+     },
+     {
+      "name": "SHRIRAM LIFE INSURANCE CO.LTD.-POLICY HOLDERS FUND",
+      "shares": 137932.0,
+      "amtCr": 2.0,
+      "pctAlloc": 0.59,
+      "pctIssue": 0.27,
+      "key": "SHRIRAM LIFE INSURANCE POLICY HOLDERS FUND"
+     },
+     {
+      "name": "SLIC- POLICY HOLDERS-II",
+      "shares": 137931.0,
+      "amtCr": 2.0,
+      "pctAlloc": 0.59,
+      "pctIssue": 0.27,
+      "key": "SLIC POLICY HOLDERS II"
+     }
+    ],
+    "complete": true,
+    "fetchedOn": "2026-12-30"
    }
   },
   "none": {
@@ -215085,7 +216304,7 @@
  },
  "trackRecords": {
   "asOf": "2026-12-30",
-  "booksOn": 960,
+  "booksOn": 961,
   "withOutcome": 960,
   "investors": 1606,
   "minRows": 2,
@@ -329122,6 +330341,14 @@
    {
     "date": "2026-12-30",
     "kind": "listing",
+    "name": "NDR InvIT Trust InvIT",
+    "igId": "2390",
+    "sme": false,
+    "src": "record"
+   },
+   {
+    "date": "2026-12-30",
+    "kind": "listing",
     "name": "Sagar Defence Engineering",
     "igId": "2387",
     "sme": false,
@@ -329191,14 +330418,6 @@
     "name": "Utazzo Services",
     "igId": "2301",
     "sme": true,
-    "src": "record"
-   },
-   {
-    "date": "2026-12-31",
-    "kind": "listing",
-    "name": "NDR InvIT Trust InvIT",
-    "igId": "2390",
-    "sme": false,
     "src": "record"
    },
    {
@@ -329743,6 +330962,33 @@
    {
     "date": "2027-01-26",
     "kind": "lockin30",
+    "name": "Krishna Buildspace",
+    "igId": "2091",
+    "sme": false,
+    "src": "anchors",
+    "amountCr": 20.2
+   },
+   {
+    "date": "2027-01-26",
+    "kind": "lockin30",
+    "name": "NDR InvIT Trust InvIT",
+    "igId": "2390",
+    "sme": false,
+    "src": "anchors",
+    "amountCr": 168.75
+   },
+   {
+    "date": "2027-01-26",
+    "kind": "lockin30",
+    "name": "Sagar Defence Engineering",
+    "igId": "2387",
+    "sme": false,
+    "src": "anchors",
+    "amountCr": 754.13
+   },
+   {
+    "date": "2027-01-26",
+    "kind": "lockin30",
     "name": "Supreet Chemicals",
     "igId": "1882",
     "sme": false,
@@ -329757,33 +331003,6 @@
     "sme": false,
     "src": "anchors",
     "amountCr": 180.0
-   },
-   {
-    "date": "2027-01-27",
-    "kind": "lockin30",
-    "name": "Krishna Buildspace",
-    "igId": "2091",
-    "sme": false,
-    "src": "anchors",
-    "amountCr": 20.2
-   },
-   {
-    "date": "2027-01-27",
-    "kind": "lockin30",
-    "name": "NDR InvIT Trust InvIT",
-    "igId": "2390",
-    "sme": false,
-    "src": "anchors",
-    "amountCr": 168.75
-   },
-   {
-    "date": "2027-01-27",
-    "kind": "lockin30",
-    "name": "Sagar Defence Engineering",
-    "igId": "2387",
-    "sme": false,
-    "src": "anchors",
-    "amountCr": 754.13
    },
    {
     "date": "2027-01-27",
@@ -329904,39 +331123,6 @@
    }
   ],
   "issues": {
-   "2390": {
-    "name": "NDR InvIT Trust InvIT",
-    "sme": false,
-    "status": "Closed",
-    "open": "2026-12-18",
-    "close": "2026-12-22",
-    "allotment": "2026-12-28",
-    "refund": "2026-12-29",
-    "listing": "2026-12-31",
-    "blocks": {
-     "retail": {
-      "amount": 14935,
-      "shares": 103,
-      "lots": 1
-     },
-     "snii": {
-      "amount": 209090,
-      "shares": 1442,
-      "lots": 14
-     },
-     "bnii": {
-      "amount": 1000645,
-      "shares": 6901,
-      "lots": 67
-     }
-    },
-    "releaseDate": "2026-12-29",
-    "releaseSrc": "refund",
-    "blockedDays": 7,
-    "fundReuse": [],
-    "lockIn30": "2027-01-27",
-    "lockIn90": "2027-03-28"
-   },
    "1942": {
     "name": "Oswal Cables",
     "sme": false,
@@ -330232,7 +331418,15 @@
     ]
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   {
+    "igId": "2390",
+    "name": "NDR InvIT Trust InvIT",
+    "kind": "listing",
+    "record": "2026-12-30",
+    "report": "2026-12-31"
+   }
+  ],
   "sources": {
    "ig554": {
     "months": [
@@ -330244,7 +331438,7 @@
    },
    "ig607": {
     "rows": 7,
-    "matched": 4
+    "matched": 3
    }
   }
  },
