@@ -1,6 +1,6 @@
 {
  "meta": {
-  "asOf": "2026-12-31T01:28:11+05:30",
+  "asOf": "2026-12-31T06:46:19+05:30",
   "awaitingData": [
    "ILJIN Electronics",
    "SJVN Green Energy",
@@ -18,7 +18,7 @@
    "Bajaj Energy",
    "Gretex Share Broking"
   ],
-  "label": "31 Dec 2026, 01:28 IST",
+  "label": "31 Dec 2026, 06:46 IST",
   "marketNotes": [
    "9 Sep refresh: Trendlyne MCP attached (7 calls — 8 parent prices at the 8 Sep close, SAST logs for RELIANCE, COALINDIA, EDELWEISS, HEROMOTOCO). Collector feed still unconfigured. Superinvestor move prices and the quota pipeline are carried from 8 Sep.",
    "Six mainboard issues opened today (ARCIL, LCC Projects, Karamtara, Rentomojo, Manipal Payment, Steamhouse) plus SME Amtech Esters, Vinod Texworld and Infrax Renewable. Pranav Constructions and Apana Logistics close today; Qualiance International closed 8 Sep and lists 11 Sep.",
@@ -40,7 +40,6 @@
   "quotaSourceNote": "Quota pipeline fully re-verified 7 Sep 2026 (Monday sweep: every approved/DRHP/awaited row, last-10-day search, plus a new-filing search for listed-parent subsidiaries) against dated reports (Business Standard, Business Today, Moneycontrol, ET, Upstox, SEBI/BSE filings); source links on each row.",
   "unresolved": [
    "[subscription] subscription missing for Utazzo Services — check NSE/BSE ids on the row",
-   "[parents] no NSE symbol found for investor stocks: Indo SMC, NSE (upcoming) — BSE-only, or add to data/aliases.json",
    "[offers] offers with no dates, not on BSE's list — confirm or retire: Fiberweb (India), SM Gold, Vivid Mercantile, Man Infraconstruction, Prime Securities, Tips Music, VRL Logistics"
   ]
  },
@@ -2058,7 +2057,7 @@
    "name": "NDR InvIT Trust InvIT",
    "slug": "ndr-invit-trust-invit",
    "type": "Mainboard",
-   "status": "Listed",
+   "status": "Closed",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "allotment": "2026-12-28",
@@ -2744,7 +2743,7 @@
      "received": 474696,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-31T01:26:12+05:30"
+    "asOf": "2026-12-31T06:44:30+05:30"
    }
   },
   {
@@ -2896,7 +2895,7 @@
      "received": 460804,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-31T01:26:17+05:30"
+    "asOf": "2026-12-31T06:44:36+05:30"
    }
   },
   {
@@ -3037,7 +3036,7 @@
      "received": 737760,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-31T01:26:22+05:30"
+    "asOf": "2026-12-31T06:44:42+05:30"
    }
   }
  ],
@@ -4048,7 +4047,7 @@
     "snii": 1085.86,
     "retail": 1078.2,
     "total": 1038.25,
-    "asOf": "2026-12-31T01:26:22+05:30",
+    "asOf": "2026-12-31T06:44:42+05:30",
     "src": "narada"
    },
    "shareholderQuota": {
@@ -4154,7 +4153,7 @@
      "received": 364475,
      "reservedSrc": "narada"
     },
-    "asOf": "2026-12-31T01:26:22+05:30"
+    "asOf": "2026-12-31T06:44:42+05:30"
    }
   },
   {
@@ -19396,7 +19395,7 @@
    ],
    "nsdl": {
     "asOf": "2026-12-30",
-    "checkedAt": "2026-12-30T19:57:53+00:00",
+    "checkedAt": "2026-12-31T01:16:16+00:00",
     "years": [
      [
       "2015-16",
@@ -100148,194 +100147,194 @@
   ]
  },
  "integrity": {
-  "asOf": "2026-12-31T01:28:11+05:30",
+  "asOf": "2026-12-31T06:46:19+05:30",
   "checks": [
    {
     "area": "calendar",
     "method": "investorgain:ok",
     "status": "ok",
-    "asOf": "2026-12-31T01:25:50+05:30",
-    "elapsed": 4.14,
+    "asOf": "2026-12-31T06:44:22+05:30",
+    "elapsed": 5.22,
     "calls": 6,
-    "note": "bse not merged (changed): BSE issue numbers for new rows wait for the next run; investorgain list=5 carried=8 +nse=0 +bse=0 exchange-only=0: 7 mainboard, 4 sme; 0 open, 0 upcoming",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "note": "bse not merged (changed): BSE issue numbers for new rows wait for the next run; investorgain list=6 carried=5 +nse=0 +bse=0 exchange-only=0: 7 mainboard, 4 sme; 0 open, 0 upcoming",
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "gmp",
     "method": "investorgain:changed, ipowatch:ok",
     "status": "ok",
     "asOf": null,
-    "elapsed": 2.19,
+    "elapsed": 2.2,
     "calls": 2,
     "note": "gmp: 1 board rows patched via ipowatch; 0 active, 0 of them matched",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "details",
     "method": "investorgain:ok",
     "status": "ok",
-    "asOf": "2026-12-31T01:25:53+05:30",
-    "elapsed": 12.94,
-    "calls": 10,
-    "note": "10 records fetched for 10 identified listings (0 without an id); 0 anchor books updated, 136 on file",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "asOf": "2026-12-31",
+    "elapsed": 0.01,
+    "calls": 0,
+    "note": "10 listings identified, none due for a refresh",
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "subscription",
     "method": "narada+nse:ok",
     "status": "ok",
-    "asOf": "2026-12-31T01:26:29+05:30",
-    "elapsed": 23.19,
+    "asOf": "2026-12-31T06:44:48+05:30",
+    "elapsed": 23.64,
     "calls": 10,
     "note": "4/5 rows patched via narada, nse; no subscription for: Utazzo Services",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "listings",
     "method": "yahoo:ok",
     "status": "ok",
     "asOf": "2026-12-30",
-    "elapsed": 10.12,
+    "elapsed": 12.06,
     "calls": 0,
     "note": "30 names priced, 3 moved to recent, 0 history points",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "history",
     "method": "investorgain-566:ok, investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-31",
-    "elapsed": 3.51,
+    "elapsed": 3.64,
     "calls": 2,
     "note": "1462 listings since 2022 (1020 SME); fetched 2026: 359; QIB on file for 143 of 442 mainboard issues; shareholder-quota books frozen for 1",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "tape",
     "method": "nsearchives:ok",
     "status": "ok",
     "asOf": "2026-12-30",
-    "elapsed": 1.25,
-    "calls": 2,
-    "note": "263 listings with an NSE symbol; 1 NSE file(s) read, 183 closes added; 186 trading days on file, 0 still to fill · 97 BSE-only listings; 1 BSE file(s) read, 81 closes added, 186 days on file",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "elapsed": 0.01,
+    "calls": 0,
+    "note": "262 listings with an NSE symbol; 0 NSE file(s) read, 0 closes added; 186 trading days on file, 0 still to fill · 97 BSE-only listings; 0 BSE file(s) read, 0 closes added, 186 days on file",
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "anchorbook",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-31",
-    "elapsed": 1.37,
-    "calls": 1,
-    "note": "0 anchor books read (1 without an anchor table, 0 failed); 961 on file, 589 partial (feed gave only the first names); 0 of 1463 listings still to fetch",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "elapsed": 0.0,
+    "calls": 0,
+    "note": "0 anchor books read (0 without an anchor table, 0 failed); 961 on file, 589 partial (feed gave only the first names); 0 of 1462 listings still to fetch",
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "evidence",
     "method": "computed:ok",
     "status": "ok",
     "asOf": "2026-12-31",
-    "elapsed": 0.08,
+    "elapsed": 0.12,
     "calls": 0,
     "note": "track records: 960 of 961 anchor books have an outcome; 1001 of 1606 investors with 2+; 1462 listings; windows: mainboard 143, SME 221; 4 warnings",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "players",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-31",
-    "elapsed": 40.79,
+    "elapsed": 44.36,
     "calls": 54,
-    "note": "53 of 2832 anchor investors read (0 failed); names found for 2 of 6 unlisted issues",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "note": "53 of 2832 anchor investors read (0 failed); names found for 3 of 7 unlisted issues",
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "parents",
     "method": "yahoo:ok",
     "status": "ok",
     "asOf": "2026-12-29",
-    "elapsed": 9.09,
-    "calls": 2,
+    "elapsed": 8.26,
+    "calls": 0,
     "note": "5/5 parent prices; 31/35 investor stocks priced",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "filings",
     "method": "bse_ann:ok, sebi:ok, nse_ann:ok",
     "status": "ok",
     "asOf": "2026-12-31",
-    "elapsed": 5.27,
+    "elapsed": 6.8,
     "calls": 7,
-    "note": "bse_ann: feed of 741 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: 2406 announcements scanned, 1 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 41 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 12 leads held; 18 rows patched, 15 kept previous stage",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "note": "bse_ann: feed of 753 announcements today, 0/8 parents in it, 0 stage changes; sebi: DRHP+RHP page 1 (49 rows), 0 stage changes; discover: 2406 announcements scanned, 1 subsidiary-offer leads; 0 board issues carry a shareholder reservation, 0 not on the quota list; 0 books show a shareholder category the record does not; 0 parents from the parent's own announcement; 0 quota rows linked by igId; 0 found held; clocks: 18 open rows stamped, 0 given a lapse date; expected: 41 names; 0 new from the DRHP register, 0 moved to RHP filed, 0 left for the board; discover: 4 candidates (1 by announcement, 3 by group name); 12 leads held; 18 rows patched, 15 kept previous stage",
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "planner",
     "method": "investorgain:ok",
     "status": "ok",
     "asOf": "2026-12-31",
-    "elapsed": 3.97,
+    "elapsed": 3.74,
     "calls": 4,
-    "note": "152 events 2026-12-24..2027-02-14, 6 issues with terms, 9 from the report only",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "note": "152 events 2026-12-24..2027-02-14, 7 issues with terms, 9 from the report only",
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "offers",
     "method": "bse:ok",
     "status": "ok",
     "asOf": "2026-12-31",
-    "elapsed": 3.27,
+    "elapsed": 3.32,
     "calls": 3,
     "note": "bse rows=16: 9 rights, 17 buybacks, 0 ofs, 1 ncd; 16 refreshed, 0 new, 0 closed windows dropped",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "flows",
     "method": "nse:ok",
     "status": "ok",
     "asOf": "2026-12-30",
-    "elapsed": 4.26,
+    "elapsed": 5.2,
     "calls": 4,
     "note": "2026-12-30 already in history; nsdl to 2026-12-30: 12 months, 12 years; FII -369 / DII +2,479 Cr",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "deals",
     "method": "nsearchives:ok",
     "status": "ok",
     "asOf": "2026-12-30",
-    "elapsed": 17.69,
+    "elapsed": 1.92,
     "calls": 4,
-    "note": "bulk.csv: 172 deals; block.csv: 6 deals; 0 tracked-investor deals of 178; 13 patterns; BSE bulk: 75 deals, 17 in this year's listings; BSE block: changed — block_deals: no deal table on the page (10290 B); listing deals: 81 of today's 178 deals are in this year's listings (14 stocks); 1521 kept over 60 days; 262 of 360 listings have an NSE symbol; 279 with a BSE code",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "note": "bulk.csv: 172 deals; block.csv: 6 deals; 0 tracked-investor deals of 178; 13 patterns; BSE bulk: 75 deals, 17 in this year's listings; BSE block: 2 deals, 2 in this year's listings; listing deals: 83 of today's 178 deals are in this year's listings (15 stocks); 1521 kept over 60 days; 261 of 359 listings have an NSE symbol; 278 with a BSE code",
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "news",
     "method": "rss:ok",
     "status": "ok",
     "asOf": "2026-12-30T22:51:33+05:30",
-    "elapsed": 0.5,
+    "elapsed": 0.62,
     "calls": 3,
     "note": "business-standard: 6/35 primary-market items; economic-times: 1/50 primary-market items; moneycontrol-ipo: blocked — HTTP 403; 7 fresh, 25 kept",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "logos",
@@ -100345,8 +100344,8 @@
     "elapsed": 0.0,
     "calls": 0,
     "note": "126 logos on file; none to fetch",
-    "lastOk": "2026-12-31T01:28:11+05:30",
-    "dueBy": "2026-12-31T07:28:00+05:30"
+    "lastOk": "2026-12-31T06:46:19+05:30",
+    "dueBy": "2026-12-31T18:58:00+05:30"
    },
    {
     "area": "research layer",
@@ -100358,7 +100357,7 @@
     "area": "run",
     "method": "collector",
     "status": "ok",
-    "note": "145s, 114 calls, 18/18 modules ok"
+    "note": "123s, 99 calls, 18/18 modules ok"
    }
   ],
   "discrepancies": [
@@ -129373,10 +129372,6 @@
    "Maharaja Polyfab": {
     "symbol": "MAHARAJA",
     "triedOn": "2026-12-30"
-   },
-   "NDR InvIT Trust InvIT": {
-    "symbol": "NDRINVIT",
-    "triedOn": "2026-12-30"
    }
   }
  },
@@ -143123,6 +143118,15 @@
   "of": 2832,
   "latestPerInvestor": 5,
   "books": {
+   "2390": [
+    {
+     "id": "15764",
+     "name": "BAJAJ LIFE INSURANCE LTD.",
+     "ipos": 106,
+     "investedCr": 1780.08,
+     "ticketCr": 16.79
+    }
+   ],
    "1942": [
     {
      "id": "13399",
@@ -143143,6 +143147,7 @@
    ]
   },
   "names": {
+   "2390": "NDR InvIT Trust InvIT",
    "1942": "Oswal Cables",
    "2488": "Conceptia Technologies"
   },
@@ -144568,6 +144573,7 @@
    "1942",
    "1976",
    "2301",
+   "2390",
    "2488"
   ],
   "league": [
@@ -144749,7 +144755,7 @@
   ]
  },
  "tape": {
-  "asOf": "2026-12-31T01:26:43+05:30",
+  "asOf": "2026-12-31T06:45:04+05:30",
   "dates": [
    "2026-03-30",
    "2026-04-01",
@@ -144953,7 +144959,6 @@
    "2026-12-25"
   ],
   "names": {
-   "NDR InvIT Trust InvIT": "NDRINVIT",
    "Krishna Buildspace": "KBUILD",
    "Sagar Defence Engineering": "SDE",
    "Supreet Chemicals": "SUPREET",
@@ -145217,7 +145222,7 @@
    "Victory Electric Vehicles": "VICTORYEV",
    "E to E Transportation Infrastructure": "E2ERAIL"
   },
-  "n": 263,
+  "n": 262,
   "bse": {
    "dates": [
     "2026-03-30",
@@ -331087,6 +331092,39 @@
    }
   ],
   "issues": {
+   "2390": {
+    "name": "NDR InvIT Trust InvIT",
+    "sme": false,
+    "status": "Closed",
+    "open": "2026-12-18",
+    "close": "2026-12-22",
+    "allotment": "2026-12-28",
+    "refund": "2026-12-29",
+    "listing": "2026-12-30",
+    "blocks": {
+     "retail": {
+      "amount": 14935,
+      "shares": 103,
+      "lots": 1
+     },
+     "snii": {
+      "amount": 209090,
+      "shares": 1442,
+      "lots": 14
+     },
+     "bnii": {
+      "amount": 1000645,
+      "shares": 6901,
+      "lots": 67
+     }
+    },
+    "releaseDate": "2026-12-29",
+    "releaseSrc": "refund",
+    "blockedDays": 7,
+    "fundReuse": [],
+    "lockIn30": "2027-01-26",
+    "lockIn90": "2027-03-28"
+   },
    "1942": {
     "name": "Oswal Cables",
     "sme": false,
